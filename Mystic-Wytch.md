@@ -2,35 +2,35 @@ Mystic Witch
 
 Requirements
 
-Alignment: Non-Lawful.
-Saving Throw: Will +4
-Feats: Spell Focus (Enchantment), Skill Focus (Healing)
-Skills: Heal 6, Lore 8.
-Divine Spellcasting: Level 2
-Arcane Spellcasting: Level 2
+Alignment: Non-Lawful. <br>
+Saving Throw: Will +4 <br>
+Feats: Spell Focus (Enchantment), Skill Focus (Healing) <br>
+Skills: Heal 6, Lore 8. <br>
+Divine Spellcasting: Level 2 <br>
+Arcane Spellcasting: Level 2 <br>
 
 Class Features
 
-HD: d4
-BAB: Low
-High Saves: Will
+HD: d4 <br>
+BAB: Low <br>
+High Saves: Will <br>
 Weapon and Armor proficiency: None
 
-Class Skills: Bluff, Concentration, Craft Armor, Craft Weapon, Diplomacy, Heal, Intimidate, Lore, Spellcraft, and Use Magic Device.
+Class Skills: Bluff, Concentration, Craft Armor, Craft Weapon, Diplomacy, Heal, Intimidate, Lore, Spellcraft, and Use Magic Device. <br>
 Skill points: 2 + Int modifier
 
 Class Abilities
 
-Level 1: Master of Fear, +1 Arcane spellcasting progression
-Level 2: Healing Poultice (wounds), +1 Divine spellcasting progression
-Level 3: +1 Arcane spellcasting progression
-Level 4: Healing Poultice (poison, disease), +1 Divine spellcasting progression
-Level 5: Blight of Ill Fortune, +1 Arcane spellcasting progression
-Level 6: Healing Poultice (ability damage), +1 Divine spellcasting progression
-Level 7: +1 Arcane spellcasting progression
-Level 8: Healing Poultice (curse), +1 Divine spellcasting progression
-Level 9: Aura of Terror, +1 Arcane spellcasting progression
-Level 10: Touch of the Fey, +1 Divine spellcasting progression
+* Level 1: Master of Fear, +1 Arcane spellcasting progression
+* Level 2: Healing Poultice (wounds), +1 Divine spellcasting progression
+* Level 3: +1 Arcane spellcasting progression
+* Level 4: Healing Poultice (poison, disease), +1 Divine spellcasting progression
+* Level 5: Blight of Ill Fortune, +1 Arcane spellcasting progression
+* Level 6: Healing Poultice (ability damage), +1 Divine spellcasting progression
+* Level 7: +1 Arcane spellcasting progression
+* Level 8: Healing Poultice (curse), +1 Divine spellcasting progression
+* Level 9: Aura of Terror, +1 Arcane spellcasting progression
+* Level 10: Touch of the Fey, +1 Divine spellcasting progression
 
 Master of Fear grants fear immunity and +2 DC with Fear spells.
 
