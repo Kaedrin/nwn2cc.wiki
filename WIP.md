@@ -25,8 +25,7 @@ Post 1.46
 - [ ] Ranger description updated to mention new combat styles
 - [ ] Correct the zero row error in Palemaster and Full spell progression (does not affect game, just 2da parsers)
 - [ ] Check reserve feats for epic spell support
-- [ ] Add new spelltarget.2da entry for Stormbolt (30' Bolt, only current entry for bolt is 100'). 
-- [ ] Investigate Neverworker spelltarget values which aren't in a 2da 
+- [ ] Add new spelltarget.2da entry for Stormbolt (30' Bolt, only current entry for bolt is 100'). Update Neverworker to use my spelltarget 
 - [ ] Wilderness Stalker gains Skill Focus (Tumble) at 1 and Skill Focus (Move Silently) at 5 due to missing Highland Stalker abilities (CAdv pg 54)
 - [ ] Update Great Club with correct stats
 - [ ] Change Epic Reserve Mastery from DC to damage per suggestion 
