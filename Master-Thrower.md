@@ -1,0 +1,1 @@
+https://srd.dndtools.org/srd/classes/prestigeCwar/masterThrower.html

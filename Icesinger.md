@@ -1,0 +1,1 @@
+https://www.realmshelps.net/charbuild/classes/prestige/general/icesinger.shtml
