@@ -42,6 +42,8 @@ Post 1.46
 - [ ] New cmi_option for UsePatchCode in rest
 - [ ] Fix cmi_option for Planetouched
 - [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
+- [ ] Move Rest repair code to legacy 1.46 cmi_option
+
 
 Include in changelog:
 
