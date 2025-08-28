@@ -131,5 +131,7 @@ Potential PrCs (move to subpage)
 
 [[Potential Content]]
 
+[[Credits and Known Users]]
+
 Update History 
 * [[Archive|Archive]]
