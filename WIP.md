@@ -43,7 +43,22 @@ Post 1.46
 - [ ] Fix cmi_option for Planetouched
 - [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
 - [ ] Move Rest repair code to legacy 1.46 cmi_option
-
+- [ ] Punching Dagger (Simple, Dagger, Piercing Damage, d4, 20, x3, One-Handed)
+- [ ] Ripper Spear (Exotic, Spear, Piercing Damage, 2d6, 19-20, x2, Two-Handed)
+- [ ] Totem Spear (Exotic, Spear, Piercing or Slashing Damage, d10, 20, x3, Two-Handed)
+- [ ] Naginata (Exotic, Spear, Slashing Damage, d4, 19-20, x4, Two-Handed) (Formerly Sharrash, Talenta)
+- [ ] Voulge (Martial, Halberd, Slashing Damage, d10, 20, x3, Two-Handed)
+- [ ] Poleaxe, Heavy (Exotic, Halberd, Piercing or Slashing, 2d6, 20, x3, Two-Handed)
+- [ ] Heavy Mace (Simple, Light Mace, Bludgeoning Damage, d8, 20, x2, One-Handed)
+- [ ] Goliath Greathammer (Exotic, Warmace, Bludgeoning Damage, d12, 20, x4, Two-Handed)
+- [ ] Tongi (Exotic, Battle Axe, Piercing Damage, d6, 19-20, x3, One-Handed)
+- [ ] Estoc (Exotic, Bastard-Sword, Piercing Damage, 2d4, 18-20, x2, One-Handed)
+- [ ] Broken-Back Seax (Exotic, Bastard-Sword, Slashing or Piercing Damage, d10, 19-20, x2, One-Handed)
+- [ ] Falcata (Exotic, Bastard-Sword, Slashing Damage, d8, 19-20, x3, One-Handed)
+- [ ] Great Falchion (Exotic, Falchion, Slashing Damage, d12, 18-20, x2, Two-Handed)
+- [ ] Mercurial Greatsword (Exotic, Greatsword, Slashing Damage, 2d6, 20, x4, Two-Handed)
+- [ ] Fullblade (Exotic, Fullblade, Slashing Damage, 2d8, 19-20, x2, Two-Handed) Requires Fullblade feat to wield (which requires Exotic)
+- [ ] Great Spear or Warpike Dwarven (2d6 and/or Piercing/Slashing) from Complete Warrior
 
 Include in changelog:
 
