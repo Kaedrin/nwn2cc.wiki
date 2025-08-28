@@ -6,12 +6,10 @@
 
 [[New Races - Needs Wiki/Not in EE | http://nwn2customcontent.wikidot.com/races]]
 
-[[New Feats]]
-
+[[New Feats]] <br>
 [[New Feat Descriptions]]
 
-[[New Spells]]
-
+[[New Spells]] <br>
 [[Spell Descriptions]]
 
 [[New Domains - Needs Wiki | http://nwn2customcontent.wikidot.com/domains]]
