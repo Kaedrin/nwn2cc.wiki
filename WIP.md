@@ -68,6 +68,12 @@ Post 1.46
 - [ ] Enable Force Mage
 - [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
 - [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
+New Races? Wait for EE Patch?
+- [ ] https://www.reddit.com/r/Pathfinder_RPG/comments/bencsl/extended_pathfinder_race_ability_bonus/
+- [ ] https://kaedrin-nwn2.blogspot.com/2017/07/new-races.html?m=1
+- [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
+- [ ] https://web.archive.org/web/20130316031657/http://community.wizards.com/go/thread/view/75882/19546874/Master_Player_Race_List_Version_2.0
+- [ ] Review https://forums.giantitp.com/showthread.php?663058-Lesser-Planetouched-Clarification
 
 Include in changelog:
 
