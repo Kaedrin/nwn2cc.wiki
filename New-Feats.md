@@ -15,8 +15,6 @@
 | Epic Reserve Feat Mastery | TBD |      |
 | Extra Recall Spirit I | TBD |      |
 | Extra Recall Spirit II | TBD |      |
-| Fighter Armor Training | TBD |      |
-| Fighter Weapon Training | TBD |      |
 | Fist of the Heavens | TBD |      |
 | Greater Inspire Heroics | TBD |      |
 | Grim Survival | TBD |      |
