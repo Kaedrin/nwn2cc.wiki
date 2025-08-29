@@ -16,11 +16,11 @@
 | [[Fighter]] - Updated in 1.46|
 | [[Frenzied Berserker]] |
 | [[Harper Agent]] |
-| [[Monk]] |
+| [[Monk]] - Updated in 1.46|
 | [[NWN9]] |
 | [[Paladin]] - Updated in 1.46|
 | [[Pale Master]] |
-| [[Ranger]] |
+| [[Ranger]] - Updated in 1.46|
 | [[Rogue]] - Updated in 1.46 |
 | [Shadow Thief of Amn renamed Guild Thief](https://github.com/Kaedrin/nwn2cc/wiki/Guild-Thief) |
 | [[Shadowdancer]] |
