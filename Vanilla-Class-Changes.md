@@ -13,20 +13,20 @@
 | [[Duelist]] |
 | [Dwarven Defender renamed Stalwart Defender](https://github.com/Kaedrin/nwn2cc/wiki/Stalwart-Defender) |
 | [[Eldritch Knight]] |
-| [[Fighter]] |
+| [[Fighter]] - Updated in 1.47|
 | [[Frenzied Berserker]] |
 | [[Harper Agent]] |
 | [[Monk]] |
 | [[NWN9]] |
-| [[Paladin]] |
+| [[Paladin]] - Updated in 1.47|
 | [[Pale Master]] |
 | [[Ranger]] |
-| [[Rogue]] |
+| [[Rogue]] - Updated in 1.47 |
 | [Shadow Thief of Amn renamed Guild Thief](https://github.com/Kaedrin/nwn2cc/wiki/Guild-Thief) |
 | [[Shadowdancer]] |
 | [[Sorcerer]] |
-| [[Spirit Shaman]] |
+| [[Spirit Shaman]] - Updated in 1.47|
 | [[Stormlord]] |
-| [[Swashbuckler]] |
+| [[Swashbuckler]] - Updated in 1.47|
 | [[Warlock]] |
 | [[Warpriest]] |
