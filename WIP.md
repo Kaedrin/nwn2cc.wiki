@@ -11,6 +11,8 @@ Post 1.46
 - [ ] Only one of gui_ccs_player_levelup.nss and gui_ccs_player_levelup_SP.nss should be included from Script Master. SP for the single player version. Add HB
 
 1.46.09
+- [ ] Check Khelgar crash
+- [ ] Check companion multiclass mod integration 
 New Races? Wait for EE Patch?
 - [ ] https://www.reddit.com/r/Pathfinder_RPG/comments/bencsl/extended_pathfinder_race_ability_bonus/
 - [ ] https://kaedrin-nwn2.blogspot.com/2017/07/new-races.html?m=1
