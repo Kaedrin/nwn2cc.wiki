@@ -12,12 +12,6 @@ Post 1.46
 - [ ] Generate PW Docs
 
 1.46.09
-New Races? Wait for EE Patch?
-- [ ] https://www.reddit.com/r/Pathfinder_RPG/comments/bencsl/extended_pathfinder_race_ability_bonus/
-- [ ] https://kaedrin-nwn2.blogspot.com/2017/07/new-races.html?m=1
-- [ ] https://web.archive.org/web/20130316031657/http://community.wizards.com/go/thread/view/75882/19546874/Master_Player_Race_List_Version_2.0
-- [ ] Review https://forums.giantitp.com/showthread.php?663058-Lesser-Planetouched-Clarification
-- [ ] https://minmaxforum.com/index.php?topic=1281.0
 - [ ] Insignia of Healing needs tlk update for change to Conjuration
 - [x] Stalwart Protector no longer requires Dwarf (missing 2da file)
 - [ ] Divine Might adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
@@ -50,6 +44,18 @@ New Races? Wait for EE Patch?
 - [ ] Fix cmi_option for Planetouched
 - [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
 - [ ] Move Rest repair code to legacy 1.46 cmi_option
+- [ ] [[Force Mage]] - With changes
+- [ ] New cmi_option for flat scaling has been added but it needs to be changed to deal 1/5 the damage calculated (since it calculated the total and didn't account for the 5 missiles, 60 x 5 is not a good idea LOL).
+- [ ] New cmi_options have been added to control the damage of Force Missiles (one for number of dize, one for dice size, one for mod, allowing the value to be controlled where 3d4+3 is the current setting)
+- [ ] Force Mage will no longer auto-maximize the Magic Missile spell at level 5 or auto-empower the Orb of Force spell.
+- [ ] Level 5 Force Mage will no longer maximize Force Missiles. This will keep the range of damage at 15d4+15 for 30-75 allowing for solid but not amazing damage. This will prevent level 8 chars from doing 75 unresisted damage.
+- [ ] Adjust Force Mage description
+- [ ] Enable Force Mage
+- [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
+- [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
+- [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
+- [ ] Update Silver Sword with new base classes
+* New Weapon in 1.46 or 1.47?
 - [ ] Punching Dagger (Simple, Dagger, Piercing Damage, d4, 20, x3, One-Handed)
 - [ ] Ripper Spear (Exotic, Spear, Piercing Damage, 2d6, 19-20, x2, Two-Handed)
 - [ ] Totem Spear (Exotic, Spear, Piercing or Slashing Damage, d10, 20, x3, Two-Handed)
@@ -66,17 +72,12 @@ New Races? Wait for EE Patch?
 - [ ] Mercurial Greatsword (Exotic, Greatsword, Slashing Damage, 2d6, 20, x4, Two-Handed)
 - [ ] Fullblade (Exotic, Fullblade, Slashing Damage, 2d8, 19-20, x2, Two-Handed) Requires Fullblade feat to wield (which requires Exotic)
 - [ ] Great Spear or Warpike Dwarven (2d6 and/or Piercing/Slashing) from Complete Warrior
-- [ ] [[Force Mage]] - With changes
-- [ ] New cmi_option for flat scaling has been added but it needs to be changed to deal 1/5 the damage calculated (since it calculated the total and didn't account for the 5 missiles, 60 x 5 is not a good idea LOL).
-- [ ] New cmi_options have been added to control the damage of Force Missiles (one for number of dize, one for dice size, one for mod, allowing the value to be controlled where 3d4+3 is the current setting)
-- [ ] Force Mage will no longer auto-maximize the Magic Missile spell at level 5 or auto-empower the Orb of Force spell.
-- [ ] Level 5 Force Mage will no longer maximize Force Missiles. This will keep the range of damage at 15d4+15 for 30-75 allowing for solid but not amazing damage. This will prevent level 8 chars from doing 75 unresisted damage.
-- [ ] Adjust Force Mage description
-- [ ] Enable Force Mage
-- [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
-- [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
-- [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
-- [ ] Update Silver Sword with new base classes
+* New Races? Wait for EE Patch?
+- [ ] https://www.reddit.com/r/Pathfinder_RPG/comments/bencsl/extended_pathfinder_race_ability_bonus/
+- [ ] https://kaedrin-nwn2.blogspot.com/2017/07/new-races.html?m=1
+- [ ] https://web.archive.org/web/20130316031657/http://community.wizards.com/go/thread/view/75882/19546874/Master_Player_Race_List_Version_2.0
+- [ ] Review https://forums.giantitp.com/showthread.php?663058-Lesser-Planetouched-Clarification
+- [ ] https://minmaxforum.com/index.php?topic=1281.0
 
 1.46.10
 - [ ] Check Khelgar crash
