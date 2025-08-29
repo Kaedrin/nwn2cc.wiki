@@ -9,10 +9,9 @@ Post 1.46
 - [ ] Generate MP tlk file
 - [ ] Generate non-English tlk files
 - [ ] Only one of gui_ccs_player_levelup.nss and gui_ccs_player_levelup_SP.nss should be included from Script Master. SP for the single player version. Add HB
+- [ ] Generate PW Docs
 
 1.46.09
-- [ ] Check Khelgar crash
-- [ ] Check companion multiclass mod integration 
 New Races? Wait for EE Patch?
 - [ ] https://www.reddit.com/r/Pathfinder_RPG/comments/bencsl/extended_pathfinder_race_ability_bonus/
 - [ ] https://kaedrin-nwn2.blogspot.com/2017/07/new-races.html?m=1
@@ -77,7 +76,11 @@ New Races? Wait for EE Patch?
 - [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
 - [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
 - [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
+- [ ] Update Silver Sword with new base classes
 
+1.46.10
+- [ ] Check Khelgar crash
+- [ ] Check companion multiclass mod integration 
 
 Include in changelog:
 
