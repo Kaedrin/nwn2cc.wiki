@@ -10,7 +10,7 @@ The 1.46 update is ready but I need to merge these 2 pages in order to generate 
 [[1.46]] which is likely correct but needs to be checked that fed into the WIP page. <br>
 [[WIP]] which has a lot of odds and ends I checked.
 
-[[New Base Class: Hospitaler|Hospitaler]] has the new color styling the rest of the pages will eventually take
+[[New Prestige Class: Hospitaler|Hospitaler]] has the new color styling the rest of the pages will eventually take
 
 Current sidebar for possible and likely content is drawn from text sources and hasn't been reviewed for actual implementation yet. If there is something that you would like to see (either from a pnp source like https://dndtools.net/ , https://www.d20pfsrd.com/ , or my collection of txt files which are mostly ready for NWN2 found here: https://github.com/Kaedrin/nwn2cc/tree/main/Text) please let me know in the discussion. When I get a chance I’ll create discussion topics for new classes, feats, spells, ect. 
 
