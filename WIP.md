@@ -82,6 +82,7 @@ Post 1.46
 1.46.10
 - [ ] Check Khelgar crash
 - [ ] Check companion multiclass mod integration 
+- [ ] Integrate Complete Craftsman support
 
 Include in changelog:
 
