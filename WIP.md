@@ -12,6 +12,7 @@ Post 1.46
 - [ ] Generate PW Docs
 
 1.46.09
+- [ ] Jagged Tooth mentions all creature weapons, not just slash/pierce?
 - [ ] Insignia of Healing needs tlk update for change to Conjuration
 - [x] Stalwart Protector no longer requires Dwarf (missing 2da file)
 - [ ] Divine Might adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
