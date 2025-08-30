@@ -13,6 +13,7 @@ Post 1.46
 - [ ] Update cmi_options wiki page with current values, row 46-47
 
 1.46.09
+- [ ] Update Sacred Fist desc
 - [ ] Jagged Tooth mentions all creature weapons, not just slash/pierce?
 - [ ] Insignia of Healing needs tlk update for change to Conjuration
 - [x] Stalwart Protector no longer requires Dwarf (missing 2da file)
