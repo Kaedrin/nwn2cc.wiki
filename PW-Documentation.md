@@ -46,3 +46,7 @@ ExecuteScript("cmi_mod_hb", OBJECT_SELF); //This is the module
 
 Special Note:
 PW's can comment out the IsModuleSupported line of the cmi_pc_loaded script because the Module Start already takes care of this. This is more for SP users.
+
+***
+
+Recommendations:
