@@ -10,6 +10,7 @@ Post 1.46
 - [ ] Generate non-English tlk files
 - [ ] Only one of gui_ccs_player_levelup.nss and gui_ccs_player_levelup_SP.nss should be included from Script Master. SP for the single player version. Add HB
 - [ ] Generate PW Docs
+- [ ] Update cmi_options wiki page with current values, row 46-47
 
 1.46.09
 - [ ] Jagged Tooth mentions all creature weapons, not just slash/pierce?
