@@ -2,7 +2,7 @@ Welcome to the nwn2cc wiki!
 
 Current Version 1.46.08
 
-**IMPORTANT WARNING - THE CODE IN THE REPO IS NOT QUITE READY FOR DISTRIBUTION YET, IT WILL BE ONCE THE MP VERSION IS GENERATED. THE WIKI WILL BE WORKED ON FURTHER ONCE 1.46 IS RELEASED**
+**IMPORTANT WARNING - THE CODE IN THE REPO IS NOT QUITE READY FOR DISTRIBUTION. IT’S THE REEASE CODE, BUT I MEED TO WORL ON THE REPO STRUCTURE. THE WIKI IS BEING WORKED ON WHILE 1.46 IS RELEASED**
 
 So things are a mess but they are moving along a pretty fast clip given I'm working to clean up a massive 1.46 update and get this site established. Bear with me while I work. If you are looking for the 1.42.1 source code you can find it here: https://neverwintervault.org/project/nwn2/hakpak/original-hakpak/kaedrins-prc-pack-v1421
 
