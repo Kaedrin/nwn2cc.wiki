@@ -127,6 +127,10 @@ Potential PrCs (move to subpage)
 * [[Spellthief Trickster | https://srd.dndtools.org/srd/classes/baseCad/spellthief.html#trickster ]]
 * [[Warsling Sniper | https://www.realmshelps.net/charbuild/classes/prestige/realms/warsling.shtml]]
 * [[Sublime Chord | https://dndtools.net/classes/sublime-chord/ ]]
+* [[Bloodhound | https://dndtools.net/classes/bloodhound/]]
+* [[Unseen Seer | https://dndtools.net/classes/unseen-seer/ ]]
+* [[
+
 
 [[Possible Feats]]
 
