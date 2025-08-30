@@ -126,6 +126,7 @@ Potential PrCs (move to subpage)
 * [[Spellwarp Sniper | https://dndtools.net/classes/spellwarp-sniper/ ]]
 * [[Spellthief Trickster | https://srd.dndtools.org/srd/classes/baseCad/spellthief.html#trickster ]]
 * [[Warsling Sniper | https://www.realmshelps.net/charbuild/classes/prestige/realms/warsling.shtml]]
+* [[Sublime Chord | https://dndtools.net/classes/sublime-chord/ ]]
 
 [[Possible Feats]]
 
