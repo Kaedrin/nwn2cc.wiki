@@ -6,9 +6,9 @@ Current Version 1.46.08
 
 So things are a mess but they are moving along a pretty fast clip given I'm working to clean up a massive 1.46 update and get this site established. Bear with me while I work. If you are looking for the 1.42.1 source code you can find it here: https://neverwintervault.org/project/nwn2/hakpak/original-hakpak/kaedrins-prc-pack-v1421
 
-The 1.46 update is ready but I need to merge these 2 pages in order to generate a changelog: <br>
-[[1.46]] which is likely correct but needs to be checked that fed into the WIP page. <br>
-[[WIP]] which has a lot of odds and ends I checked.
+The 1.46 update and the changelog is finally here: <br>
+[[1.46]] <br><br>
+[[WIP]] is where the ongoing work is tracked such as the current patch.
 
 [[New Prestige Class: Hospitaler|Hospitaler]] has the new color styling the rest of the pages will eventually take
 
