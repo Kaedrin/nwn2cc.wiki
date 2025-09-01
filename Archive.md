@@ -1,3 +1,6 @@
+1.46.08
+* Fixed XMLs for the ranger combat styles on the Complete Edition (sorry, testing with EE version).
+
 1.46.07
 * Dragon Shape now works correctly (tied to RacialTypes not working for EE, now separated additional download for Complete)
 * Insignia of Healing is now a Conjuration spell (from Enchantment). TLK needs update
@@ -36,6 +39,516 @@
 
 1.46.01
 * Fixed the classes that needed to be turned off (Death Blade, Optimist, Beastmaster)
+
+**Race Changes**
+* Genasi, Tieflings, and Aasimar lose their ECL and no longer gain the benefit of the cmi_option for martial weapon proficiency (Lesser planetouched rules)
+* Half-Drow gain +2 Con
+* Half-elves gain a +2 Con bonus
+
+[[New Base Classes]]
+* New Base Class: [[Skald]]  
+* New Base Class: [[Factotum]]  
+
+[[New Prestige Classes]]
+* New Prestige Class: [[Arbalest]]  
+* New Prestige Class: [[Beast Heart Adept]]  
+* New Prestige Class: [[Bloodline Exemplar]]   
+* New Prestige Class: [[Knight of the Wild]]
+* New Prestige Class: [[Loremaster]]
+* New Prestige Class: [[Mystic Reservist]]
+* New Prestige Class: [[Stalker of the Depths]]
+* New Prestige Class: [[Templar]]
+* New Prestige Class: [[Vengeance Taker]]
+
+[[New Feats]]
+* Arcane Heroism	
+* Arcane Mastery	
+* Arcane Servant of Darkness	
+* Battlefield Surveyor	
+* Blade of Shadow	
+* Companion Barding	
+* Crossbow Mastery	
+* Epic Diamond Soul	
+* Epic Empty Body	
+* Epic Rapid Reload	
+* Epic Reserve Feat Mastery	
+* Extra Recall Spirit I	
+* Extra Recall Spirit II	
+* Fighter Armor Training	
+* Fighter Weapon Training	
+* Fist of the Heavens	
+* Greater Inspire Heroics	
+* Grim Survival	
+* Heroes Call	
+* Heroic Ki	
+* Holy Icon of War	
+* Improved Heroes Call	
+* Improved Inspire Heroics	
+* Improved Reserve Feats	
+* Inspire Heroics (Toughness)	
+* Lightning Strikes Twice	
+* Protective Ward	
+* Reserve Feat Enhancement	
+* Reserve Feat Mastery	
+* Reward of Life	
+* Shadow Lyrist	
+* Siphon the Weave	
+* Unstoppable Ferocity	
+* Warband Arcanist	
+* Wild Hunter	
+* Wildfire Blades
+
+[[New Weapons | New Items]]
+* New Weapon: Bec de Corbin (Martial, Halberd, Blunt or Piercing Damage, d10, 20, x3, Two-Handed)
+* New Weapon: Bardiche (Martial, Halberd, Slashing and Piercing, d10, 19-20, x2, Two-Handed)
+* New Weapon: Guisarme (Martial, Halberd, Slashing only, 2d4, 20, x3, Two-Handed)
+* New Weapon: Fauchard (Exotic, Halberd, Slashing and Piercing, d10, 18-20, x2, Two-Handed)
+* New Weapon: Lucerne Hammer (Martial, Warhammer, Blunt or Piercing Damage, d12, 20, x2, Two-Handed)
+* New Weapon: Dwarven Longhammer (Exotic, Warhammer, Blunt, 2d6, 20, x3, Two-Handed)
+* New Weapon: Shortspear (Martial, Spear, Piercing, d6, 20, x2, One-Handed)
+* New Weapon: Pike (Exotic, Spear, Piercing, d10, 20, x3, Two-Handed)
+* New Weapon: Hooked Spear (Martial, Spear, Piercing, d8, 20, x4, Two-Handed)
+* New Weapon: Ranseur (Martial, Spear, Piercing, 2d4, 20, x3, Two-Handed)
+* New Weapon: Elven Curve Blade (Exotic, Greatsword, Slashing and Piercing, d10, 18-20, x2, Two-Handed)
+* New Weapon: Maul (Martial, Warmace, Blunt, 2d6, 20, x3, Two-Handed)
+* New Weapon: Great Flail (Martial, Flail, Blunt, d10, 19-20, x2, Two-Handed)
+* New Weapon: Broadsword (Martial, Longsword, Slashing and Piercing, 2d4, 20, x2, One-Handed)
+* New Weapon: Heavy Flail (Martial, Flail, d8, Blunt, 19-20, x2, One-Handed) (Added in 1.41, default Flail now)
+* New Weapon: Flail (Martial, Flail, d8, Blunt, 20, x2, One-Handed (some Flails uses this)
+
+[[Hexblade Changes | Hexblade]]
+* Hexblades are now repaired for number of curses per day as well as number of spells per day. This happens once per login session when you rest.
+* Ability Focus (Hexblade's Curse): Your Curses now debuff your target's Will save by 4 points even when you fail to curse them.
+* Arcane Strike: Deals 1 additional point of magic damage for every 5 levels past 5th (3 at 10th, 4 at 15th, 5 at 20th, 6 at 25th, and 7 at 30th) if Hexblade is the only class the character has.
+* Arcane Strikes will provide a +1 DC
+* Aura of Unluck is now instant
+* Boon of the Unlucky will provide a +1 DC with curses
+* Boon of the Unlucky: Now increases the concealment of Aura of Unluck by 10%
+* Bug fixed which now allows Epic Dark Companion to be taken
+* Curse of Lethargy and Curse of Silence can no longer affect the original target twice
+* Curse of Lethargy and Curse of Silence now get the location of the target to cycle spells instead of using the GetSpellTargetLocation call.
+* Curse of Lethargy and Curse of Silence updated with a targeting UI
+* Dark Companion spell name corrected (no longer Dreadful Wrath)
+* Epic Misfortune: Now increases your Curse DC by 1.
+* Extra Aura of Unluck: Now increases Aura duration by 2 rounds.
+* Extra Hexblade's Curse: Each feat increases your Curse DC by 1.
+* Fixed bug in stacking uses per day of level 2-4 spells.
+* Fixed bugs in AE cycling for curses
+* Hexblade and Factotum's Greater Magic Weapon now affects both hands to support dual wielders.
+* Hexblade caster level is now equal to their class level.
+* Hexblade gains bonus feats at 5,10,15,20,25,30
+* Hexblade removes the upcoming feats section of the class description
+* Hexblade spellcasting now provides more spells per day by level 20 (4 level 1, 4 level 2, 3 level 3, and 3 level 4 spells - an increase of +1 level 1 and 2 spells as follows:
+  * 1st Level: 0 at 4th, 1 at 5th, 2 at 9th, 3 at 13th, 4 at 17th
+  * 2nd Level: 0 at 7th, 1 at 8th, 2 at 12th, 3 at 16th, 4 at 20th
+  * 3rd Level: 0 at 10th, 1 at 11th, 2 at 15th, 3 at 19th
+  * 4th Level: 0 at 13th, 1 at 14th, 2 at 18th, 3 at 20th
+* Lingering Aura replaced with Arcane Mastery
+* Lingering Curse is going to provide a +1 DC with curses
+* Minor Shapeshift now lasts 1 round per caster level
+* Minor Shapeshift now provides a +1 DC with curses
+* New Feat: Arcane Heroism  
+* New Feat: Arcane Mastery  
+* New Feat: Arcane Servant of Darkness
+* New Feat: Epic Dark Companion
+* New Feat: Siphon the Weave  
+* Practiced Caster (Hexblade): Your Mettle ability now provides 10 + Hexblade level Spell Resistance at level 13. Spellcasting Prodigy improves this by +2.
+* Replaced Augment Familiar with Ghostly Visage
+* Replaced Hound of Doom with Haste
+* Replaced Identify with Shield
+* Replaced Slow with Spiderskin (no VFX)
+* Siphon the Weave increases your Curse DC by 1.
+* Spellcasting Prodigy now adds +1 additional cast per day of each spell level known for Hexblades (maximum still 8 )
+* Spiderskin now lasts 10 minutes per CL
+* Vampiric Touch casts as though maximized and caps at 15d6.
+
+**Class Skills**
+* Anointed Knight now has Taunt as a class skill
+* Bard now has Intimidate as a class skill.
+* Blackguard now has Taunt as a class skill
+* Champion of the Wild now has Taunt as a class skill
+* Dragon Warrior now has Taunt as a class skill
+* Dread Pirate now has Taunt and Parry as class skills
+* Dwarven Defender now has Lore and Taunt as class skills
+* Monk gains Taunt as a class skill
+* Nightsong Enforcer now has Taunt and Parry as class skills
+* Ninja now has Taunt and Parry as class skills
+* NWN9 now has Taunt as a class skill
+* Paladin now has Taunt as a class skill
+* Ranger now has Taunt as a class skill
+* Scout now has Taunt and Parry as class skills
+* Shining Blade gains Craft Alchemy as a class skill
+* Sorcerer gains Craft Armor, Craft Weapon, and Craft Trap as a class skill
+* Thug now has Appraise as a class skill.
+* Warrior of Darkness now has Taunt as a class skill
+* Whirling Dervish now has Taunt and Parry as class skills
+* Wilderness Stalker now has Taunt and Parry as class skills
+
+**Rogue Changes**
+* High BAB at 21+
+* Rogue description updated to indicate they have access to HiPS at 13+
+
+**Frenzied Berserker Changes**
+* Frenzy now deals 6 damage a round instead of 12, and only 2 if you have any barbarian levels (matching pnp)
+* Inspire Frenzy now grants Frenzy equal to yours (duration, effect) except for Deathless which is still self only
+* Frenzy and Inspired Frenzy last 10x as long on NPCs (boost for enemies)
+
+**Warlock Changes**
+* Warlock's Caster's Lament removes Ret Invis and Walk Unseen
+* Warlock's Devour Magic removes Ret Invis and Walk Unseen
+* Warlock's Curse of Despair removes Ret Invis and Walk Unseen
+* Warlock's Invisibility Purge removes Ret Invis and Walk Unseen
+* Warlock's Voracious Dispel removes Ret Invis and Walk Unseen
+* Warlock's Charm removes Ret Invis and Walk Unseen
+* Warlock's Dead Walk removes Ret Invis and Walk Unseen
+* Word of Changing now gains the 28 SR the form has
+
+**Neverwinter Nine Changes**
+* Neverwinter Nine renamed to Protector
+* Neverwinter Nine's Protective Aura affected area is now 20' and improves to 30' at 4th level.
+* Neverwinter Nine's Protective Aura now provides Dodge AC instead of Deflection AC. Aura range doubled.
+
+**Fighter Changes**
+* Armor Training: Starting at 3rd level, a fighter learns to be more maneuverable while wearing armor. Whenever he is wearing armor, he reduces the armor check penalty by 1 (to a minimum of 0) and increases the maximum Dexterity bonus allowed by his armor by 1. Every four levels thereafter (7th, 11th, and 15th), these bonuses increase by +1 each time, to a maximum –4 reduction of the armor check penalty and a +4 increase of the maximum Dexterity bonus allowed. This bonus is lost if the character has levels in any class other than Fighter, Divine Champion, or Weapon Master.
+* Armor Mastery: At 19th level, a fighter gains DR 5/— whenever he is wearing armor or using a shield. This bonus is lost if the character has levels in any class other than Fighter, Divine Champion, or Weapon Master.
+* Weapon Training: Starting at 5th level, a fighter gains a +1 bonus on attack and damage rolls. Every four levels thereafter (9th, 13th, 17th, and 20th), the bonuses increase by +1. This bonus is lost if the character has levels in any class other than Fighter, Divine Champion, or Weapon Master.
+
+**Shadow Dancer Changes**
+* Shadow Daze uses per day changed from 1 to 3
+* Shadow Daze refunds it's use if it fails to affect the target
+
+**Spirit Shaman Changes**
+* Chastise Spirit damage increased from d4/level to d6/level
+* Spirit Shaman class description updated to mention it uses Wisdom for DC and spells known.
+* Spirit Form changed from 
+     * 50% concealment for 5 rounds `to`
+     * 50% concealment, a Deflection AC bonus equal to her Charisma modifer, and Spell Resistance equal to 11 + her character level for 10 rounds.
+* New Feat: Extra Recall Spirit I
+* New Feat: Extra Recall Spirit II
+
+**Ninja Changes**
+* Ghost Step now has an alternate text message
+
+**Ghost Faced Killer Changes**
+* Ghost Sight gained at 7th
+* Ghost Step now has an alternate text message
+
+**Swashbuckler changes**
+* Evasion is now granted at level 9
+* Improved Evasion is now granted at level 16
+* Bleeding Wound - At 6th level, when a Swashbuckler hits with a successful sneak attack, he inflicts a bleeding wound that deals 2 points of damage per round for 3 rounds. This damage stacks with previous damage caused by a Bleeding Wound attack. He must be either unarmed or wielding only light weapons in order to inflict a Bleeding Wound. At 12th level, the damage increases to 4 per round, and at 18th level, it increases to 6 points per round. Each level of Bleeding Wound counts as one die of sneak attack damage for purposes of class and feat prerequisites. Swashbucklers gain a bonus feat at 6, 10, 14, 18, 22, 26, and 30. They also gain a bonus epic feat at 23, 26, and 29th level.
+
+**Paladin changes**
+* New Feat: Channel Positive Energy at 4th
+* New Spell: Magic Vestment available at 3rd level spells
+* Gains Will save as High
+* Paladin spellcasting now provides more spells per day by level 20 (4 level 1, 4 level 2, 3 level 3, and 3 level 4 spells - an increase of +1
+ level 1 and 2 spells as follows:
+  * 1st Level: 0 at 4th, 1 at 5th, 2 at 9th, 3 at 13th, 4 at 17th
+  * 2nd Level: 0 at 7th, 1 at 8th, 2 at 12th, 3 at 16th, 4 at 20th
+  * 3rd Level: 0 at 10th, 1 at 11th, 2 at 15th, 3 at 19th
+  * 4th Level: 0 at 13th, 1 at 14th, 2 at 18th, 3 at 20th
+
+New Ability: Channel Positive Energy (Su):
+Type of Feat: Class
+Specifics: When a paladin reaches 4th level, she gains the supernatural ability to channel positive energy. Using this ability consumes two uses of
+her turn undead ability. Channeling energy causes a burst that affects all creatures in a 30-foot radius centered on the cleric. The amount of damage
+dealt or healed is equal to 1d6 points of damage plus 1d6 points of damage for every two paladin levels beyond 1st (2d6 at 3rd, 3d6 at 5th, and so
+on). At 20th level the Paladin always heals or harms for the maximum value. Undead creatures will take damage from the channeled energy and will
+receive a Will save to halve the damage. The DC of this save is equal to 10 + 1/2 the paladin's level + the paladin's Charisma modifier.
+Paladin description updated to indicate their caster level is equal to their class level.
+
+**Ranger Changes**
+* New Companion - White Wolf
+* New Companion - White Leopard
+* New Combat Style - Shadow
+* New Combat Style - Crossbow
+* Ranger description updated to indicate their caster level is equal to their class level by default.
+* Ranger Full Caster level option now accounts for Marksman
+* Ranger gains Intimidate as a class skill
+* Ranger gains Demoralize Opponent at level 1
+* HiPS is granted at 14th instead of Outdoor HiPS at 17th
+* Ranger spellcasting now provides more spells per day by level 20 (4 level 1, 4 level 2, 3 level 3, and 3 level 4 spells - an increase of +1 level 1 and 2 spells as follows:
+  * 1st Level: 0 at 4th, 1 at 5th, 2 at 9th, 3 at 13th, 4 at 17th
+  * 2nd Level: 0 at 7th, 1 at 8th, 2 at 12th, 3 at 16th, 4 at 20th
+  * 3rd Level: 0 at 10th, 1 at 11th, 2 at 15th, 3 at 19th
+  * 4th Level: 0 at 13th, 1 at 14th, 2 at 18th, 3 at 20th
+
+**Companion changes**
+* Silver Fang companion feat renamed to Unstoppable Ferocity and changed to be +1 regen for every 3 HD (maximum +5 regen).
+* Druid's Silver Fang feat renamed to Grim Survival and now provides a +4 Survival bonus.
+* All animal companions gain bonus feats from the following list in the order listed (one free feat for every 3 HD of the companion). This is due to animal companions only being given one feat by OEI and not the one per 3 HD they should have. All companions get the same feats (bear, wolf, etc). Elementals do not receive this bonus.
+  * Luck of Heroes (at 3 HD)
+  * Dodge (at 6 HD)
+  * Weapon Focus (Creature) (at 9 HD)
+  * Toughness (at 12 HD)
+  * Steadfast Determination (at 15 HD)
+  * Blind Fight (at 18 HD)
+  * Epic Precision (at 21 HD)
+  * Epic Toughness I (at 24 HD)
+
+**Dwarven Defender Changes**
+* Renamed Stalwart Defender
+* Alignment restriction removed
+* Dwarf race restriction removed
+
+**Monk Update**
+* New Feat: Epic Empty Body
+* New Feat: Heroic Ki
+* New Feat: Epic Diamond Soul
+* New Feat: Fist of the Heavens
+* New Feat: Lightning Strikes Twice
+* High BAB from 21-30
+* Additional Class Skills: Intimidate, Taunt
+* Change bonus epic feats from 24/28 to 23/26/29
+* Bonus Feat at 1st: Weapon Focus (Unarmed), Weapon Focus (Quarterstaff)
+* Bonus Feat at 4th: Unarmed Combat Mastery
+* Bonus Feat at 10th: Weapon Specialization (Unarmed), Weapon Specialization (Quarterstaff)
+* Bonus Feat at 14th: Greater Weapon Focus (Unarmed), Greater Weapon Focus (Quarterstaff)
+* Bonus Feat at 18th: Greater Weapon Specialization(Unarmed), Greater Weapon Specialization(Quarterstaff)
+* Bonus Feat at 22nd: Epic Weapon Focus (Unarmed), Epic Weapon Focus (Quarterstaff)
+* Bonus Feat at 26th: Epic Weapon Specialization (Unarmed), Epic Weapon Specialization (Quarterstaff)
+* Bonus Feat at 30th
+* Wholeness of Body can be used 1 time for every 3 monks levels. Wholeness of Body now provides 1 point of regen for 3 minutes when used if the character
+only has Monk levels.
+
+New Feat: Lightning Strikes Twice
+Prerequisites: Monk 5
+You gain an attack bonus with unarmed and quarterstaff attacks, starting at +1. This bonus improves by +1 for every 5 additional monk levels (to a
+maximum of +4 at 20th level). You also deal an additional 2 points of lightning damage on your unarmed or quarterstaff attacks. This bonus is
+valid when Unarmed Combat Mastery is valid. If you take levels in any class except monk you will only gain the lightning damage bonus.
+
+New Feat: Fist of the Heavens
+Your favor with the Gods has gifted you with the ability to wreathe your fists or quarterstaff with sacred flames.
+Prerequisites: Ki strike (Adamantine), Intuitive Attack
+Benefit: You add your Wisdom modifier as divine damage to your unarmed and quarterstaff attacks (total bonus may not exceed 1/2 your Monk level or +6,
+whichever is lower). This bonus caps at +2 if you multiclass. Unarmed Combat Mastery now deals divine damage.
+
+New Feat: Epic Diamond Soul
+Prerequisites: Diamond Soul, Heroic Ki
+Benefit: A monk gains spell resistance equal to his current monk level + 14 as long as he does not have levels in any other class.
+
+New Feat: Heroic Ki
+Your skill at mixing the arcane arts with martial skill are such that you inspire others with your heroics.
+Prerequisites: Monk 5
+Benefit: You gain the benefits of the Heroism spell at all times. These benefits improve to those of Greater Heroism once you obtain 11 levels in
+Monk. This bonus will not stack with the Heroism or Greater Heroism spells. This feat has no effect if you take any non-Monk levels.
+
+**Reserve Feat Changes**
+* Reserve feats no long damage allies.
+* Reserve feats now deal d3+3 damage per level activated
+* Umbral Shroud now lasts 1 round plus one additional round for every 2 spell levels (rounded down).
+* Umbral Shroud now inflicts a 5% miss chance on a failed save.
+* Sickening Grasp has a penalty equal to half the spell level, rounded down (-2 minimum).
+* Acidic Splatter, Clap of Thunder, and Invisible Needle now deal (d3+3) per spell level.
+* Winter's Blast, Storm Bolt, and Fiery Burst no longer have a Reflex save if you have any levels in Mystic Reservist for the purpose of dealing damage.
+* Clap of Thunder now activates with Crumble, Leonal's Roar, and Wounding Whispers.
+* Winter's Blast now uses a Fortitude save instead of Reflex (and Mystic Reservist removes the save)
+* New Feat: Reserve Feat Mastery - adds half the spell level to DC, rounded up (maximum +5)
+* New Feat: Epic Reserve Feat Mastery - adds the spell level to the DC, replaces Reserve Feat Mastery, requires Reserve Feat Mastery
+* New Feat: Reserve Feat Enhancement - adds secondary effects exactly like the orb spells, requires Reserve Feat Mastery
+* New Feat: Improved Reserve Feats - bypass resists, requires Reserve Feat Mastery
+* Hurricane Breath now adds two points from your highest mental ability to the DC roll.
+* Winter's Blast now activates with Arc of Frost and Call Frost
+* Fiery Bust now affects a 30' burst area
+* Winter's Blast now affects a 30' cone area
+* Reserve feats now use the highest mental stat
+* Hurricane Breath range is now S
+* Increased Acidic Splatter/Invisible Needle to M range. Removed 5' per spell level range text
+* Storm Bolt is now a 30' bolt, not a 60' bolt
+
+**Charnag Maelthra changes**
+* Class renamed to Elite Commando
+* Class may not take Stalker of the Depths
+* Elite Commando no longer provides sneak attack when you take a path other than Shadow. Those with too many dice of sneak attack will be fixed in 1.46.
+* Elite Commando text description updated to remove any traces of the Underdark Marauder or Charnag Maelthra.
+
+**Deity Changes**
+* Corellon Larethian can now accept Paladins and LG clerics
+* Selune can now accept Paladins - er Netheril - Empires of Magic. Guardians of Light 
+* Shevarash now allows Druids
+* Deep Sashelas added
+* Uthgar added
+* Tiamat added
+* Ulutiu added
+
+**Skald Updates**
+* Adrenaline Boost now autotargets the caster.
+* Adrenaline Boost now provides 5 additional points of temporary health.
+* Skald icon changed to Swashbuckler icon
+
+New Feat: Hero's Call
+You drive your allies even harder with tales of the greatest heroes in the land.
+Prerequisites: Skald 1
+Benefit: Your adrenaline boost ability now always provides twice the bonus as though you and your allies were always below 50% health. In addition,
+your allies (but not yourself) gain a +1 bonus to Dodge AC. When you use the Adrenaline Boost ability, you become immune to silence for the duration.
+
+New Feat: Improved Hero's Call
+You personalize your encouragement to your allies, driving them on as though they were the great heroes of lore.
+Prerequisites: Skald 1, Hero's Call
+Benefit: Your adrenaline boost ability now always provides twice the bonus as though you and your allies were always below 50% health. If they
+actually are below 50% health they instead gain three times the bonus. In addition, your allies (but not yourself) gain a +1 bonus to Dodge AC and
+attack bonus.
+
+New Feat: Improved Inspire Heroics
+Prerequisites: Skald 5
+Benefit: Your Inspire Heroics (Health) ability now provides an additional point of regeneration. Your Inspire Heroics (Aggression) ability now
+provides an additional point of damage. Your Inspire Heroics (Protection) ability now provides an additional point of Dodge AC.
+
+New Feat: Greater Inspire Heroics
+Prerequisites: Skald 11, Improved Inspire Heroics
+Benefit: Your Inspire Heroics (Show of Arms) ability now provides an additional +2 enhance bonus to Strength and Dexterity. Your Inspire Heroics
+ability now provides +1 to Will saves for every five levels of Skald (maximum +6 at 30th).
+
+New Feat: Inspire Heroics (Toughness)
+Prerequisites: Skald 1
+Benefit: Your inspire heroics ability now also provides 1% physical damage immunity for every 2 levels of Skald (maximum +15% to blunt, piercing, and
+slashing at 30th level). When you use the Adrenaline Boost ability, you become immune to being stunned for the duration.
+
+**Bug Fixes**
+* Eldritch Disciples Healing Blast is no longer treated as hostile
+* Gust of Wind is now correctly available to Bards at level 3
+* Whirling Dervish now correctly stacks sneak dice
+* Arcane Archer description no longer indicates Tumble is a class skill 
+
+**Spell Changes**
+* Hawkeye is now a level 1 spell for Druids and Rangers
+* Sacred Haven can now correctly target the casting Paladin and not just others
+* Divine Protection now affects the Paladin caster
+* Bigbys Interposing Hand now uses the higher of the targets Str or Dex for the ability roll
+* Deep Slumber now correctly affects up to 10 HD creatures (up from 6) and the description matches the d10 + 10 amount of HD affected
+* Insignia of Healing gains 2 points of regen 
+* Strategic Charge now lasts Turns instead of Rounds
+* Zeal now lasts Turns instead of Rounds
+* Summon now has a switch to make it turns instead of rounds, default to on
+* Web spell no longer mentions a spell resistance check
+* Bards may now cast Gust of Wind
+* All clone spells have a HD cap equal to half their caster level similar to pen and paper.
+* All clone spells now only work on hostile targets
+* Banishment now affects elementals
+* Bigby's Forceful and Grasping hand now account for the higher of the targets Strength and Dexterity as a trip attack should.
+* Blackguard's Manifest Death spell now correctly works
+* Clone spells may no longer be cast while possessing a familiar.
+* Cloudkill now correctly kills players with a zero Con during the heartbeat instead of just when entering the cloud.
+* Cloudkill now sends a message to the player when they are killed due to a 0 Con.
+* Cloudkill now sends a message to the player when they take Con damage.
+* Utterdark blast no longer mentions healing undead.
+* Tortoise Skin no longer has a VFX (replaced with Premonition)
+* Dismissal and Banishment will no longer kill animal companions and familiars
+* Deep Slumber now affects up to 10 HD creatures. Creatures Immune to sleep no longer count against the affected HD total.
+* Vampiric Feast no longer summons a shadow.
+* Fix for Hexblade's Mirror Image shorting out after one hit
+* Factotum's Greater Magic Weapon now affects both hands to support dual wielders.
+* Ghostly Visage enabled for Hexblades (formerly augment familiar)
+* Mass Drown no longer has a spell resist check
+
+[[New Feats]]
+
+**Feat Changes**
+* Defensive Roll now has 10 uses per day, up from 1
+* Epic Mass Heal is usable twice per day
+* Neverwinter Nine's Protective Aura now provides Dodge AC instead of Deflection AC. Aura range doubled
+* Devoted Tracker only requires 1 level of Paladin (not 5)
+* Second Wind healing is based on caster level, not hit dice. Now adds 2 points of regen
+* Anointed Knight and Warrior of Darkness: Anoint Weapon and Darkling Weapon now affect the off-hand
+* Elemental Warrior's Elemental Affinity increases to 20 at level 5
+* Inspire Frenzy now respects Tireless
+* Umbral Shroud reserve feat now inflicts a 5% even on a successful save
+* Hurricane Breath reserve feat now gains up to 2 DC from your highest mental attribute
+* Clap of Thunder reserve feat now triggers off Leonal's Roar and Crumble
+* Sickening Grasp reserve feat now scales up to half the trigger spell level (-4 max) up from -2
+* Ashbound feat now accepts Telthor Companion and Beastmaster Companion
+* Blade of Shadows prereqs changed to include normal 2d6 sneak attack, no longer account for NWN9's frantic reactions.
+* Blind-Fighting now provides immunity to blindness (except for the Yuan-ti)
+* Frenzy lasts 10x at long for NPCs
+* Frenzy no longer damages NPCs
+* Ghost Step now has alternate text to indicate the player just dissapeared.
+* Improved Aura of Despair no longer requires Cha 25, now requires Cha 21 and Blackguard 8
+* Protective Ward feat - it treats Paladin and Knight of the Wild levels as Ranger levels at level 2 Knight of the Wild
+* Rage duration on NPCs 10x
+* Resting will add the passive feats for Fighters if they do not have it yet
+* Sacred Purification now heals/harms for 1d8 for every 2 points of Charisma modifier plus your Charisma modifier. A 22 Charisma (+6) now heals for 3d8 + 6.
+* Wildfire blades allows IB levels to count as Ranger for Protective Ward.
+* Touch of Healing accounts for the new heals
+* Wild Marksman renamed Wild Huntsman to support both Marksman and Arbalest
+
+**Feat Fixes**
+* Shield feat description changed for clarity (no longer mentions only vanilla classes getting it for free)
+* Epic Improved Aura of Despair correctly has a 21 Charisma (not 25) as a requirement
+* Ashbound feat correctly requires Animal Companion
+* Devoted Tracker correctly only requires 1 level of Paladin
+* Epic Paragon Visionary correctly requires 8d6 Eldritch Blast
+* Fiery Burst description updated to mention 15' radius burst not 30' to match script 
+* Fiery Burst now shows the affected area
+* Winters Blast now shows the affected area
+* Eldritch Disciple's Healing Blast now shows the affected area
+* Sacred Purification correctly tied to Turn Undead uses
+* Guttural Invocations correctly requires 13 Wisdom
+* Paragon Visionary correctly requires 8d6 blast dice
+* Frightful Attack now respects the difference in hit dice
+* Touch of Healing now triggers of Insignia of Healing, Heal Light Wounds, Heal Serious Wounds, Heal Moderate Wounds, Heal Critical Wounds, and Heal (Ranged)
+* Snowflake Wardance correctly applies fatigue if you don't have Tireless
+* Divine Vengeance now correctly links/consumes Turn Undead uses
+* Frightful Attack will now properly respect immunities as well as the hit dice of all parties involved.
+* Gift of Healing now shows the affected area
+* Oversized two-weapon fighting fixed for small races (courtesy of the PW Ashaba)
+* Insignia of Healing is now a Conjuration spell (from Enchantment).
+
+[[New Spells]]
+* Ranged Cure Wounds have been added at +1 spell level
+
+**General Changes**
+* Skullclan Hunter now mentions it has Paladin spellcasting progression.
+* Cloth weighs 1/5 normal (.2 vs 1)
+* Vampiric Regen enchant can now be placed on Ranged Items
+* Wounding enchant can now be placed on Gloves
+* Fey and Undead are now medium BAB up from low for more challenge
+* Most creature types have a base skill of 2, up from 0-1
+* Dervish class description no longer uses a term the pnp source uses
+* Sacred Fist now has 10/10 progression according to the Complete Divine errata (text wins over table). 
+* Sacred Fist ability Sacred Flames is now Supernatural
+* The Touch of Fatigue spell, Snowflake Wardance feat, and Inspire Frenzy abilities will no longer apply fatigue if you have the Tireless feat. Currently only Rage, Frenzy, and Dervish Dance ignore fatigue for Tireless.
+* Added EffectHeal to AnimalCompanion after it has been summoned to account for Toughness
+* Bonus HP fix from RoT
+* Bug with full caster level option not respecting the Pathfinder setting fixed. Rangers/Paladins will now correctly get CL - 3 when Option 2 is set in the options.
+* Changes to existing scripts that check for weapon types to support the new weapons.
+* Child of Night no longer shows Listen as a class skill
+* CICraftCraftWand function in x2_inc_craft fixed so that FS/SS are added to the divine use limitation set
+* cmi_s2_fervor needs to cap at 10 Templar levels, not 24 (+5 vs +12)
+* Critical fix for engine bug with Practiced Invoker causing Eldritch Blasts to only deal 2d6 regardless of what your blast die should be/shows on the character sheet.
+* Dark Lantern now mentions that Crippling Strike must be taken while leveling up as a Dark Lantern.
+* Doomguide description mentions it gets exotic weapon proficiency
+* Elemental Warrior gains 20 to their energy resist at level 5.
+* Frenzied Berserker's Frenzy description updated to indicate it only deals 2 damage per round when you have barbarian levels and 6 if you do not.
+* Gloves no longer require any armor proficiency to wear.
+* IsLightArmorValid split into IsNoArmorValid and IsLightArmorValid so light armor works correctly (Dervish armor issue)
+* Monk and Rogue class descriptions now mention they have high bab at 21-30
+* Monks are now repaired for any missing feats. This happens once per login session when you rest.
+* New Unlimited Ammo item properties added to the toolset.
+* Paladin and Ranger caster level options gains a new option for CL - 3 (matching Pathfinder)
+* Templar class description no longer mentions any ties to a deity's favored weapon
+* Templar levels now stack with Paladin for the purposes of LoH.
+* Update description of Unarmed Combat Mastery to include the polymorph penalty.
+* Whirling Dervish levels now correctly stack for sneak attack
+* cmi_includes updated with new weapon types, new damage type
+* Oversized Two Weapon Fighting updated for new weapons
+* Melee Mastery feats updated for new weapons 
+* Snowflake Wardance updated with new weapons
+* Stormlord updated to handle Short Spear, Hooked Spear, and Pike
+* Factotum changed to any alignment and text updated to reflect that
+* Hospitaler dialog isn't working with EE so they now gain an additional bonus feat at level 1 for picking the spellcasting feat. If they choose NOT to pick a spellcasting progression choice they will get a bonus feat but no spells (cls_bfeat_hosp and cls_feat_hosp). Update TLK to indicate this 
+* Skullclan Hunter now requires 1 level of Paladin since advancing progression without Paladin levels causes a crash 
+* Duplicate Grim Survival and Unstoppable Ferocity feats removed
+* EE levelup xml adjusted to allow for new combat styles (Rangers now have access to the 3 new styles)
+* Moon Elf colors restored
+* EE Levelup xml hooked to add ccs levelup script call missing from Complete edition
+* Add new blueprints to the Jeannie store
+* Ranger with Shadow style added to the sneak counter script
+* Ranger with Shadow style added to the sneak stacking script
+* Dragon Shape now works correctly in EE (tied to RacialTypes not working for EE, now separated additional download for Complete)
+* Stalker of the Depths added to the sneak counter script
+
+Wait, you made it this far?!
 
 
 1.42.1 changes
