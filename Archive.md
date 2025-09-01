@@ -40,6 +40,9 @@
 1.46.01
 * Fixed the classes that needed to be turned off (Death Blade, Optimist, Beastmaster)
 
+### 1.46
+<br>
+
 **Race Changes**
 * Genasi, Tieflings, and Aasimar lose their ECL and no longer gain the benefit of the cmi_option for martial weapon proficiency (Lesser planetouched rules)
 * Half-Drow gain +2 Con
