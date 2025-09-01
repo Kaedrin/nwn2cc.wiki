@@ -51,3 +51,10 @@ PW's can comment out the IsModuleSupported line of the cmi_pc_loaded script beca
 
 Recommendations:
 Reviewing content currently for suggestions to turn off/tweak
+
+Current List
+1. Add a relevel NPC till things are settled on balance
+1. Disable the Heartwarder and Dragon Disciple because you can't relevel these correctly due to the stat increases. A proper relevel npc would delete the char and let you recreate with the same xp (suggest storage where they can store their items).
+1. Disable Avenger and just allow the Assassin to have any alignment (which is currently is set to)
+1. Replace Keen Senses with a spot bonus or Skill Focus (Spot). It's abusively good for pvp as it exists. NWNx4 may have a better replacement/fix for it.
+1. 
