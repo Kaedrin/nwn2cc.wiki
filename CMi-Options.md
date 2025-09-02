@@ -1,7 +1,7 @@
 Configuration options for the cmi_options file.
 The cmi_options.2da file, found in the "Core 2DA" directory, drives the optional content in my content pack.
 
-For the options: 0 is off, 1 is on.
+For the options: 0 is off, 1 is on unless otherwise specified.
 
 Rows 47/48 from 1.46 are missing. Defaults have changed and need to be updated.
 
