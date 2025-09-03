@@ -69,6 +69,7 @@ Potential Base Classes (move to subpage)
 * [[Inquisitor - using Weapon Champion instead of Magister/Spells | https://www.d20pfsrd.com/classes/base-classes/inquisitor/ ]]
 * [[Hunter | https://www.d20pfsrd.com/classes/hybrid-classes/hunter/ ]]
 * [[Clockwork Adept | https://www.d20pfsrd.com/classes/3rd-party-classes/storm-bunny-studios/clockwork-adept/ ]]
+* [[Shadow Caster | https://srd.dndtools.org/srd/classes/baseTom/shadowcaster.html ]]
 
 Potential PrCs (move to subpage)
 * [[Black Fist]]
