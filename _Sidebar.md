@@ -1,3 +1,5 @@
+[[Latest Update Contents]]
+
 [[New Base Classes]]
 
 [[New Prestige Classes]]
