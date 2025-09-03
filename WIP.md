@@ -27,6 +27,7 @@ Post 1.46
 - [ ] Templar gains Taunt as a class skill (TLK updated)
 - [ ] Arbalest gains Taunt as a class skill (TLK updated)
 - [ ] Review if Marksman needs Taunt as a class skill (TLK updated)
+- [ ] Review if Arbalest needs Taunt as a class skill (TLK updated)
 - [ ] Ranger description updated to mention new combat styles
 - [ ] Correct the zero row error in Palemaster and Full spell progression (does not affect game, just 2da parsers)
 - [ ] Check reserve feats for epic spell support
