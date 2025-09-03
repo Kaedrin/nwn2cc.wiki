@@ -3,6 +3,8 @@ Current Known Users
 * Baldur's Gate
 * [FR]La Colere d'Aurile
 * DEU Rivin.de
+* [PL] Polski serwer Aeris
+
 
 Upcoming Users
 * Racconti Di Baldur's Gate (formerly Racconti Delle Valli)
