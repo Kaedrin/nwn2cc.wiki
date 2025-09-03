@@ -13,6 +13,7 @@ Post 1.46
 - [ ] Update cmi_options wiki page with current values, row 46-47, review suggested defaults as well
 
 1.46.09
+- [ ] Vengeance Taker and Stalker of the Depths have their skill 2da files now
 - [ ] Sacred Purification cooldown removed
 - [ ] Update Sacred Fist desc
 - [ ] Jagged Tooth mentions all creature weapons, not just slash/pierce?
