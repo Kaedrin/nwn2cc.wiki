@@ -1,3 +1,5 @@
+Review these for the pathfinder rules at the bottom. Review the existing races for the pathfinder rules at the bottom.
+
 | Race | Attributes | Favored |
 | :--- | :--- | :--- |
 |Aasimar (Idyllkin) |+2 Con, +2 Cha  | Favored: Druid|
