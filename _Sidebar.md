@@ -4,7 +4,8 @@
 
 [[Vanilla Class Changes]]
 
-[[New Races - Needs Wiki/Not in EE | http://nwn2customcontent.wikidot.com/races]]
+[[New Races - Needs Wiki/Not in EE | http://nwn2customcontent.wikidot.com/races]] <br>
+[[New Races WIP| New Races]]
 
 [[New Feats]] 
 
