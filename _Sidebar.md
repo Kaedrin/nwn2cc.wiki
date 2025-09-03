@@ -1,4 +1,4 @@
-[[1.46 | Latest Update Contents]]
+[[Latest Update Contents | 1.46]]
 
 [[New Base Classes]]
 
