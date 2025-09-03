@@ -131,7 +131,11 @@ Potential PrCs (move to subpage)
 * [[Sublime Chord | https://dndtools.net/classes/sublime-chord/ ]]
 * [[Bloodhound | https://dndtools.net/classes/bloodhound/]]
 * [[Unseen Seer | https://dndtools.net/classes/unseen-seer/ ]]
-* [[
+* [[Darkwood Stalker | https://srd.dndtools.org/srd/classes/prestigeCwar/darkwoodStalker.html]]
+* [[Horned Harbinger | https://dnd.arkalseif.info/classes/horned-harbinger/index.html]]
+* [[Master of Shrouds | https://dndtools.net/classes/master-of-shrouds/]]
+* [[Icesinger | https://www.realmshelps.net/charbuild/classes/prestige/general/icesinger.shtml]]
+
 
 
 [[Possible Feats]]
