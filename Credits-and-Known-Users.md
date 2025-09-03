@@ -4,7 +4,7 @@ Current Known Users
 * [FR]La Colere d'Aurile
 * DEU Rivin.de
 * [PL] Polski serwer Aeris
-
+* Sephael
 
 Upcoming Users
 * Racconti Di Baldur's Gate (formerly Racconti Delle Valli)
