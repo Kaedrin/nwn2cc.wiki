@@ -7,3 +7,5 @@
 | Ranged Cure Moderate Wounds | B3 C3 D4 P4 R4 |
 | Ranged Cure Serious Wounds | B4 C4 D5 P5 R5 |
 | Ranged Heal | C7 D8 |
+
+All other spell descriptions from 1.42.1 will be documented soon.
