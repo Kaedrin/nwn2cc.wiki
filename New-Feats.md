@@ -36,3 +36,5 @@
 | Warband Arcanist | TBD |      |
 | Wild Hunter| TBD |      |
 | Wildfire Blades | TBD |      |
+
+All other feat descriptions from 1.42.1 will be documented soon.
