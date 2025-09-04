@@ -11,8 +11,10 @@ Post 1.46
 - [ ] Only one of gui_ccs_player_levelup.nss and gui_ccs_player_levelup_SP.nss should be included from Script Master. SP for the single player version. Add HB
 - [ ] Generate PW Docs
 - [ ] Update cmi_options wiki page with current values, row 46-47, review suggested defaults as well
+- [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
+- [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
 - [ ] Sacred Purification cooldown removed
 - [ ] Update Sacred Fist desc
 - [ ] Jagged Tooth mentions all creature weapons, not just slash/pierce?
