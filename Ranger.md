@@ -24,7 +24,17 @@ A ranger can use a variety of weapons and is quite capable in combat. His skills
 
 - <b>Demoralize Opponent:</b> You try to intimidate your opponent and demoralize them. Failure to make a Will save (DC equal to d20 + your Intimidate skill) causes the enemy to suffer a 2 point penalty to attack rolls, saving throws, and skill checks. This ability does not affect those immune to fear.
 
-- <b>Combat Style:</b> At 2nd level, a ranger must select one of two combat styles to pursue: archery or two-weapon combat. If the ranger selects archery, he is treated as having the Rapid Shot feat, even if he does not have the normal prerequisites for that feat. If the ranger selects two-weapon combat, he is treated as having the Two-Weapon Fighting feat, even if he does not have the normal prerequisites for that feat. The benefits of the ranger's chosen style apply only when he wears light or no armor. He loses all benefits of his combat style when wearing medium or heavy armor.
+- <b>Combat Style:</b> At 2nd level, a ranger must select one of six combat styles to pursue: archery, animal companion, crossbow, shadow, two-handed weapon, or two-weapon combat. 
+
+He gains one of the following based on his choice even if he does not have the normal prerequisites for that feat: 
+* Archery: Rapid Shot
+* Animal Companion: Natural Bond
+* Crossbow: Rapid Reload
+* Shadow: 1d6 Sneak Attack
+* Two-Handed: Power Attack
+* Two-Weapon: Two-Weapon Fighting
+
+The benefits of the ranger's chosen style apply only when he wears light or no armor. He loses all benefits of his combat style when wearing medium or heavy armor for archery and two-weapon.
  
 - <b>Toughness:</b> At 3rd level the ranger gains Toughness as a bonus feat.
 
@@ -40,7 +50,15 @@ Level 3: 0 spells per day at level 10, 1 spell per day at level 11, 2 spells per
 
 Level 4: 0 spells per day at 13th, 1 spell per day at level 14, 2 spells per day at level 18, and 3 spells per day at level 20
 
-- <b>Improved Combat Style:</b> At 6th level, a ranger's aptitude in his chosen combat style (archery or two-weapon combat) improves. If he selected archery at 2nd level, he is treated as having the Manyshot feat, even if he does not have the normal prerequisites for that feat. If the ranger selected two-weapon combat at 2nd level, he is treated as having the Improved Two-Weapon Fighting feat, even if he does not have the normal prerequisites for that feat. As before, the benefits of the ranger's chosen style apply only when he wears light or no armor. He loses all benefits of his combat style when wearing medium or heavy armor.
+- <b>Improved Combat Style:</b> At 6th level, a ranger's aptitude in his chosen combat style improves. 
+
+He gains one of the following based on his choice even if he does not have the normal prerequisites for that feat: 
+* Archery: Manyshot
+* Animal Companion: Protective Ward
+* Crossbow: Crossbow Sniper (full bonus)
+* Shadow: 2d6 Sneak Attack
+* Two-Handed: Improved Power Attack
+* Two-Weapon: Improved Two-Weapon Fighting
 
 - <b>Woodland Stride:</b> Starting at 7th level, a ranger gains a +10% movement increase when in outdoor, natural environments.
 
@@ -48,8 +66,28 @@ Level 4: 0 spells per day at 13th, 1 spell per day at level 14, 2 spells per day
 
 - <b>Evasion:</b> At 9th level, a ranger can avoid even magical and unusual attacks with great agility. If he makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save (such as a red dragon's fiery breath or a fireball), he instead takes no damage. Evasion can be used only if the ranger is wearing light armor or no armor. 
 
-- <b>Combat Mastery:</b> At 11th level, a ranger's aptitude in his chosen combat style (archery or two-weapon combat) improves again. If he selected archery at 2nd level, he is treated as having the Improved Rapid Shot feat, even if he does not have the normal prerequisites for that feat. If the ranger selected two-weapon combat at 2nd level, he is treated as having the Greater Two-Weapon Fighting feat, even if he does not have the normal prerequisites for that feat. As before, the benefits of the ranger's chosen style apply only when he wears light or no armor. He loses all benefits of his combat style when wearing medium or heavy armor.
+- <b>Combat Mastery:</b> At 11th level, a ranger's aptitude in his chosen combat style improves again. 
+
+He gains one of the following based on his choice even if he does not have the normal prerequisites for that feat: 
+* Archery: Improved Rapid Shot
+* Animal Companion: Exalted Companion
+* Crossbow: Crossbow Mastery
+* Shadow: 3d6 Sneak Attack
+* Two-Handed: Enhanced Power Attack
+* Two-Weapon: Greater Two-Weapon Fighting
 
 - <b>Camouflage:</b> At 13th level the ranger does not suffer a movement penalty for using stealth mode when in outdoor areas.
 
 - <b>Hide in Plain Sight:</b> When outdoors, a 14th level ranger has the ability to use the Hide skill even when being watched and in combat.
+
+- <b>Combat Mastery:</b> At 21st level, a ranger's aptitude in his chosen combat style improves again. 
+
+He gains one of the following based on his choice even if he does not have the normal prerequisites for that feat: 
+* Archery: One Shot
+* Animal Companion: Epic Animal Companion
+* Crossbow: Epic Rapid Reload
+* Shadow: Bane of Enemies
+* Two-Handed: Supreme Power Attack
+* Two-Weapon: Perfect Two-Weapon Fighting
+
+- <b> Bonus Epic Feats: </b> At 23, 26, and 29th level a Ranger gains bonus epic feats.
