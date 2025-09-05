@@ -15,10 +15,10 @@ Post 1.46
 
 1.46.09
 - [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
-- [ ] Sacred Purification cooldown removed
-- [ ] Update Sacred Fist desc
-- [ ] Jagged Tooth mentions all creature weapons, not just slash/pierce?
-- [ ] Insignia of Healing needs tlk update for change to Conjuration
+- [x] Sacred Purification cooldown removed
+- [x] Update Sacred Fist desc
+- [x] Jagged Tooth description updated to simply mention it buffs all creature weapons, not just slash/pierce
+- [x] Insignia of Healing needs tlk update for change to Conjuration
 - [x] Stalwart Protector no longer requires Dwarf (missing 2da file)
 - [ ] Divine Might adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
 - [ ] Divine Shield adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
@@ -26,11 +26,10 @@ Post 1.46
 - [x] Monk gains Taunt as a class skill (TLK updated)
 - [x] Whirling Dervish gains Parry as a class skill 
 - [x] Wilderness Stalker gains Parry as a class skill
-- [ ] Templar gains Taunt as a class skill (TLK updated)
-- [ ] Arbalest gains Taunt as a class skill (TLK updated)
-- [ ] Review if Marksman needs Taunt as a class skill (TLK updated)
-- [ ] Review if Arbalest needs Taunt as a class skill (TLK updated)
-- [ ] Ranger description updated to mention new combat styles
+- [x] Templar gains Taunt as a class skill (TLK updated)
+- [x] Arbalest gains Taunt as a class skill (TLK updated)
+- [x] Marksman gains Taunt as a class skill (TLK updated)
+- [x] Ranger description updated to mention new combat styles
 - [ ] Correct the zero row error in Palemaster and Full spell progression (does not affect game, just 2da parsers)
 - [ ] Check reserve feats for epic spell support
 - [ ] Add new spelltarget.2da entry for Stormbolt (30' Bolt, only current entry for bolt is 100'). Update Neverworker to use my spelltarget 
