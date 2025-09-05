@@ -35,7 +35,7 @@ Post 1.46
 - [ ] Check reserve feats for epic spell support
 - [ ] Add new spelltarget.2da entry for Stormbolt (30' Bolt, only current entry for bolt is 100'). Update Neverworker to use my spelltarget 
 - [ ] Wilderness Stalker gains Skill Focus (Tumble) at 1 and Skill Focus (Move Silently) at 5 due to missing Highland Stalker abilities (CAdv pg 54)
-- [ ] Update Great Club with correct stats
+- [ ] Update Great Club with correct stats/text
 - [ ] Change Epic Reserve Mastery from DC to damage per suggestion 
 - [ ] Deadly Defense, Elaborate Parry, and Defensive Parry will now work for companions 
 - [ ] Eldritch Chain description updated to mention old change where it now scales to caster level 30 (6 targets)
@@ -48,7 +48,7 @@ Post 1.46
 - [ ] Artist stacking bug with extra music?
 - [ ] Add manual songs 21-30 for fixing epic song counts?
 - [ ] New cmi_option for UsePatchCode in rest
-- [ ] Fix cmi_option for Planetouched
+- [ ] cmi_option for Planetouched defaults to off
 - [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
 - [ ] Move Rest repair code to legacy 1.46 cmi_option
 - [ ] [[Force Mage]] - With changes
@@ -78,7 +78,7 @@ Post 1.46
 - [ ] Great Falchion (Exotic, Falchion, Slashing Damage, d12, 18-20, x2, Two-Handed)
 - [ ] Mercurial Greatsword (Exotic, Greatsword, Slashing Damage, 2d6, 20, x4, Two-Handed)
 - [ ] Fullblade (Exotic, Fullblade, Slashing Damage, 2d8, 19-20, x2, Two-Handed) Requires Fullblade feat to wield (which requires Exotic)
-- [ ] Great Spear or Warpike Dwarven (2d6 and/or Piercing/Slashing) from Complete Warrior
+- [ ] Great Spear (Exotic, Spear, Slashing or Piercing, 2d6, 20, x3, Two-Handed) from Complete Warrior
 
 1.46.10
 - [ ] Check Khelgar crash
