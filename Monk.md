@@ -18,7 +18,7 @@ The key feature of the monk is her ability to fight unarmed and unarmored. Thank
 
 - <b>Skill Points:</b> 4 + Int modifier per level, x4 at first level.
 
-- <b>Class Skills:</b> Concentration, Craft Alchemy, Craft Trap, Diplomacy, Hide, Intimidate, Listen, Lore, Move Silently, Parry, Perform, Spot, and Tumble.
+- <b>Class Skills:</b> Concentration, Craft Alchemy, Craft Trap, Diplomacy, Hide, Intimidate, Listen, Lore, Move Silently, Parry, Perform, Spot, Taunt, and Tumble.
 
 - <b>AC Bonus:</b> A monk has a sixth sense that lets her avoid even unanticipated attacks. When unarmored, the monk adds her Wisdom bonus (if any) to her AC. In addition, a monk gains a +1 bonus to AC at 5th level. This bonus increases by 1 for every five monk levels thereafter (+2 at 10th, +3 at 15th, and +4 at 20th level). She loses these bonuses when she is immobilized or helpless, when she wears any armor, or when she carries a shield.
 
