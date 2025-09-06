@@ -14,38 +14,19 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
-- [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
-- [x] Sacred Purification cooldown removed
-- [x] Update Sacred Fist desc
-- [x] Jagged Tooth description updated to simply mention it buffs all creature weapons, not just slash/pierce
-- [x] Insignia of Healing needs tlk update for change to Conjuration
-- [x] Stalwart Protector no longer requires Dwarf (missing 2da file)
+- [ ] See about sneaking in the new base class [[ ]]
+- [ ] Wilderness Stalker gains Skill Focus (Tumble) at 1 and Skill Focus (Move Silently) at 5 due to missing Highland Stalker abilities (CAdv pg 54)
+- [ ] Review Divine Champion bonus feats vs Hospitaler/AK/WoD
+- [ ] Check reserve feats for epic spell support
+- [ ] Change Epic Reserve Mastery from DC to damage per suggestion 
+- [ ] Deadly Defense, Elaborate Parry, and Defensive Parry will now work for companions 
+- [ ] Bladesong removed on rest?
+- [ ] Update Silver Sword with new base classes
 - [ ] Divine Might adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
 - [ ] Divine Shield adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
 - [ ] Dispels (AE) half the CL for Pal/Rng at the top of the while not the iterator
-- [x] Monk gains Taunt as a class skill (TLK updated)
-- [x] Whirling Dervish gains Parry as a class skill 
-- [x] Wilderness Stalker gains Parry as a class skill
-- [x] Templar gains Taunt as a class skill (TLK updated)
-- [x] Arbalest gains Taunt as a class skill (TLK updated)
-- [x] Marksman gains Taunt as a class skill (TLK updated)
-- [x] Ranger description updated to mention new combat styles
-- [ ] Correct the zero row error in Palemaster and Full spell progression (does not affect game, just 2da parsers)
-- [ ] Check reserve feats for epic spell support
-- [ ] Add new spelltarget.2da entry for Stormbolt (30' Bolt, only current entry for bolt is 100'). Update Neverworker to use my spelltarget 
-- [ ] Wilderness Stalker gains Skill Focus (Tumble) at 1 and Skill Focus (Move Silently) at 5 due to missing Highland Stalker abilities (CAdv pg 54)
-- [ ] Update Great Club with correct stats/text
-- [ ] Change Epic Reserve Mastery from DC to damage per suggestion 
-- [ ] Deadly Defense, Elaborate Parry, and Defensive Parry will now work for companions 
-- [ ] Eldritch Chain description updated to mention old change where it now scales to caster level 30 (6 targets)
-- [ ] Eldritch Cone description updated to mention old change where it now correctly has a 60' affected area (up from 30')
-- [ ] Test WM allowing Weapon Focus (Unarmed)
-- [ ] Review Divine Champion bonus feats vs Hospitaler/AK/WoD
-- [ ] Elemental Swarm description update?
-- [ ] Test gloves with material types
-- [ ] Bladesong removed on rest?
-- [ ] Artist stacking bug with extra music?
-- [ ] Add manual songs 21-30 for fixing epic song counts?
+- [ ] Ensure Crossbow Ranger gets the full Crossbow Sniper benefit
+- [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
 - [ ] New cmi_option for UsePatchCode in rest
 - [ ] cmi_option for Planetouched defaults to off
 - [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
@@ -60,7 +41,6 @@ Post 1.46
 - [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
 - [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
 - [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
-- [ ] Update Silver Sword with new base classes
 * New Weapon in 1.46 or 1.47?
 - [ ] Punching Dagger (Simple, Dagger, Piercing Damage, d4, 20, x3, One-Handed)
 - [ ] Ripper Spear (Exotic, Spear, Piercing Damage, 2d6, 19-20, x2, Two-Handed)
@@ -78,6 +58,25 @@ Post 1.46
 - [ ] Mercurial Greatsword (Exotic, Greatsword, Slashing Damage, 2d6, 20, x4, Two-Handed)
 - [ ] Fullblade (Exotic, Fullblade, Slashing Damage, 2d8, 19-20, x2, Two-Handed) Requires Fullblade feat to wield (which requires Exotic)
 - [ ] Great Spear (Exotic, Spear, Slashing or Piercing, 2d6, 20, x3, Two-Handed) from Complete Warrior
+- [x] Sacred Purification cooldown removed
+- [x] Update Sacred Fist desc
+- [x] Jagged Tooth description updated to simply mention it buffs all creature weapons, not just slash/pierce
+- [x] Insignia of Healing needs tlk update for change to Conjuration
+- [x] Stalwart Protector no longer requires Dwarf (missing 2da file)
+- [x] Monk gains Taunt as a class skill (TLK updated)
+- [x] Whirling Dervish gains Parry as a class skill 
+- [x] Wilderness Stalker gains Parry as a class skill
+- [x] Templar gains Taunt as a class skill (TLK updated)
+- [x] Arbalest gains Taunt as a class skill (TLK updated)
+- [x] Marksman gains Taunt as a class skill (TLK updated)
+- [x] Ranger description updated to mention new combat styles
+- [x] Stormbolt now uses row 26 for Spelltarget (30' bolt not 100') matching script
+- [x] Correct the zero row error in Palemaster and Full spell progression (does not affect game, just 2da parsers)
+- [x] Eldritch Chain description updated to mention old change where it now scales to caster level 30 (6 targets)
+- [x] Eldritch Cone description updated to mention old change where it now correctly has a 60' affected area (up from 30')
+- [x] Update Great Club with correct text (BaseItemStatRef)
+- [x] Elemental Swarm description updated to reflect the 20 HD summons, not 24 HD
+- [x] Add new spelltarget.2da entry for Stormbolt (30' Bolt)
 
 1.46.10
 - [ ] Check Khelgar crash
