@@ -61,7 +61,7 @@ Smite Foe: Once a day, a dark champion may attempt to smite a good-aligned enemy
 
 Touch of Corruption: Beginning at 2nd level, a dark champion surrounds his hand with a fiendish flame, causing terrible wounds to open on those he touches. Each day he can use this ability a number of times equal to his dark champion level. As a touch attack, a dark champion can cause 1d6 points of damage for every two dark champion levels he possesses. Using this ability is a standard action that does not provoke attacks of opportunity.
 
-Selfish Healing (Su): Beginning at 2nd level, an insinuator can heal his wounds by touch. This is treated like a paladins lay on hands, except it can be used only to heal the dark champion and cannot be used on other creatures. This uses a touch of corruption. 
+Selfish Healing (Su): Beginning at 2nd level, an antipaladin can heal his wounds by touch. This is treated like a paladins lay on hands, except it can be used only to heal the dark champion and cannot be used on other creatures. This uses a touch of corruption. 
 
 Aura of Cowardice: At 3rd level, a dark champion radiates a palpably daunting aura that causes all enemies within 10 feet to take a –4 penalty on saving throws against fear effects.
 
@@ -69,13 +69,11 @@ Plague Bringer: At 3rd level, the powers of darkness make a dark champion a beac
 
 Cruelty:  At 3rd level, a dark champion's touch of corruption causes the target to suffer from fatigue (-2 Str, -2 Dex). At 9th level the dark champion curses his target instead (–4 penalty on attack rolls, saves, and skill checks). The target receives a Fortitude save to avoid this cruelty. If the save is successful, the target takes the damage as normal, but not the effects of the cruelty. The DC of this save is equal to 10 + 1/2 the dark champion's level + the dark champion's Charisma modifier.
 
-Channel Negative Energy (Su): When an antipaladin reaches 4th level, he gains the supernatural ability to channel negative energy like a cleric. Using this ability consumes two uses of his touch of corruption ability. An antipaladin uses his level as his effective cleric level when channeling negative energy. This is a Charisma-based ability.
+Channel Negative Energy (Su): When an antipaladin reaches 4th level, he gains the supernatural ability to channel negative energy like a cleric. Using this ability consumes two uses of his touch of corruption ability. Channeling energy causes a burst that affects all creatures in a 30-foot radius centered on the antipaladin. The amount of damage dealt is equal to 1d6 points of damage plus 1d6 points of damage for every two antipaladin levels beyond 1st (2d6 at 3rd, 3d6 at 5th, and so on). Creatures that take damage from channeled energy receive a Will save to halve the damage. The DC of this save is equal to 10 + 1/2 the antipaladin's level + the antipaladin's Charisma modifier.
 
 Fiendish Boon (Sp): Upon reaching 5th level, a dark champion receives a boon from his dark patrons. A Weapon Bond, Beacon of Evil, or a Fiendish Servant. 
 
-The weapon bond allows the dark champion to enhance his weapon as a standard action by calling upon the aid of a fiendish spirit 24 hours. When called, the spirit causes the weapon to shed unholy light as a torch. At 5th level, this spirit grants the weapon a +1 enhancement bonus. For every three levels beyond 5th, the weapon gains another +1 enhancement bonus, to a maximum of +6 at 20th level. 
-
-These bonuses can be added to the weapon, stacking with existing weapon bonuses to a maximum of +5, or they can be used to add any of the following weapon properties: anarchic, flaming, flaming burst, keen, speed, unholy, vicious, vorpal, and wounding. Adding these properties consumes an amount of bonus equal to the property's cost (see Table 15–9 in the Core Rulebook). These bonuses are added to any properties the weapon already has, but duplicate abilities do not stack. If the weapon is not magical, at least a +1 enhancement bonus must be added before any other properties can be added. Maybe scale to 30. 
+The weapon bond allows the dark champion to enhance his weapon as a standard action by calling upon the aid of a fiendish spirit 24 hours. When called, the spirit causes the weapon to shed unholy light as a torch. At 5th level, this spirit grants the weapon a +1 enhancement bonus. At 8th level the bonus improves to +2. At 11th the bonus becomes a +1 Speed weapon. At 14th, 17th, 20th, and 23rd the bonus improves by +1 to +5 speed at 23rd level. At 29th level it gains the Flaming property (1d6 fire).
 
 The fiendish servant scales with Dark Champion levels and provides access to a set of different servants with different purposes.
 
