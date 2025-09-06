@@ -99,4 +99,4 @@ New Feat: Servant of Divine Darkness <br>
 Dark Champion levels count as blackguard for blackguard caster levels. This does not grant new spells known, it only improves existing spells.
 
 New Feat: Blackhearted Boons <br>
-Blackguard levels count as dark champion levels for determining the effect of your boon.
+Blackguard levels count as dark champion levels for determining the effect of your boon, smite foe, and touch of corruption.
