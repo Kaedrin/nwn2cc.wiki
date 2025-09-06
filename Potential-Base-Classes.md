@@ -9,7 +9,7 @@ Potential Base Classes
 * [[Beguiler]]
 * [[Bloodrager | https://www.d20pfsrd.com/classes/hybrid-classes/bloodrager/ ]]
 * [[Brawler]]
-* [[Clockwork Adept | https://www.d20pfsrd.com/classes/3rd-party-classes/storm-bunny-studios/clockwork-adept/ ]]
+* [[Clockwork Adept ]]
 * [[Dark Champion]]
 * [[Dark Soul - extract text for saving|Dark Soul]]
 * [[Dragon Shaman]]
