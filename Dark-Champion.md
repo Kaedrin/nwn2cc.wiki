@@ -83,7 +83,7 @@ Beacon of Evil: As a standard action, he can spend a use of his touch of corrupt
 
 Unholy Resilience: At 8th level, a dark champion gains a +4 enhance bonus to Strength and Charisma.
 
-Aura of Despair (Su): At 8th level, enemies within 10 feet of an antipaladin take a –2 penalty on all saving throws. This replaces the benefits of Aura of Cowardice. 
+Aura of Despair (Su): At 8th level, enemies within 10 feet of an antipaladin take a –2 penalty on all saving throws. This replaces the benefits of Aura of Cowardice. This ability is identical to the Blackguard Aura of Despair and does not stack.
 
 Minor Spellcasting: At 10th level, the dark champion may use the greater magic weapon spell or the vampiric touch spell once per day. He gains an additional use at 11th, 15th, and 19th.
 
@@ -91,9 +91,9 @@ Invisibility: At 12th level, the dark champion may become invisible once per day
 
 Major Spellcasting: At 13th level, the dark champion may cast resounding blow or greater invisibility once per day (resounding blow adds 1d6 points of sonic damage to his weapon for 1 round per class level). He gains an additional use at 14th, 18th, and 20th.
 
-Aura of Depravity: At 17th level, a dark champion gains DR 5/cold iron. Each enemy within 10 feet takes a –4 penalty on saving throws against compulsion effects.
+Aura of Depravity: At 17th level, a dark champion gains DR 5/cold iron. Each enemy within 10 feet takes a –4 penalty on saving throws. This aura replaces Aura of Despair. Any feats that affect Aura of Despair improved Aura of Depravity (Improved Aura of Despair increases the penalty to -6).
 
-Unholy Champion (Su): At 20th level, a dark champion becomes a conduit for the might of the dark powers. His DR increases to 10/cold iron. In addition, whenever he channels negative energy or uses touch of corruption to damage a creature, he deals the maximum possible amount. If he uses Smite Foe on a good outsider, they are subject to Banishment with the dark champion's level as a caster level. 
+Unholy Champion (Su): At 20th level, a dark champion becomes a conduit for the might of the dark powers. His DR increases to 10/cold iron. In addition, whenever he channels negative energy or uses touch of corruption to damage a creature, he deals the maximum possible amount. 
 
 New Feat: Servant of Divine Darkness <br>
 Dark Champion levels count as blackguard for blackguard caster levels. This does not grant new spells known, it only improves existing spells.
