@@ -53,7 +53,7 @@ Class Abilities
 
 Spellcasting: At each level, you gain new spells per day and an increase in caster level (and spells known, if applicable) as if you had also gained a level in either the sorcerer or wizard spellcasting class to which you belonged before adding the prestige class level. You do not, however, gain any other benefit a character of that class would have gained. If you had more than one arcane spellcasting class before becoming a clockwork adept, you must decide which class to progress in.
 
-Crafted Golem: Details to Follow
+Crafted Golem: Details to Follow. Iron Defender with HD equal to Clockwork Adept level. Is assumed to be enchanted/inlaid with GMW and Magic Vestment that scales with your level appropriately. Uses a Heavy Mace and Heavy Shield. Feats tbd (a version of Self Repair will be first to self regen), Skills prioritized on Spot/Listen with an odd point here and there to Tumble.
 
 Artificer’s Touch (Sp): At 1st level, a clockwork adept gains the ability to cast mending at will, using his clockwork adept level as his caster level to repair damaged constructs. Additionally, by making a melee touch attack, the clockwork adept can directly damage construct creatures. Constructs damaged in this fashion take 1d6 points of damage for every two clockwork adept levels the clockwork adept possesses. The clockwork adept gains a use of this ability at each odd level. 
 
