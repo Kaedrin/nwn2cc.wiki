@@ -1,5 +1,6 @@
-https://www.d20pfsrd.com/classes/3rd-party-classes/storm-bunny-studios/clockwork-adept/
-https://dnd.arkalseif.info/monsters/eberron-campaign-setting--12/iron-defender--40/index.html
+https://www.d20pfsrd.com/classes/3rd-party-classes/storm-bunny-studios/clockwork-adept/ <br>
+https://dnd.arkalseif.info/monsters/eberron-campaign-setting--12/iron-defender--40/index.html <br>
+https://minmaxforum.com/index.php?topic=18109.0
 
 <color=Gold>Requirements:
 
