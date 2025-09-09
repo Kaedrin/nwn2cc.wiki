@@ -32,11 +32,11 @@ Scouts are the most likely candidates to become wilderness stalkers, but rogues 
 
 <color=Gold>Class Abilities:</color>
 
-* Level 1:
+* Level 1: Skill Focus (Tumble)
 * Level 2: Sneak Attack +1d6
 * Level 3: Swift Tracker
 * Level 4: +1 Dodge AC
-* Level 5:
+* Level 5: Skill Focus (Move Silently)
 * Level 6: Sneak Attack +2d6
 * Level 7: Camouflage
 * Level 8: +2 Dodge AC
