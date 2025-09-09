@@ -14,10 +14,10 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
-- [ ] GMW/MW can now affect ranged weapons/ammo stacks
+- [ ] GMW/MW can now affect ranged weapons/ammo stacks (1.47)
 - [ ] https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
 - [ ] https://forum.neverwintervault.org/t/nwn2fixes/595/609
-- [ ] See about sneaking in the new base class [[ ]]
+- [ ] See about sneaking in the new base class [[Dark Champion ]]
 - [x] Wilderness Stalker gains Skill Focus (Tumble) at 1 and Skill Focus (Move Silently) at 5 due to missing Highland Stalker abilities (CAdv pg 54)
 - [ ] Review Divine Champion bonus feats vs Hospitaler/AK/WoD
 - [ ] Check reserve feats for epic spell support
