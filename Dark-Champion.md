@@ -26,7 +26,7 @@ Skill Points: 2 + Int modifier
 
 Class Abilities
 
-* Level 1: Smite Foe 1/day
+* Level 1: Smite Foe 1/day, Demoralize Opponent
 * Level 2: Dark Blessing, Touch of Corruption, Selfish Healing
 * Level 3: Aura of Cowardice, Plague Bringer, Cruelty
 * Level 4: Smite Foe 2/day, Channel Negative Energy, Turn Undead
@@ -58,6 +58,8 @@ Class Abilities
 * Level 30: 
 
 Smite Foe: Once a day, a dark champion may attempt to smite a good-aligned enemy with a melee touch attack (with a bonus to attack equal to their Charisma bonus). If successful, the dark champion deals 1d8 per dark champion level.
+
+Demoralize Opponent: You try to intimidate your opponent and demoralize them. Failure to make a Will save (DC equal to d20 + your Intimidate skill) causes the enemy to suffer a 2 point penalty to attack rolls, saving throws, and skill checks. This ability does not affect those immune to fear.
 
 Dark Blessing: At 2nd level, the dark champion adds his Charisma bonus to all saving throws.
 
