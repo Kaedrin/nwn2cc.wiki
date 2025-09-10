@@ -14,24 +14,15 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
-- [ ] GMW/MW can now affect ranged weapons/ammo stacks (1.47)
+- [ ] Review default cmi options vs 1.42.1 values
 - [ ] https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
 - [ ] https://forum.neverwintervault.org/t/nwn2fixes/595/609
-- [ ] See about sneaking in the new base class [[Dark Champion ]]
-- [x] Wilderness Stalker gains Skill Focus (Tumble) at 1 and Skill Focus (Move Silently) at 5 due to missing Highland Stalker abilities (CAdv pg 54)
-- [ ] Review Divine Champion bonus feats vs Hospitaler/AK/WoD
-- [ ] Check reserve feats for epic spell support
-- [ ] Change Epic Reserve Mastery from DC to damage per suggestion 
-- [x] Deadly Defense, Elaborate Parry, and Defensive Parry will now work for companions 
+- [ ] See about sneaking in the new base class [[Dark Champion]]
+- [ ] Change Epic Reserve Mastery from DC to damage per suggestion (+1 dice per 3 epic levels?)
 - [ ] Bladesong removed on rest?
-- [ ] Update Silver Sword with new base classes
-- [ ] Divine Might adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
-- [ ] Divine Shield adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
 - [ ] Dispels (AE) half the CL for Pal/Rng at the top of the while not the iterator
-- [ ] Ensure Crossbow Ranger gets the full Crossbow Sniper benefit
+- [ ] Dispel AoE creator needs to check for Pal/Rng
 - [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
-- [ ] New cmi_option for UsePatchCode in rest
-- [ ] cmi_option for Planetouched defaults to off
 - [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
 - [ ] Move Rest repair code to legacy 1.46 cmi_option
 - [ ] [[Force Mage]] - With changes
@@ -80,10 +71,22 @@ Post 1.46
 - [x] Update Great Club with correct text (BaseItemStatRef)
 - [x] Elemental Swarm description updated to reflect the 20 HD summons, not 24 HD
 - [x] Add new spelltarget.2da entry for Stormbolt (30' Bolt)
+- [x] Wilderness Stalker gains Skill Focus (Tumble) at 1 and Skill Focus (Move Silently) at 5 due to missing Highland Stalker abilities (CAdv pg 54)
+- [x] Deadly Defense, Elaborate Parry, and Defensive Parry will now work for companions 
+- [x] Update Silver Sword with new base classes
+- [x] Divine Might adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
+- [x] Divine Shield adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
+- [x] Ensure Crossbow Ranger gets the full Crossbow Sniper benefit
+- [x] cmi_option for Planetouched defaults to off
+
 
 1.46.10
 - [ ] Check Khelgar crash
 - [ ] Check companion multiclass mod integration 
+- [ ] Review Divine Champion bonus feats vs Hospitaler/AK/WoD
+- [ ] Check reserve feats for epic spell support
+- [ ] New cmi_option for UsePatchCode in rest
+- [ ] GMW/MW can now affect ranged weapons/ammo stacks
 
 
 <!--
