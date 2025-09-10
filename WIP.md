@@ -14,7 +14,11 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
-- [ ] Review default cmi options vs 1.42.1 values
+- [ ] Empower Reserve Feats added
+- [ ] Maximize Reserve Feats added
+- [ ] Mystic Reservist gains Empower Reserve Feats at 1st
+- [ ] cmi_option for empower reserves is removed
+- [x] Review default cmi options vs 1.42.1 values
 - [ ] https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
 - [ ] https://forum.neverwintervault.org/t/nwn2fixes/595/609
 - [ ] See about sneaking in the new base class [[Dark Champion]]
