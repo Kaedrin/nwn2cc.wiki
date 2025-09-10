@@ -50,12 +50,12 @@ Level 4: 0 spells per day at 13th, 1 spell per day at level 14, 2 spells per day
 Benefit: Upon reaching 5th level, you can call upon your deity for aid in the form of a celestial spirit. Using this ability is a standard action that does not provoke attacks of opportunity. Your paladin level determines which kinds of celestial spirits answer your summons. You can summon the spirit available at your current level as well as any that became available at lower levels.
 
 Paladin Level
-5th: Spirit of Healing
-10th: Spirit of Combat 1/day
-15th: Spirit of Heroism 1/day
-20th: Spirit of the Fallen 1/day
-25th: Spirit of Heroism 2/day
-30th: Spirit of the Fallen 2/day
+* 5th: Spirit of Healing
+* 10th: Spirit of Combat 1/day
+* 15th: Spirit of Heroism 1/day
+* 20th: Spirit of the Fallen 1/day
+* 25th: Spirit of Heroism 2/day
+* 30th: Spirit of the Fallen 2/day
 
 Each spirit available to you can be summoned once per day. A spirit remains for a number of rounds equal to your paladin level (except for Spirit of Healing which provides a passive benefit).
 
