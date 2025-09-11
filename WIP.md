@@ -14,6 +14,7 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
+- [ ] Add races back 
 - [ ] Empower Reserve Feats added
 - [ ] Maximize Reserve Feats added
 - [ ] Mystic Reservist gains Empower Reserve Feats at 1st
@@ -91,7 +92,7 @@ Post 1.46
 - [ ] Check reserve feats for epic spell support
 - [ ] New cmi_option for UsePatchCode in rest
 - [ ] GMW/MW can now affect ranged weapons/ammo stacks
-
+- [ ] keep compat for Faerun races when possible
 
 <!--
 comment
