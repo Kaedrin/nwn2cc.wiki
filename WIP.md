@@ -14,7 +14,7 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
-- [ ] Add races back 
+- [x] Add races back - verify
 - [ ] Empower Reserve Feats added
 - [ ] Maximize Reserve Feats added
 - [ ] Mystic Reservist gains Empower Reserve Feats at 1st
@@ -33,8 +33,7 @@ Post 1.46
 - [ ] Enable Force Mage
 - [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
 - [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
-- [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
-* New Weapon in 1.46 or 1.47?
+* New Weapon in 1.46 (need blueprints, baseitems done)
 - [ ] Punching Dagger (Simple, Dagger, Piercing Damage, d4, 20, x3, One-Handed)
 - [ ] Ripper Spear (Exotic, Spear, Piercing Damage, 2d6, 19-20, x2, Two-Handed)
 - [ ] Totem Spear (Exotic, Spear, Piercing or Slashing Damage, d10, 20, x3, Two-Handed)
@@ -94,6 +93,9 @@ Post 1.46
 - [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
 - [ ] Move Rest repair code to legacy 1.46 cmi_option
 - [ ] Fullblade (Exotic, Fullblade, Slashing Damage, 2d8, 19-20, x2, Two-Handed) Requires Fullblade feat to wield (which requires Exotic)
+- [ ] Creature finesse weapons
+- [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
+- [ ] Review mighty on thrown, turn off property
 
 <!--
 comment
