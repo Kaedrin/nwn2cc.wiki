@@ -21,13 +21,13 @@ Post 1.46
 - [ ] Empower Reserve Feats added
 - [ ] Maximize Reserve Feats added
 - [ ] Mystic Reservist gains Empower Reserve Feats at 1st
-- [ ] cmi_option for empower reserves is removed
 - [ ] https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
 - [ ] https://forum.neverwintervault.org/t/nwn2fixes/595/609
 - [ ] See about sneaking in the new base class [[Dark Champion]]
 - [ ] Bladesong removed on rest?
 - [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
 - [ ] [[Force Mage]] - With changes
+- [ ] Move cmi_options for Force Mage from script to 2da
 - [ ] New cmi_option for flat scaling has been added but it needs to be changed to deal 1/5 the damage calculated (since it calculated the total and didn't account for the 5 missiles, 60 x 5 is not a good idea LOL).
 - [ ] New cmi_options have been added to control the damage of Force Missiles (one for number of dize, one for dice size, one for mod, allowing the value to be controlled where 3d4+3 is the current setting)
 - [ ] Force Mage will no longer auto-maximize the Magic Missile spell at level 5 or auto-empower the Orb of Force spell.
@@ -99,6 +99,7 @@ Post 1.46
 - [ ] Creature finesse weapons
 - [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
 - [ ] Review mighty on thrown, turn off property
+- [ ] cmi_option for empower reserves is removed?
 
 <!--
 comment
