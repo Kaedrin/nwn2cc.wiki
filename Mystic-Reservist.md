@@ -1,3 +1,5 @@
+Updated v1.46.09
+
 <color=Gold><b>Mystic Reservist</b></color>
 
 <color=Red>(PRESTIGE CLASS: This class is not available at character creation and must be unlocked by meeting special requirements, listed below.)</color>
@@ -21,12 +23,10 @@ A character can achieve a maximum of 5 levels in the Mystic Reservist prestige c
 <b>Class Skills:</b> Bluff, Concentration, Craft Weapon, Craft Armor, Craft Trap, Craft Alchemy, Lore, and Spellcraft. <br>
 <b>Class Abilities:</b>
 
-* L1: Acidic Splatter
+* L1: Acidic Splatter, Empower Reserve Feats
 * L2: Fiery Burst
 * L3: Clap of Thunder
 * L4: Winter's Blast
 * L5: Invisible Needle, Storm Bolt
 
 <b>Spells per Day/Spells Known:</b> At each level, you gain new spells per day and an increase in caster level and spells known as if you had also attained a level in a casting class to which you belonged before adding the prestige class level. You do not, however, gain any other benefit a character of that class would have gained such as bonus feats. If you had more than one spellcasting class before becoming a mystic reservist, you must decide which class to progress in. 
-
-Reserve feats used by a Mystic Reservist are treated as though they were empowered (50% bonus).
