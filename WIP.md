@@ -23,10 +23,7 @@ Post 1.46
 - [ ] https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
 - [ ] https://forum.neverwintervault.org/t/nwn2fixes/595/609
 - [ ] See about sneaking in the new base class [[Dark Champion]]
-- [ ] Change Epic Reserve Mastery from DC to damage per suggestion (+1 dice per 3 epic levels?)
 - [ ] Bladesong removed on rest?
-- [ ] Dispels (AE) half the CL for Pal/Rng at the top of the while not the iterator
-- [ ] Dispel AoE creator needs to check for Pal/Rng
 - [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
 - [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
 - [ ] Move Rest repair code to legacy 1.46 cmi_option
@@ -93,6 +90,10 @@ Post 1.46
 - [ ] New cmi_option for UsePatchCode in rest
 - [ ] GMW/MW can now affect ranged weapons/ammo stacks
 - [ ] keep compat for Faerun races when possible
+- [ ] Review - Change Epic Reserve Mastery from DC to damage per suggestion (+1 dice per 3 epic levels?)
+- [ ] Fold next two dispels fix into a new customcasterlevel function (hex, assassin, bg, darkchamp, pal, ranger)
+- [ ] Dispels (AE) half the CL for Pal/Rng at the top of the while not the iterator
+- [ ] Dispel AoE creator needs to check for Pal/Rng
 
 <!--
 comment
