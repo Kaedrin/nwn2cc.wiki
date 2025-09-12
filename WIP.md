@@ -19,14 +19,11 @@ Post 1.46
 - [ ] Maximize Reserve Feats added
 - [ ] Mystic Reservist gains Empower Reserve Feats at 1st
 - [ ] cmi_option for empower reserves is removed
-- [x] Review default cmi options vs 1.42.1 values
 - [ ] https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
 - [ ] https://forum.neverwintervault.org/t/nwn2fixes/595/609
 - [ ] See about sneaking in the new base class [[Dark Champion]]
 - [ ] Bladesong removed on rest?
 - [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
-- [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
-- [ ] Move Rest repair code to legacy 1.46 cmi_option
 - [ ] [[Force Mage]] - With changes
 - [ ] New cmi_option for flat scaling has been added but it needs to be changed to deal 1/5 the damage calculated (since it calculated the total and didn't account for the 5 missiles, 60 x 5 is not a good idea LOL).
 - [ ] New cmi_options have been added to control the damage of Force Missiles (one for number of dize, one for dice size, one for mod, allowing the value to be controlled where 3d4+3 is the current setting)
@@ -52,7 +49,6 @@ Post 1.46
 - [ ] Falcata (Exotic, Bastard-Sword, Slashing Damage, d8, 19-20, x3, One-Handed)
 - [ ] Great Falchion (Exotic, Falchion, Slashing Damage, d12, 18-20, x2, Two-Handed)
 - [ ] Mercurial Greatsword (Exotic, Greatsword, Slashing Damage, 2d6, 20, x4, Two-Handed)
-- [ ] Fullblade (Exotic, Fullblade, Slashing Damage, 2d8, 19-20, x2, Two-Handed) Requires Fullblade feat to wield (which requires Exotic)
 - [ ] Great Spear (Exotic, Spear, Slashing or Piercing, 2d6, 20, x3, Two-Handed) from Complete Warrior
 - [x] Sacred Purification cooldown removed
 - [x] Update Sacred Fist desc
@@ -80,7 +76,7 @@ Post 1.46
 - [x] Divine Shield adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
 - [x] Ensure Crossbow Ranger gets the full Crossbow Sniper benefit
 - [x] cmi_option for Planetouched defaults to off
-
+- [x] Review default cmi options vs 1.42.1 values
 
 1.46.10
 - [ ] Check Khelgar crash
@@ -91,9 +87,13 @@ Post 1.46
 - [ ] GMW/MW can now affect ranged weapons/ammo stacks
 - [ ] keep compat for Faerun races when possible
 - [ ] Review - Change Epic Reserve Mastery from DC to damage per suggestion (+1 dice per 3 epic levels?)
-- [ ] Fold next two dispels fix into a new customcasterlevel function (hex, assassin, bg, darkchamp, pal, ranger)
+- [ ] Fold next two dispel fixes into a new customcasterlevel function (hex, assassin, bg, darkchamp, pal, ranger) - Bones for a core CL function for all scripts, allow CL bumps in new classes, etc
 - [ ] Dispels (AE) half the CL for Pal/Rng at the top of the while not the iterator
 - [ ] Dispel AoE creator needs to check for Pal/Rng
+- [ ] Test Shuriken getting Str to damage
+- [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
+- [ ] Move Rest repair code to legacy 1.46 cmi_option
+- [ ] Fullblade (Exotic, Fullblade, Slashing Damage, 2d8, 19-20, x2, Two-Handed) Requires Fullblade feat to wield (which requires Exotic)
 
 <!--
 comment
