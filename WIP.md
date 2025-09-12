@@ -14,6 +14,7 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
+- [ ] Add Swift Hunter and Ambusher cmi_options like Daring outlaw
 - [x] Add races back - verify
 - [ ] Empower Reserve Feats added
 - [ ] Maximize Reserve Feats added
