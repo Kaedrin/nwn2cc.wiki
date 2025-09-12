@@ -14,7 +14,9 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
-- [ ] Add Swift Hunter and Ambusher cmi_options like Daring outlaw
+- [ ] Daring Outlaw description updated to indicate Ninja levels count as Rogue
+- [ ] Swift Ambusher and Swift Hunter descriptions updated to indicate they boost Scout dodge as well as sneak attack dice.
+- [x] Add Swift Hunter and Ambusher cmi_options like Daring outlaw
 - [x] Add races back - verify
 - [ ] Empower Reserve Feats added
 - [ ] Maximize Reserve Feats added
