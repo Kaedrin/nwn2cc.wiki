@@ -42,7 +42,11 @@ Whirling frenzy is otherwise identical to the standard barbarian rage in all oth
 
 - <b>Bonus Feat: Extra Rage</b> At 4th level, a barbarian gains the bonus feat Extra Rage.
 
+-<b>Improved Uncanny Dodge</b> At 5th level, a barbarian gains the Improved Uncanny Dodge feat. A character with this feat cannot be the victim of a sneak attack unless the attacker performing the sneak attack has 4 or more levels in classes that give sneak attack bonuses (such as rogue or assassin) than character levels of the defender with this feat.
+
 - <b>Renewed Vigor:</b> Beginning at 6th level, at the start of a rage, the barbarian heals 1d8 points of damage + her Constitution modifier. For every four levels the barbarian has attained above 4th, this amount of damage healed increases by 1d8, to a maximum of 7d8 at 28th level.
+
+- <b>Bonus Feat: Improved Unarmed Strike</b> At 6th level, a barbarian gains the bonus feat Improved Unarmed Strike.
 
 - <b>Damage Reduction:</b> At 7th level, a barbarian gains the ability to shrug off some amount of injury from each blow or attack. Subtract 1 from the damage the barbarian takes each time he is dealt damage from a weapon or a natural attack. At 10th level, and every three barbarian levels thereafter (13th, 16th, 19th, 22nd, 25th, and 28th level), this damage reduction rises by 1 point.
 
