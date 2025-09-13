@@ -22,6 +22,7 @@
 | [[Pale Master]] |
 | [[Ranger]] - Updated in 1.46|
 | [[Rogue]] - Updated in 1.46 |
+| [[Sacred Fist]] - Updated in 1.46 |
 | [Shadow Thief of Amn renamed Guild Thief](https://github.com/Kaedrin/nwn2cc/wiki/Guild-Thief) |
 | [[Shadowdancer]] |
 | [[Sorcerer]] |
