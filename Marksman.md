@@ -28,7 +28,7 @@ This prestige class has 24 levels available to it.
 
 <b>Skill Points:</b> 4 + Int modifier.
 
-<b>Class Skills:</b> Concentration, Craft Alchemy, Craft Armor, Craft Trap, Craft Weapon, Heal, Hide, Intimidate, Listen, Lore, Move Silently, Parry, Search, Set Trap, Spot, Survival, and Tumble.
+<b>Class Skills:</b> Concentration, Craft Alchemy, Craft Armor, Craft Trap, Craft Weapon, Heal, Hide, Intimidate, Listen, Lore, Move Silently, Parry, Search, Set Trap, Spot, Survival, Taunt, and Tumble.
 
 <color=Gold>Class Abilities:</color>
 
