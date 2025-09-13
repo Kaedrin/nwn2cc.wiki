@@ -1,3 +1,5 @@
+Last Updated 1.46.09
+
 <color=Gold><b>Barbarian</b></color>
 
 The barbarian is an excellent warrior. Where the fighter's skill comes from training and discipline, however, the barbarian draws upon a powerful primal rage. While in this berserk fury, he becomes stronger and tougher, better able to defeat his foes and withstand their attacks. These rages leave him winded, and he has the energy for only a few such spectacular displays per day, but those few rages are usually sufficient. He is at home in the wild, and he runs at great speed.
@@ -34,14 +36,42 @@ Whirling frenzy is otherwise identical to the standard barbarian rage in all oth
 
 - <b>Uncanny Dodge:</b> At 2nd level, a barbarian gains the ability to react to danger before his senses would normally allow him to do so. He retains his Dexterity bonus to AC (if any) even if he is caught flat-footed or struck by an invisible attacker. However, he still loses his Dexterity bonus to AC if immobilized.
 
+- <b>Bonus Feat: Extend Rage I</b> At 2nd level, a barbarian gains the bonus feat Extend Rage I.
+
 - <b>Trap Sense:</b> Starting at 3rd level, a barbarian has an intuitive sense that alerts him to danger from traps, giving him a +1 bonus on Reflex saves made to avoid traps and a +1 dodge bonus to AC against attacks made by traps. These bonuses rise by +1 every three barbarian levels thereafter (6th, 9th, 12th, 15th, and 18th level).
 
-- <b>Damage Reduction:</b> At 7th level, a barbarian gains the ability to shrug off some amount of injury from each blow or attack. Subtract 1 from the damage the barbarian takes each time he is dealt damage from a weapon or a natural attack. At 10th level, and every three barbarian levels thereafter (13th, 16th, and 19th level), this damage reduction rises by 1 point.
+- <b>Bonus Feat: Extra Rage</b> At 4th level, a barbarian gains the bonus feat Extra Rage.
+
+- <b>Renewed Vigor:</b> At the start of a rage, the barbarian heals 1d8 points of damage + her Constitution modifier. For every four levels the barbarian has attained above 4th, this amount of damage healed increases by 1d8, to a maximum of 7d8 at 28th level.
+
+- <b>Damage Reduction:</b> At 7th level, a barbarian gains the ability to shrug off some amount of injury from each blow or attack. Subtract 1 from the damage the barbarian takes each time he is dealt damage from a weapon or a natural attack. At 10th level, and every three barbarian levels thereafter (13th, 16th, 19th, 22nd, 25th, and 28th level), this damage reduction rises by 1 point.
+
+- <b>Regenerative Vigor:</b> While under the affect of rage, the barbarian gains 1 point of fast healing for every 6 barbarian levels.
+
+- <b>Bonus Feat: Extend Rage II</b> At 10th level, a barbarian gains the bonus feat Extend Rage II.
 
 - <b>Greater Rage:</b> At 11th level, a barbarian's bonuses to Strength and Constitution during his rage each increase to +6, and his morale bonus on Will saves increases to +3. The penalty to AC remains at -2.
 
+- <b>Bonus Feat: Iron Will</b> At 12th level, a barbarian gains the bonus feat Iron Will.
+
 - <b>Indomitable Will:</b> While in a rage, a barbarian of 14th level or higher gains a +4 bonus on Will saves to resist mind-affecting spells. This bonus stacks with all other modifiers, including the morale bonus on Will saves he also receives during his rage.
+
+- <b>Elemental Rage:</b> At 14th level, while under the affect of rage, the barbarian can cause her melee attacks to deal an additional 1d6 points of energy damage (1d6 cold if she has the Ice Troll Berserker feat, 1d6 fire if not).
+
+- <b>Bonus Feat: Dash</b> At 16th level, a barbarian gains the bonus feat Dash.
 
 - <b>Tireless Rage:</b> When a barbarian reaches 17th level, he no longer gets fatigued from using rage and can ignore the penalties to Strength, Dexterity, and movement.
 
+- <b>Bonus Feat: Indomitable Soul</b> At 18th level, a barbarian gains the bonus feat Indomitable Soul.
+
 - <b>Mighty Rage:</b> At 20th level, a barbarian's bonuses to Strength and Constitution during his rage each increase to +8, and his morale bonus on Will saves increases to +4. The penalty to AC remains at -2.
+
+- <b>Bonus Feat: Crippling Blow</b> At 20th level, a barbarian gains the bonus feat Crippling Blow.
+
+- <b>Renewed Vitality:/b> At 24th level, while under the affect of rage, the barbarian is immune to negative levels and ability damage.
+
+- <b>Bonus Feat: Extend Rage III</b> At 26th level, a barbarian gains the bonus feat Extend Rage III.
+
+- <b>Bonus Feat: Extend Rage IV</b> At 28th level, a barbarian gains the bonus feat Extend Rage IV.
+
+The Tireless background is available which prevents being fatigued when raging or using any kind of frenzy.
