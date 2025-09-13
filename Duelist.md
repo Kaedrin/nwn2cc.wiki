@@ -38,8 +38,10 @@ The duelist is a nimble, intelligent fighter trained in making precise attacks w
 
 - <b>Precise Strike:</b> At 5th level, the duelist's skill and precision allows her to inflict much more grievous wounds than her weapon might suggest. Whenever the duelist attacks with a light or one-handed piercing weapon, she adds 1d6 to her damage. This bonus increases to 2d6 at 10th level.
 
-- <b>Flourish:</b> A 6th-level duelist can make an impressive, flashy attack with a light or one-handed piercing weapon that catches her foe off guard. This attack deals 2d6 additional points of piercing damage. There is no limit to the number of times per day the duelist may use this ability, but a 30-second "cool down" period is required between uses.
+- <b>Flourish:</b> A 6th-level duelist can make an impressive, flashy attack with a light or one-handed piercing weapon that catches her foe off guard. This attack deals 2d6 additional points of piercing damage. There is no limit to the number of times per day the duelist may use this ability, but a 12-second "cool down" period is required between uses.
 
 - <b>Elaborate Parry:</b> At 7th level, the duelist masters the art of defense with her blade. Whenever she wields a light or one-handed piercing weapon, she adds her duelist level to Parry checks.
+
+The class may gain an AC bonus equal to class level (or fraction of) based on cmi_options. Defaults to AC equal to 1/3 Duelist level while in parry or combat expertise modes.
 
 - <b>Deflect Arrows:</b> A 9th-level duelist gains Deflect Arrows as a bonus feat.
