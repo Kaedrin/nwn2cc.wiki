@@ -4,7 +4,7 @@ https://docs.google.com/document/d/1lXA8U0D-dVZQXcHmq4lIS07-Mtz8uDpdSMNkyOW_BNY/
 https://www.d20pfsrd.com/classes/alternate-classes/antipaladin/
 
 I boiled it down to no spells and far fewer choices (as most of the choices/options suck). The other alternative is to give it the Blackguard spellbooks.
-This needs a rework pass to be sure.
+This needs a rework pass to be sure. Spells can be reviewed again after Blackguard's spellbook is updated
 
 Alignment: Any Evil.
 
