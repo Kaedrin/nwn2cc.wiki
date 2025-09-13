@@ -24,13 +24,10 @@ Post 1.46
 - [ ] Bladesong removed on rest?
 - [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
 - [ ] [[Force Mage]] - With changes
-- [ ] Move cmi_options for Force Mage from script to 2da
-- [ ] New cmi_option for flat scaling has been added but it needs to be changed to deal 1/5 the damage calculated (since it calculated the total and didn't account for the 5 missiles, 60 x 5 is not a good idea LOL).
-- [ ] New cmi_options have been added to control the damage of Force Missiles (one for number of dice, one for dice size, one for mod, allowing the value to be controlled where 3d4+3 is the current setting)
-- [ ] Force Mage will no longer auto-maximize the Magic Missile spell at level 5 or auto-empower the Orb of Force spell.
-- [ ] Level 5 Force Mage will no longer maximize Force Missiles. This will keep the range of damage at 15d4+15 for 30-75 allowing for solid but not amazing damage. This will prevent level 8 chars from doing 75 unresisted damage. review - see new class description
-- [ ] Adjust Force Mage description
-- [ ] Enable Force Mage
+- [ ] Force Missile changes due to new Force Mage changes
+- [ ] Magic Missile changes due to new Force Mage changes
+- [x] Adjust Force Mage description
+- [x] Enable Force Mage
 - [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
 - [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
 * New Weapon in 1.46 (need blueprints, baseitems done)
