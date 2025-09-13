@@ -28,12 +28,12 @@ Class Abilities
 
 * Level 1: Smite Foe 1/day, Demoralize Opponent
 * Level 2: Dark Blessing, Touch of Corruption, Selfish Healing
-* Level 3: Aura of Cowardice, Plague Bringer, Cruelty
+* Level 3: Aura of Despair, Plague Bringer, Cruelty
 * Level 4: Smite Foe 2/day, Channel Negative Energy, Turn Undead
 * Level 5: Fiendish Boon
 * Level 6: 
 * Level 7: Smite Foe 3/day
-* Level 8: Aura of Despair, Unholy Resilience
+* Level 8: Unholy Resilience
 * Level 9: 
 * Level 10: Smite Foe 4/day, Minor Spellcasting 1/day
 * Level 11: Minor Spellcasting 2/day
@@ -67,7 +67,7 @@ Touch of Corruption: Beginning at 2nd level, a dark champion surrounds his hand 
 
 Selfish Healing (Su): Beginning at 2nd level, an dark champion can heal his wounds by touch. This is treated like a paladins lay on hands, except it can be used only to heal the dark champion and cannot be used on other creatures. This uses a touch of corruption. 
 
-Aura of Cowardice: At 3rd level, a dark champion radiates a palpably daunting aura that causes all enemies within 10 feet to take a –4 penalty on saving throws against fear effects.
+Aura of Despair: Beginning at 3rd level, the dark champion radiates a malign aura that causes enemies within 10 feet of them to take a –2 penalty on all saving throws.
 
 Plague Bringer: At 3rd level, the powers of darkness make a dark champion a beacon of corruption and disease. A dark champion becomes immune to diseases. 
 
@@ -86,8 +86,6 @@ The fiendish servant scales with Dark Champion levels and provides access to a s
 Beacon of Evil: As a standard action, he can spend a use of his touch of corruption ability to manifest the darkness in his soul as an area of flickering shadows with a 30-foot radius centered on him. These shadows don’t affect visibility. The dark champion and all allies in the area gain a +1 morale bonus to AC and on attack rolls, damage rolls, and saving throws against fear. This lasts for 1 minute. At 8th level, the aura grants fast healing 3 to the dread vanguard as well as to his allies while they remain within it. Additionally, while this aura is active, the dark champion can use his touch of corruption ability against any targets within its radius by making a ranged touch attack. At 12th the morale bonus granted to AC and on attack rolls, damage rolls, and saving throws against fear increases to +2. At 16th level, the fast healing granted by this ability increases to 5. At 20th level, the beacon of evil’s radius increases to 60 feet, and the morale bonus granted to AC and on attack rolls, damage rolls, and saving throws against fear increases to +4. Lastly, attacks made by the dread vanguard and his allies within the aura’s radius are infused with pure unholy power, and deal an additional 1d6 points of damage.
 
 Unholy Resilience: At 8th level, a dark champion gains a +4 enhance bonus to Strength and Charisma.
-
-Aura of Despair (Su): At 8th level, enemies within 10 feet of a dark champion take a –2 penalty on all saving throws. This replaces the benefits of Aura of Cowardice. This ability is identical to the Blackguard Aura of Despair and does not stack.
 
 Minor Spellcasting: At 10th level, the dark champion may use the greater magic weapon spell or the vampiric touch spell once per day. He gains an additional use at 11th, 15th, and 19th.
 
