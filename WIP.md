@@ -14,6 +14,7 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
+- [x] [[Barbarian]] Updated with Rage Powers pass from Pathfinder
 - [x] Add races back - verify
 - [ ] Empower Reserve Feats added
 - [ ] Maximize Reserve Feats added
