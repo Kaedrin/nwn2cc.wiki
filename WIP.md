@@ -14,12 +14,6 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
-- [ ] Duelist/Elaborate Parry description updated to indicate cmi_option
-- [ ] cmi_option for 1/2 bonus for Elaborate Parry
-- [ ] Duelist Flourish restored to 12s (from 30s)
-- [ ] Daring Outlaw description updated to indicate Ninja levels count as Rogue
-- [ ] Swift Ambusher and Swift Hunter descriptions updated to indicate they boost Scout dodge as well as sneak attack dice.
-- [x] Add Swift Hunter and Ambusher cmi_options like Daring outlaw
 - [x] Add races back - verify
 - [ ] Empower Reserve Feats added
 - [ ] Maximize Reserve Feats added
@@ -32,9 +26,9 @@ Post 1.46
 - [ ] [[Force Mage]] - With changes
 - [ ] Move cmi_options for Force Mage from script to 2da
 - [ ] New cmi_option for flat scaling has been added but it needs to be changed to deal 1/5 the damage calculated (since it calculated the total and didn't account for the 5 missiles, 60 x 5 is not a good idea LOL).
-- [ ] New cmi_options have been added to control the damage of Force Missiles (one for number of dize, one for dice size, one for mod, allowing the value to be controlled where 3d4+3 is the current setting)
+- [ ] New cmi_options have been added to control the damage of Force Missiles (one for number of dice, one for dice size, one for mod, allowing the value to be controlled where 3d4+3 is the current setting)
 - [ ] Force Mage will no longer auto-maximize the Magic Missile spell at level 5 or auto-empower the Orb of Force spell.
-- [ ] Level 5 Force Mage will no longer maximize Force Missiles. This will keep the range of damage at 15d4+15 for 30-75 allowing for solid but not amazing damage. This will prevent level 8 chars from doing 75 unresisted damage.
+- [ ] Level 5 Force Mage will no longer maximize Force Missiles. This will keep the range of damage at 15d4+15 for 30-75 allowing for solid but not amazing damage. This will prevent level 8 chars from doing 75 unresisted damage. review - see new class description
 - [ ] Adjust Force Mage description
 - [ ] Enable Force Mage
 - [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
@@ -82,6 +76,15 @@ Post 1.46
 - [x] Ensure Crossbow Ranger gets the full Crossbow Sniper benefit
 - [x] cmi_option for Planetouched defaults to off
 - [x] Review default cmi options vs 1.42.1 values
+- [x] Duelist description updated to indicate Flourish and Elaborate Parry cleanup
+- [x] Elaborate Parry description updated to indicate cmi_option
+- [x] cmi_option documentation updated to indicate the cmi_option for 1/2 and 1/3 Duelist level as AC options that were already available
+- [x] Duelist Flourish description updated to mention it is 12s, not 30s
+- [x] Daring Outlaw description updated to indicate Ninja levels count as Rogue
+- [x] Swift Ambusher descriptions updated to indicate they boost Scout dodge as well as sneak attack dice.
+- [x] Swift Hunter descriptions updated to indicate they boost Scout dodge as well as sneak attack dice.
+- [x] Add Swift Hunter cap cmi_option like Daring outlaw
+- [x] Add Swift Ambusher cap cmi_option like Daring outlaw
 
 1.46.10
 - [ ] Check Khelgar crash
