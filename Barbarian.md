@@ -68,7 +68,7 @@ Whirling frenzy is otherwise identical to the standard barbarian rage in all oth
 
 - <b>Bonus Feat: Crippling Blow</b> At 20th level, a barbarian gains the bonus feat Crippling Blow.
 
-- <b>Renewed Vitality:/b> At 24th level, while under the affect of rage, the barbarian is immune to negative levels and ability damage.
+- <b>Renewed Vitality</b> At 24th level, while under the affect of rage, the barbarian is immune to negative levels and ability damage.
 
 - <b>Bonus Feat: Extend Rage III</b> At 26th level, a barbarian gains the bonus feat Extend Rage III.
 
