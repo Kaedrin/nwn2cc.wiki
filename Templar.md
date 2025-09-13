@@ -21,7 +21,7 @@ This prestige class has 24 levels available to it.
 <b>Weapon Proficiencies:</b> None. <br>
 <b>Armor Proficiencies:</b> None. <br>
 <b>Skill Points:</b> 2 + Int modifier. <br>
-<b>Class Skills:</b> Concentration, Craft Weapon, Craft Armor, Diplomacy, Heal, Intimidate, Lore, Parry, Spellcraft, and Tumble.
+<b>Class Skills:</b> Concentration, Craft Weapon, Craft Armor, Diplomacy, Heal, Intimidate, Lore, Parry, Spellcraft, Taunt, and Tumble.
 
 <color=Gold>Class Abilities:</color>
 
