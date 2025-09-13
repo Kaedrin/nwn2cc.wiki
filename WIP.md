@@ -21,6 +21,12 @@ Post 1.46
 - [ ] https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
 - [ ] https://forum.neverwintervault.org/t/nwn2fixes/595/609
 - [ ] [[Dark Champion]]
+- [x] Flesh out class 2da files
+- [ ] Fill in feat #s for cls_feat
+- [ ] Implement class entry
+- [ ] Implement new feats
+- [ ] Implement new spells
+- [ ] Update Dark Blessing/Aura of Despair scripts
 - [ ] Bladesong removed on rest?
 - [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
 - [ ] [[Force Mage]] - With changes
