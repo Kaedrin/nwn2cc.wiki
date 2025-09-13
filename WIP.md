@@ -14,6 +14,9 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 
 1.46.09
+- [ ] Duelist/Elaborate Parry description updated to indicate cmi_option
+- [ ] cmi_option for 1/2 bonus for Elaborate Parry
+- [ ] Duelist Flourish restored to 12s (from 30s)
 - [ ] Daring Outlaw description updated to indicate Ninja levels count as Rogue
 - [ ] Swift Ambusher and Swift Hunter descriptions updated to indicate they boost Scout dodge as well as sneak attack dice.
 - [x] Add Swift Hunter and Ambusher cmi_options like Daring outlaw
