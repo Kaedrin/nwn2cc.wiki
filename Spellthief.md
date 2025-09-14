@@ -35,9 +35,9 @@ Spellcasting: At each odd level, a spellthief gains new spells per day, plus ano
 
 Steal Energy Resistance: Beginning at 2nd level, a spellthief can siphon off some or all of a target's resistance to an energy type (acid, cold, electricity, fire, or sonic). A spellthief gains resistance 10 to the chosen energy type while the target suffers a 5% vulnerability to the element. The resistance a spellthief gains from using this ability lasts for 1 minute and only one type can be stolen at a time.
 
-Spellskill: Beginning at 2nd level, a spellthief gains a bonus to hide and move silently equal to their 1/3 their spellthief level, maximum +5. This bonus lasts for 1 minute per spellthief level and has a 3 minute cooldown. 
+At 9th level, a spellthief can steal resistance 20 to an energy type by using this ability, at 17th level he can steal resistance 30 to an energy type, and at 25th level he can steal resistance 40 to an energy type. The vulnerability increases by 5% with each increase.
 
-At 9th level, a spellthief can steal resistance 20 to an energy type by using this ability, at 17th level he can steal resistance 30 to an energy type, and at 25th level he can steal resistance 40 to an energy type.
+Spellskill: Beginning at 2nd level, a spellthief gains a bonus to hide and move silently equal to their 1/3 their spellthief level, maximum +5. This bonus lasts for 1 minute per spellthief level and has a 3 minute cooldown. 
 
 Absorb Spell: Beginning at 5th level, when using the "Spell Mantle" spell, a spellthief adds half his level to the number of spell levels turned.
 
