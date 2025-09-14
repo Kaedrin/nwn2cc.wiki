@@ -5,6 +5,7 @@ Current Known Users
 * DEU Rivin.de
 * [PL] Polski serwer Aeris
 * Sephael
+* Lost Dungeons of Adventure
 
 Upcoming Users
 * Racconti Di Baldur's Gate (formerly Racconti Delle Valli)
