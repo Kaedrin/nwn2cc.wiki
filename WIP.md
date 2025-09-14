@@ -21,7 +21,7 @@ Post 1.46
 - [ ] Mystic Reservist gains Empower Reserve Feats at 1st
 - [x] ClearAllActions moved to the Con fix loop and only called when the cmi_option is used - https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
 - [ ] Integrate script but keep 60'/huge radius - https://forum.neverwintervault.org/t/nwn2fixes/595/609 
-- [ ] Update description to match the 60'
+- [ ] Update description to match the 60', mention it breaks stealth, mention it no doesn't break other inspirations
 - [ ] [[Dark Champion]]
 - [x] Flesh out class 2da files
 - [ ] Fill in feat #s for cls_feat
