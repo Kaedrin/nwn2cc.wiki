@@ -19,8 +19,8 @@ Post 1.46
 - [ ] Empower Reserve Feats added
 - [ ] Maximize Reserve Feats added
 - [ ] Mystic Reservist gains Empower Reserve Feats at 1st
-- [ ] https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
-- [ ] https://forum.neverwintervault.org/t/nwn2fixes/595/609
+- [x] ClearAllActions moved to the Con fix loop and only called when the cmi_option is used - https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
+- [ ] Integrate script but keep 60'/huge radius - https://forum.neverwintervault.org/t/nwn2fixes/595/609 
 - [ ] [[Dark Champion]]
 - [x] Flesh out class 2da files
 - [ ] Fill in feat #s for cls_feat
