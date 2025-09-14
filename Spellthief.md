@@ -1,5 +1,5 @@
 Class Requirements:
-Level 2 Barb, Sorcerer, or Wizard.
+Level 2 Bard, Sorcerer, or Wizard.
 
 Class Features
 
