@@ -49,7 +49,7 @@ Post 1.46
 - [ ] Artist stacking bug with extra music?
 - [ ] Add manual songs 21-30 for fixing epic song counts?
 
-1.46.10
+1.46.x
 - [ ] Check Khelgar crash (checked, can't see a way to fix, not sure why crashing, will keep looking)
 - [ ] Check companion multiclass mod integration once working on EE
 - [ ] Review - Change Epic Reserve Mastery from DC to damage per suggestion (+1 dice per 3 epic levels?)
