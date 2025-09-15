@@ -16,9 +16,9 @@ Post 1.46
 1.46.09
 - [x] [[Barbarian]] Updated with Rage Powers pass from Pathfinder
 - [x] Add races back - verify
-- [ ] Empower Reserve Feats added
-- [ ] Maximize Reserve Feats added
-- [ ] Mystic Reservist gains Empower Reserve Feats at 1st
+- [x] Empower Reserve Feats added
+- [x] Maximize Reserve Feats added
+- [x] Mystic Reservist gains Empower Reserve Feats at 1st
 - [x] ClearAllActions moved to the Con fix loop and only called when the cmi_option is used - https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
 - [ ] Integrate script but keep 60'/huge radius - https://forum.neverwintervault.org/t/nwn2fixes/595/609 
 - [ ] Update description to match the 60', mention it breaks stealth, mention it doesn't break other inspirations
