@@ -20,12 +20,13 @@ Post 1.46
 - [x] Maximize Reserve Feats added
 - [x] Mystic Reservist gains Empower Reserve Feats at 1st
 - [x] ClearAllActions moved to the Con fix loop and only called when the cmi_option is used - https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
-- [ ] Integrate script but keep 60'/huge radius - https://forum.neverwintervault.org/t/nwn2fixes/595/609 
-- [ ] Update description to match the 60', mention it breaks stealth, mention it doesn't break other inspirations
-- [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
-- [ ] [[Force Mage]] - With changes
-- [ ] Force Missile changes due to new Force Mage changes
-- [ ] Magic Missile changes due to new Force Mage changes
+- [x] Integrate script - https://forum.neverwintervault.org/t/nwn2fixes/595/609 
+- [x] Update description to mention it breaks stealth, mention it doesn't break other inspirations
+- [x] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
+- [x] [[Force Mage]] - With changes
+- [x] Force Missile changes due to new Force Mage changes
+- [x] Magic Missile changes due to new Force Mage changes
+- [x] Orb of Force changes due to new Force Mage changes
 - [x] Adjust Force Mage description
 - [x] Enable Force Mage
 * New Weapon in 1.46 (need blueprints, baseitems done)
@@ -110,7 +111,6 @@ Post 1.46
 - [ ] Update Dark Blessing/Aura of Despair scripts
 - [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
 - [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
-- [ ] Bladesong removed on rest?
 
 <!--
 comment
