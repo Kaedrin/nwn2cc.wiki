@@ -111,6 +111,9 @@ Post 1.46
 - [ ] Update Dark Blessing/Aura of Despair scripts
 - [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
 - [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
+- [ ] Update HandleReserveMeta to pass in PC object
+- [ ] Update Rune reserve feats to use HandleReserveMeta
+
 
 <!--
 comment
