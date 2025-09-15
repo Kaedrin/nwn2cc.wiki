@@ -14,9 +14,10 @@ Post 1.46
 - [ ] Generate PW Docs
 - [ ] Update cmi_options wiki page with current values, row 46-47, review suggested defaults as well
 - [ ] Use Neverworker and update the AI categories of spells/feats
-- [ ] Create robocopy scripts to automate some of the build process
+- [ ] **Create/Use robocopy scripts to automate some of the build process**
 
 1.46.10
+- [ ] **Create robocopy scripts to automate some of the build process**
 - [ ] GMW/MW can now affect ranged weapons/ammo stacks
 - [ ] Keep compat for Faerun races when possible
 - [ ] New Races
