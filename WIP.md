@@ -14,97 +14,47 @@ Post 1.46
 - [ ] Generate PW Docs
 - [ ] Update cmi_options wiki page with current values, row 46-47, review suggested defaults as well
 - [ ] Use Neverworker and update the AI categories of spells/feats
-
-1.46.09
-* [[Barbarian]] Updated with Rage Powers pass from Pathfinder
-* [[Force Mage]]
-* New Feat: Empower Reserve Feats added
-* New Feat: Maximize Reserve Feats added
-* Added new spelltarget.2da entry for Stormbolt (30' Bolt)
-* Added races back
-* Add Swift Ambusher cap cmi_option like Daring outlaw
-* Add Swift Hunter cap cmi_option like Daring outlaw
-* Adjusted Force Mage description
-* Arbalest gains Taunt as a class skill (TLK updated)
-* ClearAllActions moved to the Con fix loop and only called when the cmi_option is used - https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
-* cmi_option documentation updated to indicate the cmi_option for 1/2 and 1/3 Duelist level as AC options that were already available
-* cmi_option for Planetouched defaults to off
-* Correct the zero row error in Palemaster and Full spell progression (does not affect game, just 2da parsers)
-* Daring Outlaw description updated to indicate Ninja levels count as Rogue
-* Deadly Defense, Elaborate Parry, and Defensive Parry will now work for companions 
-* Divine Might adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
-* Divine Shield adjusted for > 0 Factotum levels and > 2 Blackguard levels (were higher values)
-* Duelist description updated to indicate Flourish and Elaborate Parry cleanup
-* Duelist Flourish description updated to mention it is 12s, not 30s
-* Elaborate Parry description updated to indicate cmi_option
-* Eldritch Chain description updated to mention old change where it now scales to caster level 30 (6 targets)
-* Eldritch Cone description updated to mention old change where it now correctly has a 60' affected area (up from 30')
-* Elemental Swarm description updated to reflect the 20 HD summons, not 24 HD
-* Enabled Force Mage
-* Ensure Crossbow Ranger gets the full Crossbow Sniper benefit
-* Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
-* Force Missile changes due to new Force Mage changes
-* Insignia of Healing needs tlk update for change to Conjuration
-* Integrate script - https://forum.neverwintervault.org/t/nwn2fixes/595/609 
-* Jagged Tooth description updated to simply mention it buffs all creature weapons, not just slash/pierce
-* Magic Missile changes due to new Force Mage changes
-* Marksman gains Taunt as a class skill (TLK updated)
-* Monk gains Taunt as a class skill (TLK updated)
-* Mystic Reservist gains Empower Reserve Feats at 1st
-* Orb of Force changes due to new Force Mage changes
-* Ranger description updated to mention new combat styles
-* Review default cmi options vs 1.42.1 values
-* Sacred Purification cooldown removed
-* Stalwart Protector no longer requires Dwarf (missing 2da file)
-* Stormbolt now uses row 26 for Spelltarget (30' bolt not 100') matching script
-* Swift Ambusher descriptions updated to indicate they boost Scout dodge as well as sneak attack dice.
-* Swift Hunter descriptions updated to indicate they boost Scout dodge as well as sneak attack dice.
-* Templar gains Taunt as a class skill (TLK updated)
-* Update description to mention it breaks stealth, mention it doesn't break other inspirations
-* Update Great Club with correct text (BaseItemStatRef)
-* Update Sacred Fist desc
-* Update Silver Sword with new base classes
-* Whirling Dervish gains Parry as a class skill 
-* Wilderness Stalker gains Parry as a class skill
-* Wilderness Stalker gains Skill Focus (Tumble) at 1 and Skill Focus (Move Silently) at 5 due to missing Highland Stalker abilities (CAdv pg 54)
-* New Weapons
-     * Punching Dagger (Simple, Dagger, Piercing Damage, d4, 20, x3, One-Handed)
-     * Ripper Spear (Exotic, Spear, Piercing Damage, 2d6, 19-20, x2, Two-Handed)
-     * Totem Spear (Exotic, Spear, Piercing or Slashing Damage, d10, 20, x3, Two-Handed)
-     * Naginata (Exotic, Spear, Slashing Damage, d4, 19-20, x4, Two-Handed) (Formerly Sharrash, Talenta)
-     * Voulge (Martial, Halberd, Slashing Damage, d10, 20, x3, Two-Handed)
-     * Poleaxe, Heavy (Exotic, Halberd, Piercing or Slashing, 2d6, 20, x3, Two-Handed)
-     * Heavy Mace (Simple, Light Mace, Bludgeoning Damage, d8, 20, x2, One-Handed)
-     * Goliath Greathammer (Exotic, Warmace, Bludgeoning Damage, d12, 20, x4, Two-Handed)
-     * Tongi (Exotic, Battle Axe, Piercing Damage, d6, 19-20, x3, One-Handed)
-     * Estoc (Exotic, Bastard-Sword, Piercing Damage, 2d4, 18-20, x2, One-Handed)
-     * Broken-Back Seax (Exotic, Bastard-Sword, Slashing or Piercing Damage, d10, 19-20, x2, One-Handed)
-     * Falcata (Exotic, Bastard-Sword, Slashing Damage, d8, 19-20, x3, One-Handed)
-     * Great Falchion (Exotic, Falchion, Slashing Damage, d12, 18-20, x2, Two-Handed)
-     * Mercurial Greatsword (Exotic, Greatsword, Slashing Damage, 2d6, 20, x4, Two-Handed)
-     * Great Spear (Exotic, Spear, Slashing or Piercing, 2d6, 20, x3, Two-Handed) from Complete Warrior
-
+- [ ] Create robocopy scripts to automate some of the build process
 
 1.46.10
-- [ ] Check Khelgar crash
-- [ ] Check companion multiclass mod integration 
+- [ ] GMW/MW can now affect ranged weapons/ammo stacks
+- [ ] Keep compat for Faerun races when possible
+- [ ] New Races
+- [ ] Test Shuriken getting Str to damage
+- [ ] Test WM allowing Weapon Focus (Unarmed)
+- [ ] Test gloves with material types
+- [ ] Test gloves with damage values
+- [ ] Spirit Shaman tweaks (Review https://www.d20pfsrd.com/classes/3rd-party-classes/kobold-press-open-design/shaman/)
+- [ ] WM, AK, WoD, DivChamp, Hosp support for new weapon feats
 - [ ] Review Divine Champion bonus feats vs Hospitaler/AK/WoD
 - [ ] Check reserve feats for epic spell support
-- [ ] New cmi_option for UsePatchCode in rest
-- [ ] GMW/MW can now affect ranged weapons/ammo stacks
-- [ ] keep compat for Faerun races when possible
-- [ ] Review - Change Epic Reserve Mastery from DC to damage per suggestion (+1 dice per 3 epic levels?)
+- [ ] Improved Reserve Feats changed to ignore 33% of a targets resists instead of 100%
+- [ ] Add new damage function that can do a 1-100% immunity ignore instead of just 100%
+- [ ] Test Combat Shield Test
+- [ ] Test Weapon with Shield AC and Shield appearance
+- [ ] Tweak animations of some of the new weapons (such as Estoc stabbing 100% instead of slashing)
 - [ ] Fold next two dispel fixes into a new customcasterlevel function (hex, assassin, bg, darkchamp, pal, ranger) - Bones for a core CL function for all scripts, allow CL bumps in new classes, etc
 - [ ] Dispels (AE) half the CL for Pal/Rng at the top of the while not the iterator
 - [ ] Dispel AoE creator needs to check for Pal/Rng
-- [ ] Test Shuriken getting Str to damage
-- [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
+- [ ] Test Creature finesse weapons
+- [ ] New cmi_option for UsePatchCode in rest
 - [ ] Move Rest repair code to legacy 1.46 cmi_option
 - [ ] Fullblade (Exotic, Fullblade, Slashing Damage, 2d8, 19-20, x2, Two-Handed) Requires Fullblade feat to wield (which requires Exotic)
-- [ ] Creature finesse weapons
-- [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
 - [ ] Review mighty on thrown, turn off property
-- [ ] cmi_option for empower reserves is removed?
+- [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
+- [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
+- [ ] Update HandleReserveMeta to pass in PC object
+- [ ] Update Rune reserve feats to use HandleReserveMeta
+- [ ] Review Diss Chord bardic prc support
+- [ ] Artist stacking bug with extra music?
+- [ ] Add manual songs 21-30 for fixing epic song counts?
+
+1.46.10
+- [ ] Check Khelgar crash (checked, can't see a way to fix, not sure why crashing, will keep looking)
+- [ ] Check companion multiclass mod integration once working on EE
+- [ ] Review - Change Epic Reserve Mastery from DC to damage per suggestion (+1 dice per 3 epic levels?)
+- [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
+- [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
 - [ ] [[Dark Champion]]
 - [x] Flesh out class 2da files
 - [ ] Fill in feat #s for cls_feat
@@ -112,10 +62,7 @@ Post 1.46
 - [ ] Implement new feats
 - [ ] Implement new spells
 - [ ] Update Dark Blessing/Aura of Despair scripts
-- [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
-- [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
-- [ ] Update HandleReserveMeta to pass in PC object
-- [ ] Update Rune reserve feats to use HandleReserveMeta
+
 
 
 <!--
