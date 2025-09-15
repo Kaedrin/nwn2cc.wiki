@@ -22,13 +22,6 @@ Post 1.46
 - [x] ClearAllActions moved to the Con fix loop and only called when the cmi_option is used - https://forum.neverwintervault.org/t/i-m-back-and-working-on-the-next-version-of-the-companion-and-monster-ai/3542/146
 - [ ] Integrate script but keep 60'/huge radius - https://forum.neverwintervault.org/t/nwn2fixes/595/609 
 - [ ] Update description to match the 60', mention it breaks stealth, mention it doesn't break other inspirations
-- [ ] [[Dark Champion]]
-- [x] Flesh out class 2da files
-- [ ] Fill in feat #s for cls_feat
-- [ ] Implement class entry
-- [ ] Implement new feats
-- [ ] Implement new spells
-- [ ] Update Dark Blessing/Aura of Despair scripts
 - [ ] Bladesong removed on rest?
 - [ ] Fix double stacking in reserve meta function - https://github.com/Kaedrin/nwn2cc/discussions/2#discussioncomment-14299862
 - [ ] [[Force Mage]] - With changes
@@ -36,8 +29,6 @@ Post 1.46
 - [ ] Magic Missile changes due to new Force Mage changes
 - [x] Adjust Force Mage description
 - [x] Enable Force Mage
-- [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
-- [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
 * New Weapon in 1.46 (need blueprints, baseitems done)
 - [x] Punching Dagger (Simple, Dagger, Piercing Damage, d4, 20, x3, One-Handed)
 - [x] Ripper Spear (Exotic, Spear, Piercing Damage, 2d6, 19-20, x2, Two-Handed)
@@ -111,6 +102,15 @@ Post 1.46
 - [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
 - [ ] Review mighty on thrown, turn off property
 - [ ] cmi_option for empower reserves is removed?
+- [ ] [[Dark Champion]]
+- [x] Flesh out class 2da files
+- [ ] Fill in feat #s for cls_feat
+- [ ] Implement class entry
+- [ ] Implement new feats
+- [ ] Implement new spells
+- [ ] Update Dark Blessing/Aura of Despair scripts
+- [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
+- [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
 
 <!--
 comment
