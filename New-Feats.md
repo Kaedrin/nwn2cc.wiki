@@ -9,6 +9,7 @@
 | Blade of Shadow | TBD |      |
 | Companion Barding | TBD |      |
 | Crossbow Mastery | TBD |      |
+| Empower Reserve Feats | Spellcasting |      |
 | Epic Diamond Soul | TBD |      |
 | Epic Empty Body | TBD |      |
 | Epic Rapid Reload | TBD |      |
@@ -26,6 +27,7 @@
 | Improved Reserve Feats | TBD |      |
 | Inspire Heroics (Toughness) | TBD |      |
 | Lightning Strikes Twice | TBD |      |
+| Maximize Reserve Feats | Spellcasting |      |
 | Protective Ward | TBD |      |
 | Reserve Feat Enhancement | TBD |      |
 | Reserve Feat Mastery | TBD |      |
