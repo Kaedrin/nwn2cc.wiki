@@ -49,6 +49,11 @@ Post 1.46
 - [ ] Review Diss Chord bardic prc support
 - [ ] Artist stacking bug with extra music?
 - [ ] Add manual songs 21-30 for fixing epic song counts?
+- [ ] Light Pick (Martial, Light Mace, Piercing Damage, d4, 20, x4, One-Handed)
+- [ ] Heavy Pick (Martial, Light Mace, Piercing Damage, d6, 20, x4, One-Handed)
+- [ ] Pickaxe (Martial, Warmace, Piercing Damage, d8, 20, x4, Two-Handed)
+- [ ] Integrate Pick models, add to credits
+
 
 1.46.x
 - [ ] Check Khelgar crash (checked, can't see a way to fix, not sure why crashing, will keep looking)
