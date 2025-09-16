@@ -67,13 +67,6 @@ Post 1.46
 - [ ] Blackguard 2 - Inflict Serious Wounds, Cure Moderate Wounds, Veil of Shadow, Eagle's Splendor, xDeath Knell, Longstrider*
 - [ ] Blackguard 3 - xContagion, Cure Serious Wounds, Protection from Energy, xSummon Creature III, Deific Bastion*, Investiture of the Steel Devil*, Weapon of the Deity*
 - [ ] Blackguard 4 - Inflict Critical Wounds, Cure Critical Wounds, Poison, Freedom of Movement, Manifest Death*
-
-1.47.x
-- [ ] Check Khelgar crash (checked, can't see a way to fix, not sure why crashing, will keep looking)
-- [ ] Check companion multiclass mod integration once working on EE
-- [ ] Review - Change Epic Reserve Mastery from DC to damage per suggestion (+1 dice per 3 epic levels?)
-- [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
-- [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
 - [ ] [[Dark Champion]]
 - [x] Flesh out class 2da files
 - [ ] Fill in feat #s for cls_feat
@@ -81,6 +74,16 @@ Post 1.46
 - [ ] Implement new feats
 - [ ] Implement new spells
 - [ ] Update Dark Blessing/Aura of Despair scripts
+- [ ] [[Feral Shifter]]
+- [ ] [[Clockwork Adept]]
+
+
+1.47.x
+- [ ] Check Khelgar crash (checked, can't see a way to fix, not sure why crashing, will keep looking)
+- [ ] Check companion multiclass mod integration once working on EE
+- [ ] Review - Change Epic Reserve Mastery from DC to damage per suggestion (+1 dice per 3 epic levels?)
+- [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
+- [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
 
 
 
