@@ -54,6 +54,10 @@ Post 1.46
 - [ ] Pickaxe (Martial, Warmace, Piercing Damage, d8, 20, x4, Two-Handed)
 - [ ] Integrate Pick models, add to credits
 - [ ] Custom feats for all new weapons (write code to generate them)
+- [ ] Bardsongs over 20 fix for bard prcs
+- [ ] Thrown Weapon Mastery
+- [ ] Thrown Weapon Review/Feats
+- [ ] 
 
 1.47.x
 - [ ] Check Khelgar crash (checked, can't see a way to fix, not sure why crashing, will keep looking)
