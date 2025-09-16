@@ -55,9 +55,18 @@ Post 1.46
 - [ ] Integrate Pick models, add to credits
 - [ ] Custom feats for all new weapons (write code to generate them)
 - [ ] Bardsongs over 20 fix for bard prcs
-- [ ] Thrown Weapon Mastery
 - [ ] Thrown Weapon Review/Feats
-- [ ] 
+- [ ] Shuriken added the Weapon Mastery (Ranged) (tlk, feats done, need script support)
+- [ ] New Spell - Frost Burst
+- [ ] New Spell - Mass Raise Dead
+- [ ] Test Amulets with other AC types
+- [ ] cmi_option for craft cost
+- [ ] Allow BG/Hex/Assassin to work for Wands/Potions/Scrolls
+- [ ] Blackguard spell rework
+- [ ] Blackguard 1 -  Bull's Strength, xMagic Weapon, xDoom, Cure Light Wounds, Blessed Aim*, Demonflesh*, Divine Sacrifice*
+- [ ] Blackguard 2 - Inflict Serious Wounds, Cure Moderate Wounds, Veil of Shadow, Eagle's Splendor, xDeath Knell, Longstrider*
+- [ ] Blackguard 3 - xContagion, Cure Serious Wounds, Protection from Energy, xSummon Creature III, Deific Bastion*, Investiture of the Steel Devil*, Weapon of the Deity*
+- [ ] Blackguard 4 - Inflict Critical Wounds, Cure Critical Wounds, Poison, Freedom of Movement, Manifest Death*
 
 1.47.x
 - [ ] Check Khelgar crash (checked, can't see a way to fix, not sure why crashing, will keep looking)
