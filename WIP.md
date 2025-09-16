@@ -16,7 +16,7 @@ Post 1.46
 - [ ] Use Neverworker and update the AI categories of spells/feats
 - [ ] **Create/Use robocopy scripts to automate some of the build process**
 
-1.46.10
+1.47.0
 - [ ] **Create robocopy scripts to automate some of the build process**
 - [ ] GMW/MW can now affect ranged weapons/ammo stacks
 - [ ] Keep compat for Faerun races when possible
@@ -55,7 +55,7 @@ Post 1.46
 - [ ] Integrate Pick models, add to credits
 - [ ] Custom feats for all new weapons (write code to generate them)
 
-1.46.x
+1.47.x
 - [ ] Check Khelgar crash (checked, can't see a way to fix, not sure why crashing, will keep looking)
 - [ ] Check companion multiclass mod integration once working on EE
 - [ ] Review - Change Epic Reserve Mastery from DC to damage per suggestion (+1 dice per 3 epic levels?)
