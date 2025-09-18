@@ -38,7 +38,6 @@ Post 1.46
 - [ ] Test Creature finesse weapons
 - [ ] New cmi_option for UsePatchCode in rest
 - [ ] Move Rest repair code to legacy 1.46 cmi_option
-- [ ] Fullblade (Exotic, Fullblade, Slashing Damage, 2d8, 19-20, x2, Two-Handed) Requires Fullblade feat to wield (which requires Exotic)
 - [ ] Review mighty on thrown, turn off property
 - [ ] A new cmi_option has been added to control the cap on Fist of the Heavens (to enforce the +6 damage cap or a different value) (Default value changed to +2)
 - [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
@@ -47,11 +46,6 @@ Post 1.46
 - [ ] Review Diss Chord bardic prc support
 - [ ] Artist stacking bug with extra music?
 - [ ] Add manual songs 21-30 for fixing epic song counts?
-- [ ] Light Pick (Martial, Light Mace, Piercing Damage, d4, 20, x4, One-Handed)
-- [ ] Heavy Pick (Martial, Light Mace, Piercing Damage, d6, 20, x4, One-Handed)
-- [ ] Pickaxe (Martial, Warmace, Piercing Damage, d8, 20, x4, Two-Handed)
-- [ ] Integrate Pick models, add to credits
-- [ ] Custom feats for all new weapons (write code to generate them)
 - [ ] Bardsongs over 20 fix for bard prcs
 - [ ] Thrown Weapon Review/Feats
 - [ ] Shuriken added the Weapon Mastery (Ranged) (tlk, feats done, need script support)
@@ -78,16 +72,22 @@ Post 1.46
 - [ ] Blackguard 3 - xContagion, Cure Serious Wounds, Protection from Energy, xSummon Creature III, Deific Bastion*, Investiture of the Steel Devil*, Weapon of the Deity*
 - [ ] Blackguard 4 - Inflict Critical Wounds, Cure Critical Wounds, Poison, Freedom of Movement, Manifest Death*
 
-
+1.47.
 - [ ] Allow BG/Hex/Assassin to work for Wands/Potions/Scrolls
+- [ ] Light Pick (Martial, Light Mace, Piercing Damage, d4, 20, x4, One-Handed)
+- [ ] Heavy Pick (Martial, Light Mace, Piercing Damage, d6, 20, x4, One-Handed)
+- [ ] Pickaxe (Martial, Warmace, Piercing Damage, d8, 20, x4, Two-Handed)
+- [ ] Integrate Pick models, add to credits
+- [ ] Custom feats for all new weapons (write code to generate them)
+- [ ] Fullblade (Exotic, Fullblade, Slashing Damage, 2d8, 19-20, x2, Two-Handed) Requires Fullblade feat to wield (which requires Exotic)
 
 
-1.47.3
+1.47.
 - [ ] Keep compat for Faerun races when possible
 - [ ] New Races
 
 
-1.47.4
+1.47.
 - [ ] [[Clockwork Adept]]
 
 1.47.x
