@@ -19,8 +19,6 @@ Post 1.46
 1.47.0
 - [ ] **Create robocopy scripts to automate some of the build process**
 - [ ] GMW/MW can now affect ranged weapons/ammo stacks
-- [ ] Keep compat for Faerun races when possible
-- [ ] New Races
 - [ ] Test Shuriken getting Str to damage
 - [ ] Test WM allowing Weapon Focus (Unarmed)
 - [ ] Test gloves with material types
@@ -61,12 +59,8 @@ Post 1.46
 - [ ] New Spell - Mass Raise Dead
 - [ ] Test Amulets with other AC types
 - [ ] cmi_option for craft cost
-- [ ] Allow BG/Hex/Assassin to work for Wands/Potions/Scrolls
-- [ ] Blackguard spell rework
-- [ ] Blackguard 1 -  Bull's Strength, xMagic Weapon, xDoom, Cure Light Wounds, Blessed Aim*, Demonflesh*, Divine Sacrifice*
-- [ ] Blackguard 2 - Inflict Serious Wounds, Cure Moderate Wounds, Veil of Shadow, Eagle's Splendor, xDeath Knell, Longstrider*
-- [ ] Blackguard 3 - xContagion, Cure Serious Wounds, Protection from Energy, xSummon Creature III, Deific Bastion*, Investiture of the Steel Devil*, Weapon of the Deity*
-- [ ] Blackguard 4 - Inflict Critical Wounds, Cure Critical Wounds, Poison, Freedom of Movement, Manifest Death*
+
+
 - [ ] [[Dark Champion]]
 - [x] Flesh out class 2da files
 - [ ] Fill in feat #s for cls_feat
@@ -74,9 +68,27 @@ Post 1.46
 - [ ] Implement new feats
 - [ ] Implement new spells
 - [ ] Update Dark Blessing/Aura of Despair scripts
-- [ ] [[Feral Shifter]]
-- [ ] [[Clockwork Adept]]
 
+
+1.47.2
+- [ ] [[Feral Shifter]]
+- [ ] Blackguard spell rework
+- [ ] Blackguard 1 -  Bull's Strength, xMagic Weapon, xDoom, Cure Light Wounds, Blessed Aim*, Demonflesh*, Divine Sacrifice*
+- [ ] Blackguard 2 - Inflict Serious Wounds, Cure Moderate Wounds, Veil of Shadow, Eagle's Splendor, xDeath Knell, Longstrider*
+- [ ] Blackguard 3 - xContagion, Cure Serious Wounds, Protection from Energy, xSummon Creature III, Deific Bastion*, Investiture of the Steel Devil*, Weapon of the Deity*
+- [ ] Blackguard 4 - Inflict Critical Wounds, Cure Critical Wounds, Poison, Freedom of Movement, Manifest Death*
+
+
+- [ ] Allow BG/Hex/Assassin to work for Wands/Potions/Scrolls
+
+
+1.47.3
+- [ ] Keep compat for Faerun races when possible
+- [ ] New Races
+
+
+1.47.4
+- [ ] [[Clockwork Adept]]
 
 1.47.x
 - [ ] Check Khelgar crash (checked, can't see a way to fix, not sure why crashing, will keep looking)
