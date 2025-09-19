@@ -51,6 +51,7 @@ Post 1.46
 - [ ] Blackguard 4 - Inflict Critical Wounds, Cure Critical Wounds, Poison, Freedom of Movement, Manifest Death*
 
 1.47.2
+- [ ]Scroll and Wand Expansion Project including Hexblade, Assassin, and Blackguard
 - [ ] Allow BG/Hex/Assassin to work for Wands/Potions/Scrolls
 - [ ] Light Pick (Martial, Light Mace, Piercing Damage, d4, 20, x4, One-Handed)
 - [ ] Heavy Pick (Martial, Light Mace, Piercing Damage, d6, 20, x4, One-Handed)
@@ -70,6 +71,15 @@ Post 1.46
 - [ ] Test gloves with material types
 - [ ] Test gloves with damage values
 - [ ] Review mighty on thrown, turn off property
+- [ ] [[Hulking Hurler]]
+- [ ] [[Warsling Sniper | https://www.realmshelps.net/charbuild/classes/prestige/realms/warsling.shtml]] - Possibly all races
+- [ ] Brutal Throw
+- [ ] Power Throw
+- [ ] Improved Power Throw
+- [ ] Powerful Grip 
+- [ ] Custom feats for new weapons in 1.46 and 1.47
+- [ ] [[New Feat: Dead Eye (Xbow only)|https://dnd.arkalseif.info/feats/dragon-compendium--109/dead-eye--3345/index.html]]
+- [ ] New Combat Style - [Throwing](https://www.d20pfsrd.com/classes/core-classes/ranger/ranger-combat-styles)
 
 1.47.3
 - [ ] Keep compat for Faerun races when possible
@@ -84,6 +94,9 @@ Post 1.46
 - [ ] Artist stacking bug with extra music?
 - [ ] Add manual songs 21-30 for fixing epic song counts?
 - [ ] Bardsongs over 20 fix for bard prcs
+
+1.47.5+ 
+- [ ] New Classes from [[1.47]]
 
 1.47.x
 - [ ] Check Khelgar crash (checked, can't see a way to fix, not sure why crashing, will keep looking)
