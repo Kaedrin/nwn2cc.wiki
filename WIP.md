@@ -1,8 +1,4 @@
-Remaining Work for 1.46
-
-ToDo
-
-Post 1.46
+### Post 1.46 Work
 - [ ] Use Neverworker and update the AI categories of spells/feats
 - [ ] **Create/Use robocopy scripts to automate some of the build process**
 - [ ] Write orphan finder code routine for NWN2TK to find lost tlk entries
@@ -10,7 +6,7 @@ Post 1.46
 - [ ] Move new cmi_options to 2DA file for SP, single NSS file for MP
 - [ ] Work on cleaning up the NWN2TLK tool for distro
 
-1.47.0
+### 1.47.0 Content
 - [ ] **Create robocopy scripts to automate some of the build process**
 - [ ] [[Dark Champion]]
 - [x] Flesh out class 2da files
@@ -40,7 +36,7 @@ Post 1.46
 
 Further parts of 1.47 series moved to [[1.47]]
 
-Build Process
+### Build Process
 - [ ] Update credits 
 - [ ] Update the wiki 
 - [ ] Generate MP 2da files 
