@@ -15,9 +15,19 @@ Post 1.46
 - [ ] Update cmi_options wiki page with current values, row 46-47, review suggested defaults as well
 - [ ] Use Neverworker and update the AI categories of spells/feats
 - [ ] **Create/Use robocopy scripts to automate some of the build process**
+- [ ] Write orphan finder code routine for NWN2TK to find lost tlk entries
+- [ ] AI Support Review (TonyK AI support)
+- [ ] Move new cmi_options to 2DA file for SP, single NSS file for MP
 
 1.47.0
 - [ ] **Create robocopy scripts to automate some of the build process**
+- [ ] [[Dark Champion]]
+- [x] Flesh out class 2da files
+- [ ] Fill in feat #s for cls_feat
+- [ ] Implement class entry
+- [ ] Implement new feats
+- [ ] Implement new spells
+- [ ] Update Dark Blessing/Aura of Despair scripts
 - [ ] WM, AK, WoD, DivChamp, Hosp support for new weapon feats
 - [ ] Review Divine Champion bonus feats vs Hospitaler/AK/WoD
 - [ ] Check reserve feats for epic spell support
@@ -34,78 +44,10 @@ Post 1.46
 - [ ] Update HandleReserveMeta to pass in PC object
 - [ ] Update Rune reserve feats to use HandleReserveMeta
 - [ ] Shuriken added the Weapon Mastery (Ranged) (tlk, feats done, need script support)
-- [ ] [[Dark Champion]]
-- [x] Flesh out class 2da files
-- [ ] Fill in feat #s for cls_feat
-- [ ] Implement class entry
-- [ ] Implement new feats
-- [ ] Implement new spells
-- [ ] Update Dark Blessing/Aura of Despair scripts
+- [ ] Confirm Practical Extend, Silent, and Still work and document as new feats (enabled instead of disabled)
+- [ ] Feat Category review of all feats
 
-1.47.1
-- [ ] [[Feral Shifter]]
-- [ ] Blackguard spell rework
-- [ ] Blackguard 1 -  Bull's Strength, xMagic Weapon, xDoom, Cure Light Wounds, Blessed Aim*, Demonflesh*, Divine Sacrifice*
-- [ ] Blackguard 2 - Inflict Serious Wounds, Cure Moderate Wounds, Veil of Shadow, Eagle's Splendor, xDeath Knell, Longstrider*
-- [ ] Blackguard 3 - xContagion, Cure Serious Wounds, Protection from Energy, xSummon Creature III, Deific Bastion*, Investiture of the Steel Devil*, Weapon of the Deity*
-- [ ] Blackguard 4 - Inflict Critical Wounds, Cure Critical Wounds, Poison, Freedom of Movement, Manifest Death*
-
-1.47.2
-- [ ]Scroll and Wand Expansion Project including Hexblade, Assassin, and Blackguard
-- [ ] Allow BG/Hex/Assassin to work for Wands/Potions/Scrolls
-- [ ] Light Pick (Martial, Light Mace, Piercing Damage, d4, 20, x4, One-Handed)
-- [ ] Heavy Pick (Martial, Light Mace, Piercing Damage, d6, 20, x4, One-Handed)
-- [ ] Pickaxe (Martial, Warmace, Piercing Damage, d8, 20, x4, Two-Handed)
-- [ ] Integrate Pick models, add to credits
-- [ ] Custom feats for all new weapons (write code to generate them)
-- [ ] Fullblade (Exotic, Fullblade, Slashing Damage, 2d8, 19-20, x2, Two-Handed) Requires Fullblade feat to wield (which requires Exotic)
-- [ ] GMW/MW can now affect ranged weapons/ammo stacks
-- [ ] Thrown Weapon Review/Feats
-- [ ] Test Creature finesse weapons
-- [ ] Test Amulets with other AC types
-- [ ] cmi_option for craft cost
-- [ ] Test Combat Shield Test
-- [ ] Test Weapon with Shield AC and Shield appearance
-- [ ] Test Shuriken getting Str to damage
-- [ ] Test WM allowing Weapon Focus (Unarmed)
-- [ ] Test gloves with material types
-- [ ] Test gloves with damage values
-- [ ] Review mighty on thrown, turn off property
-- [ ] [[Hulking Hurler]]
-- [ ] [[Warsling Sniper | https://www.realmshelps.net/charbuild/classes/prestige/realms/warsling.shtml]] - Possibly all races
-- [ ] Brutal Throw
-- [ ] Power Throw
-- [ ] Improved Power Throw
-- [ ] Powerful Grip 
-- [ ] Custom feats for new weapons in 1.46 and 1.47
-- [ ] [[New Feat: Dead Eye (Xbow only)|https://dnd.arkalseif.info/feats/dragon-compendium--109/dead-eye--3345/index.html]]
-- [ ] New Combat Style - [Throwing](https://www.d20pfsrd.com/classes/core-classes/ranger/ranger-combat-styles)
-
-1.47.3
-- [ ] Keep compat for Faerun races when possible
-- [ ] New Races
-- [ ] New Spell - Frost Burst
-- [ ] New Spell - Mass Raise Dead
-
-1.47.4
-- [ ] [[Clockwork Adept]]
-- [ ] Spirit Shaman tweaks (Review https://www.d20pfsrd.com/classes/3rd-party-classes/kobold-press-open-design/shaman/)
-- [ ] Review Diss Chord bardic prc support
-- [ ] Artist stacking bug with extra music?
-- [ ] Add manual songs 21-30 for fixing epic song counts?
-- [ ] Bardsongs over 20 fix for bard prcs
-
-1.47.5+ 
-- [ ] New Classes from [[1.47]]
-
-1.47.x
-- [ ] Check Khelgar crash (checked, can't see a way to fix, not sure why crashing, will keep looking)
-- [ ] Check companion multiclass mod integration once working on EE
-- [ ] Review - Change Epic Reserve Mastery from DC to damage per suggestion (+1 dice per 3 epic levels?)
-- [ ] Clip unfinished baseitem 1.47 weapons for 1.46 release
-- [ ] https://docs.google.com/document/d/1i9mdzxyxN-nRAKtsOHE5i8mRseotVnJ6uDg0S-UnesY/edit?usp=drivesdk
-
-
+Further parts of 1.47 series moved to [[1.47]]
 
 <!--
 comment
