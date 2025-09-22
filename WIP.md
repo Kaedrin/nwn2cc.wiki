@@ -3,21 +3,12 @@ Remaining Work for 1.46
 ToDo
 
 Post 1.46
-- [ ] Update credits (post 1.46)
-- [ ] Update the wiki (post 1.46)
-- [ ] Generate MP 2da files - need to add 3 to the tool
-- [ ] Generate MP tlk file
-- [ ] Generate non-English tlk files
-- [ ] Only one of gui_ccs_player_levelup.nss and gui_ccs_player_levelup_SP.nss should be included from Script Master. SP for the single player version.
-- [ ] Only one of ccs_pc_loaded_mp.nss and ccs_pc_loaded_sp.nss should be included from Script Master. SP for the single player version.
-- [ ] Only one of cmi_mod_hb_sp.nss and cmi_mod_hb_mp.nss should be included from Script Master. SP for the single player version.
-- [ ] Generate PW Docs
-- [ ] Update cmi_options wiki page with current values, row 46-47, review suggested defaults as well
 - [ ] Use Neverworker and update the AI categories of spells/feats
 - [ ] **Create/Use robocopy scripts to automate some of the build process**
 - [ ] Write orphan finder code routine for NWN2TK to find lost tlk entries
 - [ ] AI Support Review (TonyK AI support)
 - [ ] Move new cmi_options to 2DA file for SP, single NSS file for MP
+- [ ] Work on cleaning up the NWN2TLK tool for distro
 
 1.47.0
 - [ ] **Create robocopy scripts to automate some of the build process**
@@ -48,6 +39,18 @@ Post 1.46
 - [ ] Feat Category review of all feats
 
 Further parts of 1.47 series moved to [[1.47]]
+
+Build Process
+- [ ] Update credits 
+- [ ] Update the wiki 
+- [ ] Generate MP 2da files 
+- [ ] Generate MP tlk file
+- [ ] Generate non-English tlk files
+- [ ] Only one of gui_ccs_player_levelup.nss and gui_ccs_player_levelup_SP.nss should be included from Script Master. SP for the single player version.
+- [ ] Only one of ccs_pc_loaded_mp.nss and ccs_pc_loaded_sp.nss should be included from Script Master. SP for the single player version.
+- [ ] Only one of cmi_mod_hb_sp.nss and cmi_mod_hb_mp.nss should be included from Script Master. SP for the single player version.
+- [ ] Generate PW Docs
+- [ ] Update cmi_options wiki page with current values, row 46-47, review suggested defaults as well
 
 <!--
 comment
