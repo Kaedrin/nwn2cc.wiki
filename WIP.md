@@ -33,6 +33,7 @@
 - [ ] Shuriken added the Weapon Mastery (Ranged) (tlk, feats done, need script support)
 - [ ] Confirm Practical Extend, Silent, and Still work and document as new feats (enabled instead of disabled)
 - [ ] Feat Category review of all feats
+- [ ] Verify Deadly Lahar 60' cone spelltarget and script size
 
 Further parts of 1.47 series moved to [[1.47]]
 
