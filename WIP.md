@@ -6,6 +6,9 @@
 - [ ] Move new cmi_options to 2DA file for SP, single NSS file for MP
 - [ ] Work on cleaning up the NWN2TLK tool for distro
 
+### 1.46.10 Update
+- [ ] Updated Levelup XML for Patch 1
+
 ### 1.47.0 Content
 - [ ] **Create robocopy scripts to automate some of the build process**
 - [ ] [[Dark Champion]]
