@@ -36,6 +36,7 @@
 - [ ] Shuriken added the Weapon Mastery (Ranged) (tlk, feats done, need script support)
 - [ ] Confirm Practical Extend, Silent, and Still work and document as new feats (enabled instead of disabled)
 - [ ] Feat Category review of all feats
+- [ ] Add note to Warlock description that their DC is based on Cha
 
 Further parts of 1.47 series moved to [[1.47]]
 
