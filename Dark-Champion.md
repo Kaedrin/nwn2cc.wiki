@@ -57,7 +57,7 @@ Class Abilities
 * Level 29: Epic Bonus Feat
 * Level 30: 
 
-Smite Foe: Once a day, a dark champion may attempt to smite a good-aligned enemy with a melee touch attack (with a bonus to attack equal to their Charisma bonus). If successful, the dark champion deals 1d8 per dark champion level.
+Smite Foe: Once a day, a dark champion may attempt to smite any enemy with a melee touch attack. If successful, the dark champion deals 1d8 per dark champion level.
 
 Demoralize Opponent: You try to intimidate your opponent and demoralize them. Failure to make a Will save (DC equal to d20 + your Intimidate skill) causes the enemy to suffer a 2 point penalty to attack rolls, saving throws, and skill checks. This ability does not affect those immune to fear.
 
@@ -73,7 +73,7 @@ Plague Bringer: At 3rd level, the powers of darkness make a dark champion a beac
 
 Cruelty:  At 3rd level, a dark champion's touch of corruption causes the target to suffer from fatigue (-2 Str, -2 Dex). At 9th level the dark champion curses his target instead (–4 penalty on attack rolls, saves, and skill checks). The target receives a Fortitude save to avoid this cruelty. If the save is successful, the target takes the damage as normal, but not the effects of the cruelty. The DC of this save is equal to 10 + 1/2 the dark champion's level + the dark champion's Charisma modifier.
 
-Channel Negative Energy (Su): When a dark champion reaches 4th level, he gains the supernatural ability to channel negative energy like a cleric. Using this ability consumes two uses of his touch of corruption ability. Channeling energy causes a burst that affects all creatures in a 30-foot radius centered on the dark champion. The amount of damage dealt is equal to 1d6 points of damage plus 1d6 points of damage for every two dark champion levels beyond 1st (2d6 at 3rd, 3d6 at 5th, and so on). Creatures that take damage from channeled energy receive a Will save to halve the damage. The DC of this save is equal to 10 + 1/2 the dark champion's level + the dark champion's Charisma modifier.
+Channel Negative Energy (Su): When a dark champion reaches 4th level, he gains the supernatural ability to channel negative energy. Using this ability consumes two uses of his touch of corruption ability. Channeling energy causes a burst that affects all creatures in a 30-foot radius centered on the dark champion. The amount of damage dealt is equal to 1d6 points of damage plus 1d6 points of damage for every two dark champion levels beyond 1st (2d6 at 3rd, 3d6 at 5th, and so on). Creatures that take damage from channeled energy receive a Will save to halve the damage. The DC of this save is equal to 10 + 1/2 the dark champion's level + the dark champion's Charisma modifier. Hostile undead are unaffected by this burst. 
 
 Turn Undead: At 4th level, the dark champion gains the ability to rebuke or destroy undead as a paladin of his class level.
 
@@ -81,7 +81,7 @@ Fiendish Boon (Sp): Upon reaching 5th level, a dark champion receives a boon fro
 
 The weapon bond allows the dark champion to enhance his weapon as a standard action by calling upon the aid of a fiendish spirit 24 hours. When called, the spirit causes the weapon to shed unholy light as a torch. At 5th level, this spirit grants the weapon a +1 enhancement bonus. At 8th level the bonus improves to +2. At 11th the bonus becomes a +1 Speed weapon. At 14th, 17th, 20th, and 23rd the bonus improves by +1 to +5 speed at 23rd level. At 29th level it gains the Flaming property (1d6 fire).
 
-The fiendish servant scales with Dark Champion levels and provides access to a set of different servants with different purposes (coming in 1.47).
+The fiendish servant scales with Dark Champion levels and provides access to a set of different servants with different purposes (coming in a later 1.47 update).
 
 Beacon of Evil: As a standard action, he can spend a use of his touch of corruption ability to manifest the darkness in his soul as an area of flickering shadows with a 30-foot radius centered on him. These shadows don’t affect visibility. The dark champion and all allies in the area gain a +1 morale bonus to AC and on attack rolls, damage rolls, and saving throws against fear. This lasts for 1 minute. At 8th level, the aura grants fast healing 3 to the dread vanguard as well as to his allies while they remain within it. Additionally, while this aura is active, the dark champion can use his touch of corruption ability against any targets within its radius by making a ranged touch attack. At 12th the morale bonus granted to AC and on attack rolls, damage rolls, and saving throws against fear increases to +2. At 16th level, the fast healing granted by this ability increases to 5. At 20th level, the beacon of evil’s radius increases to 60 feet, and the morale bonus granted to AC and on attack rolls, damage rolls, and saving throws against fear increases to +4. Lastly, attacks made by the dread vanguard and his allies within the aura’s radius are infused with pure unholy power, and deal an additional 1d6 points of damage.
 
@@ -103,4 +103,4 @@ Dark Champion levels count as blackguard for blackguard caster levels. This does
 New Feat: Blackhearted Boons <br>
 Blackguard levels count as dark champion levels for determining the effect of your boon, smite foe, and touch of corruption.
 
-Future update: Unholy Champion also affects blackguard spells with Servant of the Divine Darkness. New Blackguard spellbook revamp. 
+Future update: Unholy Champion also affects blackguard spells with Servant of the Divine Darkness. New Blackguard spellbook revamp. Possible feat for +Cha on attack when smiting.
