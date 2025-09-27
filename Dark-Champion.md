@@ -79,11 +79,19 @@ Turn Undead: At 4th level, the dark champion gains the ability to rebuke or dest
 
 Fiendish Boon (Sp): Upon reaching 5th level, a dark champion receives a boon from his dark patrons. A Weapon Bond, Beacon of Evil, or a Fiendish Servant. This choice is permanent and can not be changed.
 
-The weapon bond allows the dark champion to enhance his weapon as a standard action by calling upon the aid of a fiendish spirit 24 hours. When called, the spirit causes the weapon to shed unholy light as a torch. At 5th level, this spirit grants the weapon a +1 enhancement bonus. At 8th level the bonus improves to +2. At 11th the bonus becomes a +1 Speed weapon. At 14th, 17th, 20th, and 23rd the bonus improves by +1 to +5 speed at 23rd level. At 29th level it gains the Flaming property (1d6 fire).
+Weapon Bond: The weapon bond allows the dark champion to enhance his weapon as a standard action by calling upon the aid of a fiendish spirit 24 hours. When called, the spirit causes the weapon to shed unholy light as a torch. At 5th level, this spirit grants the weapon a +1 enhancement bonus. At 8th level the bonus improves to +2. At 11th the bonus becomes a +1 Speed weapon. At 14th, 17th, 20th, and 23rd the bonus improves by +1 to +5 speed at 23rd level. At 29th level it gains the Flaming property (1d6 fire).
 
-The fiendish servant scales with Dark Champion levels and provides access to a set of different servants with different purposes (coming in a later 1.47 update).
+Fiendish Servant: The fiendish servant scales with Dark Champion levels and provides access to a set of different servants with different purposes (coming in a later 1.47 update).
 
-Beacon of Evil: As a standard action, he can spend a use of his touch of corruption ability to manifest the darkness in his soul as an area of flickering shadows with a 30-foot radius centered on him. These shadows don’t affect visibility. The dark champion and all allies in the area gain a +1 morale bonus to AC and on attack rolls, damage rolls, and saving throws against fear. This lasts for 1 minute. At 8th level, the aura grants fast healing 3 to the dread vanguard as well as to his allies while they remain within it. Additionally, while this aura is active, the dark champion can use his touch of corruption ability against any targets within its radius by making a ranged touch attack. At 12th the morale bonus granted to AC and on attack rolls, damage rolls, and saving throws against fear increases to +2. At 16th level, the fast healing granted by this ability increases to 5. At 20th level, the beacon of evil’s radius increases to 60 feet, and the morale bonus granted to AC and on attack rolls, damage rolls, and saving throws against fear increases to +4. Lastly, attacks made by the dread vanguard and his allies within the aura’s radius are infused with pure unholy power, and deal an additional 1d6 points of damage.
+Beacon of Evil: As a standard action, the dark champion can spend a use of his touch of corruption ability to manifest the darkness in his soul as an area of flickering shadows with a 30-foot radius centered on him. These shadows don’t affect visibility. The dark champion and all allies in the area gain a +1 morale bonus to AC and on attack rolls, damage rolls, and saving throws against fear. This lasts for 1 minute. 
+
+At 8th level, the aura grants fast healing 3 to the dread vanguard as well as to his allies while they remain within it. Additionally, while this aura is active, the dark champion can use his touch of corruption ability against any targets within its radius by making a ranged touch attack. 
+
+At 12th the morale bonus granted to AC and on attack rolls, damage rolls, and saving throws against fear increases to +2. 
+
+At 16th level, the fast healing granted by this ability increases to 5. 
+
+At 20th level, the beacon of evil’s radius increases to 60 feet, and the morale bonus granted to AC and on attack rolls, damage rolls, and saving throws against fear increases to +4. Lastly, attacks made by the dread vanguard and his allies within the aura’s radius are infused with pure unholy power, and deal an additional 1d6 points of damage.
 
 Unholy Resilience: At 8th level, a dark champion gains a +4 enhance bonus to Strength and Charisma.
 
