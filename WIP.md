@@ -37,6 +37,7 @@
 - [ ] Confirm Practical Extend, Silent, and Still work and document as new feats (enabled instead of disabled)
 - [ ] Feat Category review of all feats
 - [ ] Add note to Warlock description that their DC is based on Cha
+- [ ] Update isWeaponFinesseable with new weapons
 
 Further parts of 1.47 series moved to [[1.47]]
 
