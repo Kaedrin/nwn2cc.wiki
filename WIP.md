@@ -39,6 +39,7 @@
 - [ ] Add note to Warlock description that their DC is based on Cha
 - [ ] Update isWeaponFinesseable with new weapons
 - [ ] Review/Update all weapon functions
+- [ ] Do a pass on core scripts and add function declarations to the top of them
 
 Further parts of 1.47 series moved to [[1.47]]
 
