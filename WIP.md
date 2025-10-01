@@ -38,6 +38,7 @@
 - [ ] Feat Category review of all feats
 - [ ] Add note to Warlock description that their DC is based on Cha
 - [ ] Update isWeaponFinesseable with new weapons
+- [ ] Review/Update all weapon functions
 
 Further parts of 1.47 series moved to [[1.47]]
 
