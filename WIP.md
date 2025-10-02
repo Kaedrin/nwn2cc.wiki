@@ -40,6 +40,7 @@
 - [ ] Update isWeaponFinesseable with new weapons
 - [ ] Review/Update all weapon functions
 - [ ] Do a pass on core scripts and add function declarations to the top of them
+- [ ] Review Wildshape code -> look at stacking skills/save bonuses if there are multiple of the same type
 
 Further parts of 1.47 series moved to [[1.47]]
 
