@@ -9,3 +9,5 @@
 | Ranged Heal | C7 D8 |
 
 All other spell descriptions from 1.42.1 will be documented soon.
+
+[[Complete Spell Descriptions]] has all of the new spells added or the vanilla spells changed but not yet formatted.
