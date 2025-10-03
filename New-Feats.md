@@ -1,3 +1,5 @@
+[[Complete Feat Descriptions]] has ALL new feats I've added as well as all vanilla changed feats.
+
 [[New Feat Descriptions]] contains the detailed descriptions of the following feats:
 
 | New 1.46 List| Type | Pre-Reqs |
