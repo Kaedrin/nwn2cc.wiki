@@ -1,4 +1,4 @@
-[[Complete Feat Descriptions]] has ALL new feats I've added as well as all vanilla changed feats.
+[[Complete Feat Descriptions]] has ALL new feats I've added as well as all vanilla changed feats without any real formatting yet.
 
 [[New Feat Descriptions]] contains the detailed descriptions of the following feats:
 
