@@ -13,9 +13,13 @@
 
 [[New Feat Descriptions]]
 
+[[Complete Feat Descriptions]]
+
 [[New Spells]] 
 
 [[Spell Descriptions]]
+
+[[Complete Spell Descriptions]]
 
 [[New Domains - Needs Wiki | http://nwn2customcontent.wikidot.com/domains]]
 
