@@ -9,6 +9,15 @@
 ### 1.46.10 Update
 - [ ] Updated Levelup XML for Patch 1
 
+### 1.46.11 Update
+- [ ] Updated Levelup XML for Patch 1 (carried from patch 10, pushed to non-Steam)
+- [ ] Add note to Warlock description that their DC is based on Cha
+- [ ] Update isWeaponFinesseable with new weapons
+- [ ] Review/Update all weapon functions
+- [ ] Do a pass on core scripts and add function declarations to the top of them
+- [ ] Shuriken added the Weapon Mastery (Ranged) (tlk, feats done, need script support)
+- [ ] Remove all instances of wildshape cursed object when shifting
+
 ### 1.47.0 Content
 - [ ] **Create robocopy scripts to automate some of the build process**
 - [ ] [[Dark Champion]]
@@ -33,13 +42,8 @@
 - [ ] A new cmi_option has been added to control the cap on Lightning Strikes Twice (to enforce the +4 AB cap or a different value) (Default value changed to +2)
 - [ ] Update HandleReserveMeta to pass in PC object
 - [ ] Update Rune reserve feats to use HandleReserveMeta
-- [ ] Shuriken added the Weapon Mastery (Ranged) (tlk, feats done, need script support)
 - [ ] Confirm Practical Extend, Silent, and Still work and document as new feats (enabled instead of disabled)
 - [ ] Feat Category review of all feats
-- [ ] Add note to Warlock description that their DC is based on Cha
-- [ ] Update isWeaponFinesseable with new weapons
-- [ ] Review/Update all weapon functions
-- [ ] Do a pass on core scripts and add function declarations to the top of them
 - [ ] Review Wildshape code -> look at stacking skills/save bonuses if there are multiple of the same type
 - [ ] Integrate Faux's Spell Sneak Attack improvements
 
