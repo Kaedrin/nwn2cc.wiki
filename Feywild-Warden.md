@@ -21,16 +21,16 @@ x
 
 <color=Gold>Class Abilities:</color>
 
-Level 1: Spellcasting Progression, Telthor Companion
-Level 2: Faerie Fire (at will)
-Level 3:
-Level 4: Spirit Journey 1/day
-Level 5: Rejuvenate 1/day
-Level 6: Rejuvenate 2/day
-Level 7: Heartfire (at will), Rejuvenate 3/day
-Level 8: Spirit Journey 2/day
-Level 9:
-Level 10: Gift of the Feywild, Rejuvenate 4/day, Eagle's Majesty 1/day
+* Level 1: Spellcasting Progression, Telthor Companion
+* Level 2: Faerie Fire (at will)
+* Level 3:
+* Level 4: Spirit Journey 1/day
+* Level 5: Rejuvenate 1/day
+* Level 6: Rejuvenate 2/day
+* Level 7: Heartfire (at will), Rejuvenate 3/day
+* Level 8: Spirit Journey 2/day
+* Level 9:
+* Level 10: Gift of the Feywild, Rejuvenate 4/day, Eagle's Majesty 1/day
 
 - <b>Spellcasting:</b> At each Feywild Warden level, the character gains new divine spells per day as if she had also gained a Spirit Shaman level.
 
