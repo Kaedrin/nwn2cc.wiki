@@ -23,25 +23,25 @@ The verdant guardian is the final defender of the forest. Since most verdant gua
 
 <color=Gold>Class Abilities:</color>
 
-Level 1: Bonus Feat: Brew Potion, Spellcasting Progression
-Level 2:
-Level 3:
-Level 4:
-Level 5: Bonus Feat: Fast Healing I
-Level 6: Plant Shape 1/day
-Level 7:
-Level 8: Live Oak 1/day
-Level 9:
-Level 10: Gaea's Embrace
-Level 11: Natural Regeneration 3
-Level 12: Bonus Epic Feat, Plant Shape 2/day
-Level 13: Gift of the Green +3
-Level 14: Natural Regeneration 6
-Level 15: Bonus Epic Feat
-Level 16: Gift of the Green +6
-Level 17: Natural Regeneration 9
-Level 18: Bonus Epic Feat, Plant Shape 3/day
-Level 19: Gift of the Green +9
+* Level 1: Bonus Feat: Brew Potion, Spellcasting Progression
+* Level 2:
+* Level 3:
+* Level 4:
+* Level 5: Bonus Feat: Fast Healing I
+* Level 6: Plant Shape 1/day
+* Level 7:
+* Level 8: Live Oak 1/day
+* Level 9:
+* Level 10: Gaea's Embrace
+* Level 11: Natural Regeneration 3
+* Level 12: Bonus Epic Feat, Plant Shape 2/day
+* Level 13: Gift of the Green +3
+* Level 14: Natural Regeneration 6
+* Level 15: Bonus Epic Feat
+* Level 16: Gift of the Green +6
+* Level 17: Natural Regeneration 9
+* Level 18: Bonus Epic Feat, Plant Shape 3/day
+* Level 19: Gift of the Green +9
 
 - <b>Spellcasting:</b> At each Verdant Guardian level, the character gains new divine spells per day as if he had also gained a Ranger level.
 
