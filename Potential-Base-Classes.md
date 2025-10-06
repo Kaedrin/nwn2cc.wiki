@@ -24,6 +24,7 @@ Potential Base Classes
 * [[Inquisitor - using Weapon Champion instead of Magister/Spells | https://www.d20pfsrd.com/classes/base-classes/inquisitor/ ]]
 * [[Knight]]
 * [[Malefactor | http://www.d20pfsrd.com/classes/3rd-party-classes/total-party-kill-games-classes/malefactor ]] 
+* [[Mystic Archer | https://www.d20pfsrd.com/classes/3rd-party-classes/kobold-press-open-design/elven-archer/mystic-archer/ ]]
 * [[Primal Fury]]
 * [[Rage Singer | https://www.d20pfsrd.com/classes/hybrid-classes/skald/ ]]
 * [[Savant | https://www.d20pfsrd.com/classes/3rd-party-classes/kobold-press-open-design/savant ]]
