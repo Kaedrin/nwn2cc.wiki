@@ -46,7 +46,8 @@
 - [ ] Feat Category review of all feats
 - [ ] Review Wildshape code -> look at stacking skills/save bonuses if there are multiple of the same type
 - [ ] Integrate Faux's Spell Sneak Attack improvements
-
+- [ ] [[Spirit Shaman Prestige Class]] for servers
+- [ ] [[Knight of the Fey Wilds]] PrC
 
 Further parts of 1.47 series moved to [[1.47]]
 
