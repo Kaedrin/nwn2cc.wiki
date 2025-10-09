@@ -48,6 +48,7 @@
 - [ ] Integrate Faux's Spell Sneak Attack improvements
 - [ ] [[Spirit Shaman Prestige Class]] for servers
 - [ ] [[Knight of the Fey Wilds]] PrC
+- [ ] A number of domains are missing epithet feats. Fix 
 
 Further parts of 1.47 series moved to [[1.47]]
 
