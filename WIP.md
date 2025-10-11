@@ -17,6 +17,7 @@
 - [ ] Do a pass on core scripts and add function declarations to the top of them
 - [ ] Shuriken added the Weapon Mastery (Ranged) (tlk, feats done, need script support)
 - [ ] Remove all instances of wildshape cursed object when shifting
+- [ ] Warlock point blank shot changed to 15'
 
 ### 1.47.0 Content
 - [ ] **Create robocopy scripts to automate some of the build process**
