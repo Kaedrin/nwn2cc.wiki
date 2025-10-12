@@ -69,3 +69,4 @@ List of core gameplay fixes done by my pack:
 * FEAT_ELDRITCH_BLAST1-9 descriptions updated to indicate which can sneak attack and what their effective spell levels would be
 * FEAT_FRENZY_1-10 descriptions updated to indicate the effect and damage and that tireless negates the penalty. Damage is only 2pts round with any barbarian levels (matching pnp)
 
+Line stopped at 1462
