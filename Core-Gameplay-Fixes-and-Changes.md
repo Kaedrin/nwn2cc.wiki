@@ -1,5 +1,6 @@
 List of core gameplay fixes done by my pack:
 
+### Feats.2da
 * Deflect Arrows can now be taken by any class during level up correctly if they qualify for it (ALLCLASSESCANUSE 1)
 * Extra Turning can now be taken by any class during level up correctly if they qualify for it (ALLCLASSESCANUSE 1)
 * Point Blank Shot grants Warlocks a +1 bonus to attack with eldritch blasts within 15'
