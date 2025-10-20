@@ -18,6 +18,8 @@
 - [ ] Shuriken added the Weapon Mastery (Ranged) (tlk, feats done, need script support)
 - [ ] Remove all instances of wildshape cursed object when shifting
 - [ ] Warlock point blank shot changed to 15'
+- [ ] Dervish Dance adds a 6s cooldown to avoid burning uses
+- [ ] PrC review for 1/day system turned into 5 minute cooldown (-1 minute per additional use/day) - maybe
 
 ### 1.47.0 Content
 - [ ] **Create robocopy scripts to automate some of the build process**
