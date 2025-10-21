@@ -69,5 +69,33 @@ List of core gameplay fixes done by my pack:
 * FEAT_EXTRA_WILD_SHAPE renamed Improved Shifting with the same effect. Additional Extra Wild Shape feat added with same effect (for +4 wild, +2 elemental total)
 * FEAT_ELDRITCH_BLAST1-9 descriptions updated to indicate which can sneak attack and what their effective spell levels would be
 * FEAT_FRENZY_1-10 descriptions updated to indicate the effect and damage and that tireless negates the penalty. Damage is only 2pts round with any barbarian levels (matching pnp)
+* Bard's Fascinate changed from DC of 11 + 1/2 bard level + Cha mod to a perform check (d20 + Perform skill) like PnP
+* Bard's Cloud Mind changed from DC of 14 + 1/2 bard level + Cha mod to a perform check (d20 + Perform skill) like PnP
+* Arcane Trickster spell progression feats for Bard, Sorc, and Wiz reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (does not need to be a hard 7 levels in bard, ect)
+* Shadow Thief of Amn renamed to Guild thief
+* FEAT_NW9_SPELLCASTING_WIZARD spell progression feats for Wiz reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (does not need to be a hard 2 levels in Wizard)
+* 1576-1583 FEAT_HARPER_SPELLCASTING_ spell progression feats for classes reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (does not need to be a hard 2 levels in Wizard)
+* FEAT_EPIC_WEAPON_FOCUS_FALCHION correctly requires FEAT_GREATER_WEAPON_FOCUS_FALCHION not FEAT_WEAPON_FOCUS_FALCHION
+* FEAT_EPIC_WEAPON_SPECIALIZATION_FALCHION correctly requires FEAT_GREATER_WEAPON_SPECIALIZATION_FALCHION not FEAT_WEAPON_SPECIALIZATION_FALCHION
+* FEAT_FLOURISH description updated to indicate it is a 12s cooldown, not 30
+* FEAT_ELABORATE_PARRY The class may gain an AC bonus equal to class level (or fraction of) based on cmi_options. Defaults to AC equal to 1/3 Duelist level while in parry or combat expertise modes.
+* FEAT_IMPROVED_REACTION is now instant
+* FEAT_PALE_MASTER_SPELLCASTING_ spell progression feats for classes reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (correctly enforces levels in the class now)
+* FEAT_NW9_PROTECTIVE_AURA changed to dodge AC to stack with other AC bonuses 
+* FEAT_WARPRIEST_SPELLCASTING_ spell progression feats for classes reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (correctly enforces levels in the class now)
+* FEAT_ELDRITCH_KNIGHT_SPELLCASTING_ spell progression feats for classes reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (correctly enforces levels in the class now)
+* FEAT_EPITHET_xxx_DOMAIN updated descriptions for domain changes
+* FEAT_PILFER_MAGIC_1-3 changed from Lesser Dispel to Greater Dispel (Disjunction at AT10)
+* FEAT_RED_WIZARD_SPELLCASTING_ spell progression feats for classes reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (correctly enforces levels in the class now)
+* FEAT_IMPROVED_EMPOWER_SPELL enabled for all, requires Spellcraft 8, level 3 spells, and Empower Spell
+* FEAT_IMPROVED_MAXIMIZE_SPELL enabled for all, requires Spellcraft 8, level 3 spells, and Maximize Spell
+* FEAT_IMPROVED_QUICKEN_SPELL enabled for all, requires Spellcraft 8, level 3 spells, and Quicken Spell
+* FEAT_EPIC_FIENDISH_RESILIENCE_25 adds support for FEAT_EPIC_FIENDISH_RESILIENCE_50
+* FEAT_WILD_SHAPE9 adds support for FEAT_WILD_SHAPE10-16
+* FEAT_ELDRITCH_BLAST10-14 descriptions updated to indicate which can sneak attack and what their effective spell levels would be
+* FEAT_EPIC_ANIMAL_COMPANION now supports the Telthor companion, loses the 25 wisdom requirement (buff for Rangers)
+* FEAT_EPIC_ELDRITCH_MASTER requires 8d6 eldritch blast instead of 16 levels of Warlock (due to prcs)
 
-Line stopped at 1462
+
+
+Line stopped at 1988
