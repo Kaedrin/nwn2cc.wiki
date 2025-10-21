@@ -22,6 +22,10 @@
 - [ ] PrC review for 1/day system turned into 5 minute cooldown (-1 minute per additional use/day) - maybe
 - [ ] Check Armor Training refresh/timing issues (loaded/spell script vs equip?)
 - [ ] For sanity, check GetSkillRank and make sure it returns any +skill mods and feats
+- [ ] Update fascinate the vary DC per target, update description with d20 + Perform DC not 10 + Perform
+- [ ] Haven Song should get the d20 + Perform DC not 10 + 1/2 class + Cha
+- [ ] Improved Reaction FEAT_IMPROVED_REACTION description should be updated to indicate it is instant
+
 
 ### 1.47.0 Content
 - [ ] **Create robocopy scripts to automate some of the build process**
