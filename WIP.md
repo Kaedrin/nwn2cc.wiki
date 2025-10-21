@@ -21,7 +21,7 @@
 - [ ] Dervish Dance adds a 6s cooldown to avoid burning uses
 - [ ] PrC review for 1/day system turned into 5 minute cooldown (-1 minute per additional use/day) - maybe
 - [ ] Check Armor Training refresh/timing issues (loaded/spell script vs equip?)
-
+- [ ] For sanity, check GetSkillRank and make sure it returns any +skill mods and feats
 
 ### 1.47.0 Content
 - [ ] **Create robocopy scripts to automate some of the build process**
