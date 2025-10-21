@@ -87,6 +87,7 @@ List of core gameplay fixes done by my pack:
 * FEAT_EPITHET_xxx_DOMAIN updated descriptions for domain changes
 * FEAT_PILFER_MAGIC_1-3 changed from Lesser Dispel to Greater Dispel (Disjunction at AT10)
 * FEAT_RED_WIZARD_SPELLCASTING_ spell progression feats for classes reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (correctly enforces levels in the class now)
+FEAT_ARCANE_SCHOLAR_SPELLCASTING_ spell progression feats for classes reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (correctly enforces levels in the class now)
 * FEAT_IMPROVED_EMPOWER_SPELL enabled for all, requires Spellcraft 8, level 3 spells, and Empower Spell
 * FEAT_IMPROVED_MAXIMIZE_SPELL enabled for all, requires Spellcraft 8, level 3 spells, and Maximize Spell
 * FEAT_IMPROVED_QUICKEN_SPELL enabled for all, requires Spellcraft 8, level 3 spells, and Quicken Spell
