@@ -8,7 +8,7 @@ Review these for the pathfinder rules at the bottom. Review the existing races f
 |Aasimar (Lawbringers) |+2 Con, +2 Wis  | Favored: Paladin|
 |Aasimar (Musetouched) |+2 Dex, +2 Cha  | Favored: Bard|
 |Aasimar (Plumekith) |+2 Dex, +2 Wis  | Favored: Any|
-|Changeling |+2 Wis, +2 Cha, -2 Con | Favored: Any|
+|Changeling |+2 Wis, +2 Cha, -2 Con | Favored: Spirit Shaman |
 |Changeling, Witchborn |+2 Int, +2 Cha, -2 Con | Favored: Witch|
 |Drow (Surface)  |+2 Dex, +2 Cha, -2 Con | Favored: Any|
 |Duskling |+2 Con, -2 Int | Favored:  (Fey)|
