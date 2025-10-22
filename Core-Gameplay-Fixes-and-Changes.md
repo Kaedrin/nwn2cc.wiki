@@ -96,7 +96,26 @@ FEAT_ARCANE_SCHOLAR_SPELLCASTING_ spell progression feats for classes reduced to
 * FEAT_ELDRITCH_BLAST10-14 descriptions updated to indicate which can sneak attack and what their effective spell levels would be
 * FEAT_EPIC_ANIMAL_COMPANION now supports the Telthor companion, loses the 25 wisdom requirement (buff for Rangers)
 * FEAT_EPIC_ELDRITCH_MASTER requires 8d6 eldritch blast instead of 16 levels of Warlock (due to prcs)
-
-
-
-Line stopped at 1988
+* FEAT_EPIC_SONG_OF_REQUIEM now requires Bard song 20/day and 1 level of Bard to take (due to prcs)
+* FEAT_EPIC_HYMN_OF_REQUIEM now requires 1 level of Bard to take (due to prcs)
+* FEAT_EPIC_SPELL_DAMNATION_WARLOCK require 1 level of Warlock and 8d6 Eldritch Blast instead of 16 Warlock due to prcs
+* FEAT_EPIC_SPELL_ENTROPIC_HUSK_WARLOCK require 1 level of Warlock and 8d6 Eldritch Blast instead of 16 Warlock due to prcs
+* FEAT_EPIC_SPELL_EPIC_GATE_WARLOCK require 1 level of Warlock and 8d6 Eldritch Blast instead of 16 Warlock due to prcs
+* FEAT_EPIC_SPELL_HELLBALL_WARLOCK require 1 level of Warlock and 8d6 Eldritch Blast instead of 16 Warlock due to prcs
+* FEAT_EPIC_SPELL_VAMPIRIC_FEAST_WARLOCK require 1 level of Warlock and 8d6 Eldritch Blast instead of 16 Warlock due to prcs
+* FEAT_EPIC_DRAGON_COMPANION can now be taken by any class during level up correctly if they qualify for it (ALLCLASSESCANUSE 1)
+* FEAT_STORMLORD_SPELLCASTING_ spell progression feats for classes reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (does not need to be a hard 4 levels in Ranger)
+* FEAT_STORMLORD_SONIC_WEAPON description updated to remove variable damage on crit range
+* FEAT_STORMLORD_SHOCKING_BURST_WEAPON description updated to remove variable damage on crit range
+* FEAT_WARPRIEST_SPELLCASTING_FAVORED_SOUL spell progression feats for classes reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (does not need to be a hard 8 levels in Favored Soul)
+* FEAT_STORMLORD_SPELLCASTING_FAVORED_SOUL spell progression feats for classes reduced to 1 level in the class since they can gain progression in other classes to achieve the requirements (does not need to be a hard 6 levels in Favored Soul)
+* FEAT_FAVORED_SOUL_HASTE caster level instead of class level is used to determine the effect
+* FEAT_FAVORED_POWER_ATTACK_PLANT now correctly requires Favored Enemy Plant, not Dwarf
+* FEAT_NATURAL_BOND changed to support Telthor companion
+* FEAT_ICE_TROLL_BERSERKER changed from History feat to General Feat, requiring Barbarian Rage to take
+* FEAT_DIVINE_VENGEANCE now correctly has the map feat set (turn undead uses)
+* FEAT_FEY_POWER updated to correctly affect Warlock DC and caster level
+* FEAT_FIENDISH_POWER updated to correctly affect Warlock DC and caster level
+* FEAT_TW_FOE_HUNTING can now be taken by any class during level up correctly if they qualify for it (ALLCLASSESCANUSE 1) and requires 1 level of Ranger
+* FEAT_LEADERSHIP changed from a SoZ only feat to grant +1 Inspire Courage to Bards
+* FEAT_SACRED_PURIFICATION now correctly has the map feat set (turn undead uses)
