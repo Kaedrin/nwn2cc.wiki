@@ -119,3 +119,27 @@ FEAT_ARCANE_SCHOLAR_SPELLCASTING_ spell progression feats for classes reduced to
 * FEAT_TW_FOE_HUNTING can now be taken by any class during level up correctly if they qualify for it (ALLCLASSESCANUSE 1) and requires 1 level of Ranger
 * FEAT_LEADERSHIP changed from a SoZ only feat to grant +1 Inspire Courage to Bards
 * FEAT_SACRED_PURIFICATION now correctly has the map feat set (turn undead uses)
+
+### Spells.2da
+* Acid Fog no longer has a spell resist check as a Conjuration spell per PnP
+* Bestow Curse lowers the target creature's attack rolls, saving throws, and skill checks by 4 instead of abilities by 4 per PnP (better option)
+* Burning Hands is now Evocation, not Transmutation per PnP
+* Cloudkill is now Conjuration, not Necromancy per PnP
+* Dispel Magic gains subradials for Friendly and Hostile (default is Area)
+* Elemental Swarm description updated to mention 20HD elementals, not 24HD
+* Energy Drain no longer has a save per PnP
+* Entangle now uses SpellTarget circle_huge instead of circle_large
+* Greater Dispel Magic gains subradials for Friendly and Hostile (default is Area)
+* Greater Restoration only heals the caster (if target) for half the damage up to 150 (need to remove)
+* Gust of Wind is now a level 3 Bard song (deviation from PnP, to support a reserve feat)
+* Incendiary Cloud is now Conjuration from Evocation per PnP, no longer has a Spell Resist check
+* Invisibility Sphere now uses SpellTarget circle_colossal instead of circle_large
+* Lesser Dispel gains subradials for Friendly and Hostile (default is Area)
+* Magic Circle Against Evil now uses SpellTarget circle_medium instead of point
+* Magic Circle Against Good now uses SpellTarget circle_medium instead of point
+* Magic Missile animation sped up slightly, accelerating projectile instead of burst
+* Meteor Swarm available to Druids at 9 as a replacement for Cometstrike
+* Mass Heal now uses SpellTarget circle_colossal instead of circle_large
+* Mordenkainens Disjunction gains subradials for Friendly and Hostile (default is Area)
+Ghostly Visage
+Ethereal Visage
