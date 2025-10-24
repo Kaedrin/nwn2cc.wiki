@@ -125,10 +125,12 @@ FEAT_ARCANE_SCHOLAR_SPELLCASTING_ spell progression feats for classes reduced to
 * Bestow Curse lowers the target creature's attack rolls, saving throws, and skill checks by 4 instead of abilities by 4 per PnP (better option)
 * Burning Hands is now Evocation, not Transmutation per PnP
 * Cloudkill is now Conjuration, not Necromancy per PnP
+* Dismissal no longer kills familiars/animal companions per PnP
 * Dispel Magic gains subradials for Friendly and Hostile (default is Area)
 * Elemental Swarm description updated to mention 20HD elementals, not 24HD
 * Energy Drain no longer has a save per PnP
 * Entangle now uses SpellTarget circle_huge instead of circle_large
+* Gate is now alignment based. Evil casters summon a horned devil, good casters summon a solar, and neutral casters summon an earth elemental monolith (all summons have identical stats).
 * Greater Dispel Magic gains subradials for Friendly and Hostile (default is Area)
 * Greater Restoration only heals the caster (if target) for half the damage up to 150 (need to remove)
 * Gust of Wind is now a level 3 Bard song (deviation from PnP, to support a reserve feat)
@@ -139,7 +141,28 @@ FEAT_ARCANE_SCHOLAR_SPELLCASTING_ spell progression feats for classes reduced to
 * Magic Circle Against Good now uses SpellTarget circle_medium instead of point
 * Magic Missile animation sped up slightly, accelerating projectile instead of burst
 * Meteor Swarm available to Druids at 9 as a replacement for Cometstrike
-* Mass Heal now uses SpellTarget circle_colossal instead of circle_large
+* Mass Heal now uses SpellTarget circle_colossal instead of circle_large and caps at 250 healed, per PnP
 * Mordenkainens Disjunction gains subradials for Friendly and Hostile (default is Area)
-Ghostly Visage
-Ethereal Visage
+* Ghostly Visage concealment changed to 10%, description updated to indicate concealment % (need to undo nerf)
+* Ethereal Visage description updated to indicate 25% concealment
+* Poison changed from Large Scorpion (1d6 str) to black adder venom (1d10 Constitution damage on primary and secondary hits). The DC is roughly 10 + your Wisdom modifier + 1/2 your caster level (the selects the closest value divisible by 5). The DC values can range from 14 to 40. Matches PnP
+* Power_Word_Kill changed to Enchantment from Divination per PnP
+* Power_Word_Stun changed to Enchantment from Divination per PnP
+* Ray_of_Frost changed to Evocation from Conjuration per PnP
+* Shadow Shield description updated to indicate 10/Adamantine DR 
+* Stinking Cloud no longer has a spell resistance check per PnP
+* Storm of Vengeance no long has a spell resistance check per PnP, limited to one active casting at a time
+* Tenser's Transformation is no longer a polymorph. Grants +4 Strength, +4 Dexterity, +4 Constitution, +4 Natural AC, +5 Fortitude saves, Proficiency with Simple and Martial Weapons, 100% spell failure, and an attack bonus equal your hit dice minus your current BAB (minimum +1) for the duration
+* Web now lasts 1 rd/level instead of 1 rd/2 levels; no longer has a spell resistance check per PnP
+* Protection from Alignment mental immunity changed to charm, confusion, domination, or fear immunity
+* Magic Circle against Alignment mental immunity changed to charm, confusion, domination, or fear immunity
+* Aura versus Alignment mental immunity changed to charm, confusion, domination, or fear immunity
+* Shadow Conjuration - Darkness changed from Touch to Long range. SpellTarget changed from circle_large to circle_huge matching the Darkness spell
+* Horrid Wilting range changed to L from M. Description no longer mentions Death magic.
+* Evard's Black Tentacles SpellTarget changed from circle_medium to circle_large; Tentacle AB changed from d20 +5 to: the tentacles uses an attack roll of d20 + caster level + 4. If the target is hit a grapple check is made (d20 + caster level + 8 vs the targets BAB + strength modifier + d20). A successful grapple deals the 1d6+4 damage. Matches pnp
+* Wild_Shape_PANTHER enabled
+* True Strike metamagic changed to remove Still Spell as there is no somatic component
+* Shield description updated to indicate it is a shield enhance bonus, not armor
+* Bombardment no longer has a spell resist check as a Conjuration spell per PnP
+* Acid Splash no longer has a spell resist check as a Conjuration spell per PnP
+* 
