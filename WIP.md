@@ -25,6 +25,7 @@
 - [ ] Update fascinate the vary DC per target, update description with d20 + Perform DC not 10 + Perform
 - [ ] Haven Song should get the d20 + Perform DC not 10 + 1/2 class + Cha
 - [ ] Improved Reaction FEAT_IMPROVED_REACTION description should be updated to indicate it is instant
+- [ ] Ghostly_Visage nerf removed (10% back to 20% concealment)
 
 
 ### 1.47.0 Content
