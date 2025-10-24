@@ -165,4 +165,7 @@ FEAT_ARCANE_SCHOLAR_SPELLCASTING_ spell progression feats for classes reduced to
 * Shield description updated to indicate it is a shield enhance bonus, not armor
 * Bombardment no longer has a spell resist check as a Conjuration spell per PnP
 * Acid Splash no longer has a spell resist check as a Conjuration spell per PnP
-* 
+* Banishment no longer affects animal companions or familiars per pnp
+* Drown changed from Transmutation to Conjuration and no longer has a spell resistance check per PnP
+* Wounding_Whispers enabled for Bards, loses Maximize and Empower metamagic; 
+441 Last Line reviewed, 1707 will be final
