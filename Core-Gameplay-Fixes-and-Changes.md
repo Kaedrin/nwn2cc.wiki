@@ -168,4 +168,75 @@ FEAT_ARCANE_SCHOLAR_SPELLCASTING_ spell progression feats for classes reduced to
 * Banishment no longer affects animal companions or familiars per pnp
 * Drown changed from Transmutation to Conjuration and no longer has a spell resistance check per PnP
 * Wounding_Whispers enabled for Bards, loses Maximize and Empower metamagic; 
-441 Last Line reviewed, 1707 will be final
+* Undeaths_Eternal_Foe is no longer immune to ability score damage per PnP
+* Magic Fang spell visuals changed to Transmutation from Conjuration to match spell school, now works on arm slots to affect monks
+* Greater Magic Fang spell visuals changed to Transmutation from Conjuration to match spell school, now works on arm slots to affect monks
+* Mass Camouflage duration changed to 10 minutes per level per PnP
+* Bigbys_Interposing_Hand changed to -4 attack instead of -10 to closer match PnP
+* Bigbys_Forceful_Hand changed from a single knockdown with a duration of 1 rd/CL to an attempt at a knockdown each round of the duration
+* Battletide changed from +2 to +1 circumstance bonus to your reflex saves, attack rolls, and dodge armor class to match PnP (rest stay the same)
+* Mestils_Acid_Breath no longer has a spell resist check as a Conjuration spell per PnP
+* Vine Mine core script now points to the actual spell script; no longer has a spell resist check as a Conjuration spell per PnP
+* Keen_Edge description updated to match the fact it actually works on piercing or slashing, not just slashing
+* Magic Vestment is now a level 3 Paladin spell as well
+* Stonehold no longer has a spell resist check as a Conjuration spell per PnP
+* Cloud of Bewilderment spell school changed from Evocation to Conjuration; no longer has a spell resist check as a Conjuration spell per PnP
+* Voracious_Dispelling gains subradials for Friendly and Hostile (default is Area), spell resist no longer applies to damage
+* Devour_Magic gains subradials for Friendly and Hostile (default is Area), Cap raised to +20 from +15 to match greater dispel per PnP
+* Assassin's Darkness SpellTarget changed from point to circle_huge matching the Darkness spell
+* RedDragonDiscipleBreath token text updated to indicate it breathes elemental energy, not just fire
+* Mimic_Gem_Thrower now has Transmutation visuals
+* Dragon_Shape now has Bronze and Silver subradials
+* Beholder_Anti_Magic_Cone no longer has concentration
+* Mimic_Eat_Enemy UserType adjusted
+* Beholder_Special_Spell_AI is no longer vocal so can't be silenced, updated with enchantment visuals
+* Grenade_FireBomb tweaked to have transmutation visuals and improvements to targeting
+* Grenade_AcidBomb tweaked to have transmutation visuals and improvements to targeting
+* Shadow_Attack uses necromancy visuals and cleaned up metamagic and targeting
+* Beholder_Node_1-10 no longer have a vocal component; now have enchantment visuals; 
+* Blur spell (dead) at line 806 blanked, added in my pack at 2129
+* 807-844 All Warlock invocations have had the vocal component removed per Complete Arcane and the SRD regarding SLAs; all hostile spells break warlock invis spells
+* Devil's Sight renamed All-Seeing Eyes to match PnP, gain +6 Search and Spot bonus for 24 hours
+* Dark Foresight renamed Dark Premonition, lasts 10 minutes per CL (since doesn't match PnP in the least)
+* Dark_One's_Own_Luck bonus can't exceed warlock level and doesn't stack with Dark Blessing or Arcane Resistance (unwind?)
+* Eldritch Spear can sneak attack if spell sneak attack is turned on
+* Entropic_Warding has anti-shadowdancer code to cut duration to 1 minute/level instead of 24 hours, need to cut
+* Hideous Blow no longer uses concentration and can't be interrupted
+* Eldritch Chain now scales to level 30/6 targets up from 20/4 targets
+* Flee The Scene lasts 1 round a caster level, loses the 2 (not 4 like the description says) bonus, provides actual haste effect for better party utility; SpellTarget changed from point to circle_large
+* Chilling Tentacles attack bonus changed from d20 +5 to uses an attack roll of d20 + caster level + 4. If the target is hit a grapple check is made (d20 + caster level + 8 vs the targets BAB + strength modifier + d20). A successful grapple deals the 1d6+4 damage. Rest is still the same
+* Eldritch Cone area of effect and SpellTarget changed to 60' cone for usability
+* Tenacious Plague description no longer mentions the (incorrect) attack stuff, still deals d20 piercing. No longer has a magic resist check
+* Wall of Perilous Flame damage changed to 2d6 + CL (+20 max) to match PnP, lasts 1 round per CL and only one can be active at a time
+* Retributive_Invisibility now lasts 1 round per CL and still provides concealment after breaking to match PnP
+* Utterdark Blast description no longer mentions healing undead
+* Eldritch_Blast1-9 now correctly calculates spell resist correctly; now correctly handles Fey and Fiendish Power correctly
+* Low_Light_Vision SpellTarget changed from point to circle_colossal
+* Deep Slumber description updated to match spell script effect of: affects a max of 10 HD and up to d10 + 10 HD of creatures.
+* Joyful Noise now accepts still and extend metamagic
+* Greater Fireburst now deals 1d10 per CL not 1d8 per PnP
+* Vitriolic_Sphere no longer has a spell resist check as a Conjuration spell per PnP
+* Countersong can now target the casting bard
+* Hideous_Blow_Impact no longer has a concentration check
+* SPELLABILITY_WARPRIEST_MASS_HEAL SpellTarget changed from point to circle_colossal
+* Jagged Tooth now affects all creature weapons instead of a single one
+* Power_Word_Weaken school changed from Divination to Enchantment to match PnP; spell visuals and audio changed too; description updated
+* Power_Word_Maladroit school changed from Divination to Enchantment to match PnP; spell visuals and audio changed too; description updated
+* Power_Word_Blind school changed from Divination to Enchantment to match PnP; spell visuals and audio changed too; description updated
+* Power_Word_Petrify school changed from Divination to Enchantment to match PnP; spell visuals and audio changed too; description updated
+* Mass_Drown no longer has a spell resist check as a Conjuration spell per PnP
+* Heal_Animal_Companion has been given to Paladin as a level 3 spell
+* Hypothermia Innate level raised to 4 per PnP
+* Wall_Of_Dispel_Magic changed from 1 minute/level to 1 round/level
+* Greater_Wall_Of_Dispel_Magic changed from 1 minute/level to 1 round/level
+* Shout school changed from Transmutation to Evocation to match PnP; description updated
+* Greater_Shout school changed from Transmutation to Evocation to match PnP; description updated
+* Power_Word_Disable school changed from Divination to Enchantment to match PnP; spell visuals and audio changed too; description updated
+* Mass Aid SpellTarget changed from circle_colossal to circle_large
+* Dread Seizure changed from 30% slow and -3 Attacks to 50% slow and -5 Attacks per PnP
+* Blades of Fire now lasts 1 round per CL for Rangers
+* Bladeweave description now correctly mentions the DC is 16, not scaling (will need item support for scaling)
+* Castigate set to be a hostile spell
+* Symbol_of_Stunning has an invalid row ID
+* OrbOfSoundLesser description updated to match the d6 not d8 damage the script does (matching pnp)
+* OrbofSound description updated to match the d6 not d4 damage the script does (matching pnp)
