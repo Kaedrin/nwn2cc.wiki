@@ -26,7 +26,11 @@
 - [ ] Haven Song should get the d20 + Perform DC not 10 + 1/2 class + Cha
 - [ ] Improved Reaction FEAT_IMPROVED_REACTION description should be updated to indicate it is instant
 - [ ] Ghostly_Visage nerf removed (10% back to 20% concealment)
-
+- [x] Mass Camouflage now 10 minutes per level per PnP
+- [x] Displacement can no longer have still spell applied since it has no Somatic component
+- [ ] Need to remove Entropic Warding (Warlock) nerf
+- [ ] Joyful Noise now accepts Still Spell metamagic
+- [ ] Dread_Seizure loses the vocal component
 
 ### 1.47.0 Content
 - [ ] **Create robocopy scripts to automate some of the build process**
