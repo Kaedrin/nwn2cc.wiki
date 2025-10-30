@@ -27,6 +27,21 @@
 | Broadsword | Weapon | Martial, Longsword, Slashing and Piercing, 2d4, 20, x2, One-Handed | 1.46| 
 | Heavy Flail | Weapon | Martial, Flail, d8, Blunt, 19-20, x2, One-Handed (Added in 1.41, default Flail now) | 1.46| 
 | Flail | Weapon | Martial, Flail, d8, Blunt, 20, x2, One-Handed (some Flails uses this)| 1.46| 
+| Punching Dagger | Weapon | Simple, Dagger, Piercing Damage, d4, 20, x3, One-Handed | 1.46| 
+| Ripper Spear | Weapon | Exotic, Spear, Piercing Damage, 2d6, 19-20, x2, Two-Handed | 1.46| 
+| Totem Spear | Weapon | Exotic, Spear, Piercing or Slashing Damage, d10, 20, x3, Two-Handed | 1.46| 
+| Naginata | Weapon | Exotic, Spear, Slashing Damage, d4, 19-20, x4, Two-Handed (Formerly Sharrash, Talenta) | 1.46| 
+| Voulge | Weapon | Martial, Halberd, Slashing Damage, d10, 20, x3, Two-Handed | 1.46| 
+| Poleaxe, Heavy | Weapon | Exotic, Halberd, Piercing or Slashing, 2d6, 20, x3, Two-Handed | 1.46| 
+| Heavy Mace | Weapon | Simple, Light Mace, Bludgeoning Damage, d8, 20, x2, One-Handed | 1.46| 
+| Goliath Greathammer | Weapon | Exotic, Warmace, Bludgeoning Damage, d12, 20, x4, Two-Handed | 1.46| 
+| Tongi | Weapon | Exotic, Battle Axe, Piercing Damage, d6, 19-20, x3, One-Handed | 1.46| 
+| Estoc | Weapon | Exotic, Bastard-Sword, Piercing Damage, 2d4, 18-20, x2, One-Handed | 1.46| 
+| Broken-Back Seax | Weapon | Exotic, Bastard-Sword, Slashing or Piercing Damage, d10, 19-20, x2, One-Handed | 1.46| 
+| Falcata | Weapon | Exotic, Bastard-Sword, Slashing Damage, d8, 19-20, x3, One-Handed | 1.46| 
+| Great Falchion | Weapon | Exotic, Falchion, Slashing Damage, d12, 18-20, x2, Two-Handed | 1.46| 
+| Mercurial Greatsword | Weapon |Exotic, Greatsword, Slashing Damage, 2d6, 20, x4, Two-Handed | 1.46| 
+| Great Spear | Weapon |Exotic, Spear, Slashing or Piercing, 2d6, 20, x3, Two-Handed from Complete Warrior | 1.46|
 | Bladed Gauntlets | Gauntlets | These gauntlets sport multiple blades, allowing a monk to deal slashing damage | 1.42 |
 | Spiked Gauntlets | Gauntlets | These gauntlets are spiked, allowing a monk to deal piercing damage | 1.42 |
 | Warlock's Scepter | Mace | This +2 mace grants Bonus Feat(Practiced Invoker) and a +2 Attack Bonus with Eldritch Blasts while equipped | 1.42 |
