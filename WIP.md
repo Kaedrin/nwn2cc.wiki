@@ -31,6 +31,7 @@
 - [ ] Need to remove Entropic Warding (Warlock) nerf
 - [ ] Joyful Noise now accepts Still Spell metamagic
 - [ ] Dread_Seizure loses the vocal component
+- [ ] Tyranny Domain dominate monster missing
 
 ### 1.47.0 Content
 - [ ] **Create robocopy scripts to automate some of the build process**
